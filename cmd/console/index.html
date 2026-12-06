@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM Gateway POC 控制台</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e6e9ef);--muted:light-dark(#566070,#9aa3b2);--rule:light-dark(#d8dde5,#2b323d);--panel:light-dark(#f3f6fa,#171c24);--tint:light-dark(#eef4fa,#132030);--blue:light-dark(#0b4f8a,#86bdf0);--red:light-dark(#c1121f,#ff7b84);--amber:light-dark(#9a6200,#f0c36a);--green:light-dark(#1d6b3a,#7fd3a0);--head:light-dark(#0b4f8a,#0c2a47)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}
+header{background:var(--head);color:#fff;padding:18px max(3vw,16px) 16px}
+h1{font-size:26px;margin:0 0 4px;font-weight:700;letter-spacing:-.01em}
+.sub{color:#cfe0f2;font-size:14px;margin:0 0 12px}
+.sub code{background:rgba(255,255,255,.14);color:#fff;padding:1px 6px;border-radius:4px}
+.scen{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.scen button{font:600 14px system-ui,sans-serif;border:1.5px solid rgba(255,255,255,.55);background:transparent;color:#fff;border-radius:8px;padding:9px 14px;min-height:40px;cursor:pointer}
+.scen button.on{background:#fff;color:#0b4f8a;border-color:#fff}
+.scen button.stop{border-color:#ffb3b8;color:#ffd6d9}
+.scen .status{margin-left:auto;font-size:14px;color:#dce8f5}
+main{padding:18px max(3vw,16px) 40px;display:grid;gap:18px}
+.card{border:1px solid var(--rule);border-radius:10px;padding:14px 16px;background:var(--bg)}
+h2{font-size:17px;margin:0 0 10px}
+.hint{font-size:13px;color:var(--muted);margin:-4px 0 10px}
+.regions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:1000px){.regions{grid-template-columns:minmax(0,1fr)}}
+.region{background:var(--tint);border-radius:10px;padding:12px}
+.region h3{margin:0 0 8px;font-size:18px;color:var(--blue)}
+.gws{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.gw{background:var(--bg);border:1.5px solid var(--blue);border-radius:8px;padding:8px 10px;font-size:13px}
+.gw.dead{border-color:var(--red);opacity:.75}
+.gw b{font-size:14px}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:var(--green)}
+.dead .dot{background:var(--red)}
+.pool{background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:9px 10px;margin-top:8px;font-size:13px}
+.pool .top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.pool .name{font-weight:700;font-size:14px}
+.chip{font-size:12px;font-weight:700;border-radius:99px;padding:0 8px;border:1.5px solid currentColor;white-space:nowrap}
+.ok{color:var(--green)}.warn{color:var(--amber)}.bad{color:var(--red)}
+.bar{height:10px;background:var(--panel);border-radius:5px;overflow:hidden;margin:6px 0 4px}
+.bar i{display:block;height:100%;background:var(--blue);transition:width .4s}
+.bar i.warn{background:var(--amber)}.bar i.bad{background:var(--red)}
+.meta{color:var(--muted);font-variant-numeric:tabular-nums}
+.btns{display:flex;gap:6px;margin-top:6px;flex-wrap:wrap}
+.btns button,.gw button{font:500 12.5px system-ui,sans-serif;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:6px;padding:4px 9px;min-height:30px;cursor:pointer}
+.btns button:hover,.gw button:hover{border-color:var(--blue)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:1000px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:700;border-bottom:2px solid var(--ink);font-size:12.5px}
+td.cross{color:var(--red);font-weight:700}
+td.local{color:var(--blue);font-weight:700}
+td.l{text-align:left}
+.kpi{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:10px}
+.kpi div{font-size:13px;color:var(--muted)}
+.kpi b{display:block;font-size:24px;color:var(--ink);font-variant-numeric:tabular-nums}
+.kpi b.red{color:var(--red)}
+.q{margin:10px 0 14px}
+.q .row{display:grid;grid-template-columns:4.5em minmax(0,1fr) 11em;gap:8px;align-items:center;font-size:13px}
+.q .row span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.reasons{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.reasons span{font-size:12.5px;background:var(--panel);border-radius:6px;padding:2px 8px}
+footer{padding:0 max(3vw,16px) 30px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<header>
+ <h1>LLM Gateway POC 控制台</h1>
+ <p class="sub">單一入口 <code>http://localhost:8080/v1</code>（GSLB 模擬器，代替 k8gb）· GPU 全部為模擬 pool · 每秒更新</p>
+ <div class="scen" id="scen">
+  <button data-s="baseline">基準負載</button>
+  <button data-s="taichung-burst">台中爆量 → 溢流</button>
+  <button data-s="quota">配額：team-b 兩區同打</button>
+  <button data-s="budget">預算耗盡：team-c</button>
+  <button data-s="alias">Alias 降級：B300 滿載</button>
+  <button data-s="stop" class="stop">停止</button>
+  <span class="status" id="status">連線中…</span>
+ </div>
+</header>
+<main>
+ <section class="card">
+  <h2>地區、Gateway 與 GPU pool</h2>
+  <p class="hint">壓力 = max(使用中 slot × 0.85, KV 使用率) + 0.5 × 排隊數 ÷ slot 數；全滿無排隊約 0.85，超過 0.88 持續 2 秒開始按比例溢流。按鈕可製造故障。</p>
+  <div class="regions" id="regions"></div>
+ </section>
+ <div class="grid2">
+  <section class="card">
+   <h2>路由流向（最近 30 秒）</h2>
+   <div class="kpi" id="kpi"></div>
+   <div class="tw" id="flows"></div>
+   <div class="reasons" id="reasons"></div>
+  </section>
+  <section class="card">
+   <h2>配額（全域視角：各 gateway 每秒廣播加總）</h2>
+   <div id="quota"></div>
+  </section>
+ </div>
+ <div class="grid2">
+  <section class="card">
+   <h2>Client 端實際體驗</h2>
+   <p class="hint">SDK 行為：502／503／連線錯誤重試一次，429 不重試。「中斷」是串流途中 pool 或 gateway 掛掉。</p>
+   <div class="tw" id="clients"></div>
+  </section>
+  <section class="card">
+   <h2>最近的請求</h2>
+   <div class="tw" id="recent"></div>
+  </section>
+ </div>
+</main>
+<footer>對應正式架構：gateway = Envoy AI Gateway + ext_authz（配額）+ ext_proc（Global Router）；pool = InferencePool + EPP／Dynamo／LiteLLM adapter；collector 讀 EPP 匯總指標；容量匯流排 = NATS JetStream KV；配額同步 = 每秒廣播（正式可換 Gubernator）。</footer>
+<script>
+{
+ const RN={hsinchu:'新竹',taichung:'台中',kaohsiung:'高雄'};
+ const esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+ const pct=x=>Math.round(x*100)+'%';
+ const lvl=p=>p>1?'bad':p>0.85?'warn':'';
+ const $=id=>document.getElementById(id);
+ let current='';
+
+ function poolHTML(p,age){
+  let chip='<span class="chip ok">正常</span>';
+  if(p.chaos==='failing'||p.chaos==='unreachable')chip='<span class="chip bad">'+(p.chaos==='failing'?'故障':'無法連線')+'</span>';
+  else if(p.chaos==='slow')chip='<span class="chip warn">變慢 ×4</span>';
+  else if(p.chaos==='no data')chip='<span class="chip warn">無資料</span>';
+  else if(age>5)chip='<span class="chip warn">狀態過期 '+age.toFixed(0)+'s</span>';
+  const pr=Math.min(p.pressure||0,1.6);
+  const q=p.engine==='gemini'?'併發上限 '+(p.max_seqs||0):'排隊 '+(p.waiting||0);
+  return `<div class="pool"><div class="top"><span class="name">${esc(p.pool)}</span>${chip}</div>
+   <div class="meta">${esc(p.engine)} · ${esc(p.model)}</div>
+   <div class="bar"><i class="${lvl(p.pressure)}" style="width:${Math.min(100,pr/1.6*100)}%"></i></div>
+   <div class="meta">壓力 ${(p.pressure>5?'—':(p.pressure||0).toFixed(2))} · slot ${p.running||0}/${p.max_seqs||0} · ${q} · KV ${pct(p.kv_util||0)} · TTFT p90 ${(p.ttft_p90_s||0).toFixed(2)}s</div>
+   <div class="btns"><button data-k="pool" data-n="${esc(p.pool)}" data-a="fail">故障</button><button data-k="pool" data-n="${esc(p.pool)}" data-a="slow">變慢</button><button data-k="pool" data-n="${esc(p.pool)}" data-a="recover">恢復</button></div></div>`;
+ }
+ function gwHTML(g){
+  const sp=g.spill&&g.spill['llama-3.3-70b-instruct'];
+  const spill=sp===undefined?'無本地 llama pool':'llama 溢流比例 '+pct(sp);
+  return `<div class="gw ${g.healthy?'':'dead'}"><b><span class="dot"></span>${esc(g.zone)}</b> <span class="meta">${g.healthy?'健康':'不健康'}</span><br>
+   <span class="meta">${esc(spill)}<br>入口請求 ${g.served}</span><br>
+   <button data-k="gw" data-n="${esc(g.name)}" data-a="${g.healthy?'down':'up'}">${g.healthy?'停機':'恢復'}</button></div>`;
+ }
+ function render(s){
+  $('status').textContent=(s.loadgen?.scenario?('情境：'+s.loadgen.scenario+' · '+s.loadgen.elapsed_s+' 秒'):'未執行情境');
+  current=s.loadgen?.scenario||'';
+  for(const b of document.querySelectorAll('#scen button'))b.classList.toggle('on',b.dataset.s===current&&current!=='stop');
+  $('regions').innerHTML=s.regions.map(r=>{
+   const gws=(s.gateways||[]).filter(g=>g.region===r);
+   const pools=s.pools.filter(p=>p.region===r);
+   return `<div class="region"><h3>${RN[r]}</h3><div class="gws">${gws.map(gwHTML).join('')}</div>${pools.map(p=>poolHTML(p,s.ages[p.pool]||0)).join('')}</div>`;
+  }).join('');
+  const served=s.served30||0,cross=s.cross30||0,st=s.status||{};
+  const n429=st['429']||0,n5=Object.entries(st).filter(([k])=>k>='500').reduce((a,[,v])=>a+v,0);
+  $('kpi').innerHTML=`<div><b>${served}</b>成功請求</div><div><b class="${cross?'red':''}">${served?pct(cross/served):'0%'}</b>跨區溢流</div><div><b>${n429}</b>配額拒絕 429</div><div><b>${n5}</b>gateway 5xx</div>`;
+  const pools=s.pools.map(p=>p.pool);
+  const gws=Object.keys(s.flows||{}).sort();
+  const regionOf=Object.fromEntries(s.pools.map(p=>[p.pool,p.region]));
+  const zoneOf=Object.fromEntries(s.pools.map(p=>[p.pool,p.zone]));
+  $('flows').innerHTML=gws.length?`<table><thead><tr><th>入口 gateway ＼ pool</th>${pools.map(p=>`<th>${esc(p.replace(/-/g,'‑'))}</th>`).join('')}</tr></thead><tbody>${gws.map(g=>{
+   const gr=g.split('-')[1],gz=g.split('-')[2];
+   return `<tr><td>${esc(g)}</td>${pools.map(p=>{const v=s.flows[g][p]||0;const cls=!v?'':regionOf[p]!==gr?'cross':(zoneOf[p]===gz?'local':'');return `<td class="${cls}">${v||''}</td>`}).join('')}</tr>`}).join('')}</tbody></table>`:'<p class="hint">尚無流量，按上方「基準負載」開始。</p>';
+  $('reasons').innerHTML=(s.reasons||[]).map(r=>`<span>${esc(r.reason)} · ${r.n}</span>`).join('');
+  $('quota').innerHTML=(s.quota||[]).map(q=>{
+   const by=Object.entries(q.by_gw||{}).map(([g,v])=>esc(g.split('/')[0].replace('gw-',''))+' '+v).join('、');
+   const row=(lab,used,lim,fmt)=>`<div class="row"><span>${lab}</span><div class="bar"><i class="${used/lim>1?'bad':used/lim>0.85?'warn':''}" style="width:${Math.min(100,used/lim*100)}%"></i></div><span>${fmt(used)} / ${fmt(lim)}</span></div>`;
+   return `<div class="q"><b>${esc(q.name)}</b> <span class="meta">已拒絕 ${q.rejected}${by?' · 各 gateway 請求數：'+by:''}</span>
+    ${row('RPM',q.req,q.rpm,x=>Math.round(x).toLocaleString())}${row('TPM',q.tok,q.tpm,x=>Math.round(x).toLocaleString())}${row('預算',q.spend,q.budget,x=>'$'+x.toFixed(x<1?3:0))}</div>`;
+  }).join('');
+  const wl=s.loadgen?.workloads||[];
+  $('clients').innerHTML=wl.length?`<table><thead><tr><th>工作負載</th><th>送出</th><th>成功</th><th>429</th><th>5xx</th><th>中斷</th><th>重試</th><th>進行中</th><th>TTFT 平均</th></tr></thead><tbody>${wl.map(w=>`<tr><td>${esc(w.label)}</td><td>${w.sent}</td><td>${w.ok}</td><td>${w.http_429||''}</td><td>${(w.http_5xx+w.net_err)||''}</td><td>${w.mid_stream_err||''}</td><td>${w.retries||''}</td><td>${w.inflight}</td><td>${w.ttft_avg_ms?Math.round(w.ttft_avg_ms)+' ms':''}</td></tr>`).join('')}</tbody></table>`:'<p class="hint">沒有執行中的情境。</p>';
+  $('recent').innerHTML=`<table><thead><tr><th>時間</th><th>入口</th><th>model</th><th>pool</th><th>決策</th><th>狀態</th><th>TTFT</th></tr></thead><tbody>${(s.recent||[]).map(e=>{
+   const t=new Date(e.ts_ms).toLocaleTimeString('zh-TW',{hour12:false});
+   const cross=e.pool&&e.pool_region!==e.region;
+   return `<tr><td>${t}</td><td>${esc(e.gateway.replace('gw-',''))}</td><td class="l">${esc(e.model)}</td><td class="${cross?'cross':''}">${esc(e.pool||'—')}</td><td class="l">${esc(e.decision)}</td><td class="${e.status>=400?'cross':''}">${e.status}</td><td>${e.ttft_ms?e.ttft_ms+' ms':''}</td></tr>`}).join('')}</tbody></table>`;
+ }
+ document.addEventListener('click',async e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.s){await fetch('/api/scenario?name='+encodeURIComponent(b.dataset.s),{method:'POST'});return}
+  if(b.dataset.k){b.disabled=true;try{await fetch(`/api/chaos?kind=${b.dataset.k}&name=${encodeURIComponent(b.dataset.n)}&action=${b.dataset.a}`,{method:'POST'})}finally{b.disabled=false}}
+ });
+ const connect=()=>{
+  const es=new EventSource('/api/stream');
+  es.onmessage=m=>{try{render(JSON.parse(m.data))}catch(err){console.error(err)}};
+  es.onerror=()=>{$('status').textContent='與控制台斷線，重新連線中…';es.close();setTimeout(connect,2000)};
+ };
+ connect();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# 模擬 LiteLLM 的 virtual key 表（LiteLLM_VerificationToken）。
+# 真實環境存的是 hash 過的 token，POC 為了方便示範用明文。
+keys:
+  - { key: sk-team-a,      name: team-a,      rpm: 3000, tpm: 3000000, budget_usd: 1000, models: ["*"], alias_fallback: true }
+  - { key: sk-team-b,      name: team-b,      rpm: 60,   tpm: 1000000, budget_usd: 1000, models: ["*"], alias_fallback: false }
+  - { key: sk-team-c,      name: team-c,      rpm: 3000, tpm: 3000000, budget_usd: 0.02, models: ["*"], alias_fallback: false }
+  - { key: sk-batch,       name: batch-job,   rpm: 3000, tpm: 3000000, budget_usd: 1000, models: ["*"], alias_fallback: false, priority: batch }

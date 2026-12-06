@@ -1,0 +1,96 @@
+# LLM Gateway POC：在一台機器上模擬三個地區、六個 zone 的 gateway 與 GPU pool
+name: llmgw-poc
+x-img: &img
+  image: llmgw-poc:dev
+  pull_policy: never        # 先執行 docker build -t llmgw-poc:dev .（見 README）
+  restart: unless-stopped
+services:
+  nats:
+    image: nats:2.10-alpine
+    command: ["-js", "-m", "8222"]
+    restart: unless-stopped
+    ports: ["8222:8222"]
+  pool-hsinchu-h200-fz1:
+    <<: *img
+    command: ["mockllm"]
+    environment: {POOL_NAME: hsinchu-h200-fz1, ENGINE: vllm, MODEL: llama-3.3-70b-instruct, MAX_SEQS: "8", TPS_PER_SEQ: "50", QUEUE_LIMIT: "64", KV_TOKENS: "12000"}
+  pool-hsinchu-h200-fz2:
+    <<: *img
+    command: ["mockllm"]
+    environment: {POOL_NAME: hsinchu-h200-fz2, ENGINE: vllm, MODEL: llama-3.3-70b-instruct, MAX_SEQS: "8", TPS_PER_SEQ: "50", QUEUE_LIMIT: "64", KV_TOKENS: "12000"}
+  pool-taichung-h200-fz1:
+    <<: *img
+    command: ["mockllm"]
+    environment: {POOL_NAME: taichung-h200-fz1, ENGINE: vllm, MODEL: llama-3.3-70b-instruct, MAX_SEQS: "8", TPS_PER_SEQ: "50", QUEUE_LIMIT: "64", KV_TOKENS: "12000"}
+  pool-taichung-h200-fz2:
+    <<: *img
+    command: ["mockllm"]
+    environment: {POOL_NAME: taichung-h200-fz2, ENGINE: vllm, MODEL: llama-3.3-70b-instruct, MAX_SEQS: "8", TPS_PER_SEQ: "50", QUEUE_LIMIT: "64", KV_TOKENS: "12000"}
+  pool-hsinchu-b300:
+    <<: *img
+    command: ["mockllm"]
+    environment: {POOL_NAME: hsinchu-b300, ENGINE: dynamo, MODEL: deepseek-v3-fp4, MAX_SEQS: "24", TPS_PER_SEQ: "50", QUEUE_LIMIT: "64", KV_TOKENS: "40000"}
+  pool-kaohsiung-gemini:
+    <<: *img
+    command: ["mockllm"]
+    environment: {POOL_NAME: kaohsiung-gemini, ENGINE: gemini, MODEL: gemini-2.5-pro, MAX_SEQS: "6", TPS_PER_SEQ: "50", QUEUE_LIMIT: "64", KV_TOKENS: "10000"}
+  collector-hsinchu:
+    <<: *img
+    command: ["collector"]
+    environment: {REGION: hsinchu, NATS_URL: "nats://nats:4222"}
+    depends_on: [nats]
+  collector-taichung:
+    <<: *img
+    command: ["collector"]
+    environment: {REGION: taichung, NATS_URL: "nats://nats:4222"}
+    depends_on: [nats]
+  collector-kaohsiung:
+    <<: *img
+    command: ["collector"]
+    environment: {REGION: kaohsiung, NATS_URL: "nats://nats:4222"}
+    depends_on: [nats]
+  gw-hsinchu-fz1:
+    <<: *img
+    command: ["gateway"]
+    environment: {GW_NAME: gw-hsinchu-fz1, REGION: hsinchu, ZONE: fz1, NATS_URL: "nats://nats:4222"}
+    depends_on: [nats]
+  gw-hsinchu-fz2:
+    <<: *img
+    command: ["gateway"]
+    environment: {GW_NAME: gw-hsinchu-fz2, REGION: hsinchu, ZONE: fz2, NATS_URL: "nats://nats:4222"}
+    depends_on: [nats]
+  gw-taichung-fz1:
+    <<: *img
+    command: ["gateway"]
+    environment: {GW_NAME: gw-taichung-fz1, REGION: taichung, ZONE: fz1, NATS_URL: "nats://nats:4222"}
+    depends_on: [nats]
+  gw-taichung-fz2:
+    <<: *img
+    command: ["gateway"]
+    environment: {GW_NAME: gw-taichung-fz2, REGION: taichung, ZONE: fz2, NATS_URL: "nats://nats:4222"}
+    depends_on: [nats]
+  gw-kaohsiung-fz1:
+    <<: *img
+    command: ["gateway"]
+    environment: {GW_NAME: gw-kaohsiung-fz1, REGION: kaohsiung, ZONE: fz1, NATS_URL: "nats://nats:4222"}
+    depends_on: [nats]
+  gw-kaohsiung-fz2:
+    <<: *img
+    command: ["gateway"]
+    environment: {GW_NAME: gw-kaohsiung-fz2, REGION: kaohsiung, ZONE: fz2, NATS_URL: "nats://nats:4222"}
+    depends_on: [nats]
+  gslb:
+    <<: *img
+    command: ["gslb"]
+    environment: {GATEWAYS: "gw-hsinchu-fz1=hsinchu/fz1=http://gw-hsinchu-fz1:8080,gw-hsinchu-fz2=hsinchu/fz2=http://gw-hsinchu-fz2:8080,gw-taichung-fz1=taichung/fz1=http://gw-taichung-fz1:8080,gw-taichung-fz2=taichung/fz2=http://gw-taichung-fz2:8080,gw-kaohsiung-fz1=kaohsiung/fz1=http://gw-kaohsiung-fz1:8080,gw-kaohsiung-fz2=kaohsiung/fz2=http://gw-kaohsiung-fz2:8080"}
+    ports: ["8080:8080"]
+  loadgen:
+    <<: *img
+    command: ["loadgen"]
+    environment: {ENDPOINT: "http://gslb:8080", NATS_URL: "nats://nats:4222"}
+    ports: ["9000:9000"]
+  console:
+    <<: *img
+    command: ["console"]
+    environment: {NATS_URL: "nats://nats:4222", GSLB_URL: "http://gslb:8080", LOADGEN_URL: "http://loadgen:9000"}
+    ports: ["3000:3000"]

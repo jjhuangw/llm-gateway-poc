@@ -1,0 +1,37 @@
+# 模型目錄（對應設計中的 ModelRoute CRD）。POC 用一個 YAML 讓所有元件共用。
+regions:
+  hsinchu:   { rtt_ms: { hsinchu: 1, taichung: 4, kaohsiung: 8 } }
+  taichung:  { rtt_ms: { hsinchu: 4, taichung: 1, kaohsiung: 5 } }
+  kaohsiung: { rtt_ms: { hsinchu: 8, taichung: 5, kaohsiung: 1 } }
+
+# 每個 pool 在真實環境是一個 InferencePool + EPP（或 Dynamo Frontend、Gemini adapter），
+# POC 用一個 mockllm 行程模擬整個 pool。
+pools:
+  - { name: hsinchu-h200-fz1,  region: hsinchu,   zone: fz1, engine: vllm,   model: llama-3.3-70b-instruct, url: "http://pool-hsinchu-h200-fz1:8000",  capacity_tps: 400,  price_per_1k: 0.002 }
+  - { name: hsinchu-h200-fz2,  region: hsinchu,   zone: fz2, engine: vllm,   model: llama-3.3-70b-instruct, url: "http://pool-hsinchu-h200-fz2:8000",  capacity_tps: 400,  price_per_1k: 0.002 }
+  - { name: taichung-h200-fz1, region: taichung,  zone: fz1, engine: vllm,   model: llama-3.3-70b-instruct, url: "http://pool-taichung-h200-fz1:8000", capacity_tps: 400,  price_per_1k: 0.002 }
+  - { name: taichung-h200-fz2, region: taichung,  zone: fz2, engine: vllm,   model: llama-3.3-70b-instruct, url: "http://pool-taichung-h200-fz2:8000", capacity_tps: 400,  price_per_1k: 0.002 }
+  - { name: hsinchu-b300,      region: hsinchu,   zone: fz1, engine: dynamo, model: deepseek-v3-fp4,        url: "http://pool-hsinchu-b300:8000",      capacity_tps: 1200, price_per_1k: 0.004 }
+  - { name: kaohsiung-gemini,  region: kaohsiung, zone: fz1, engine: gemini, model: gemini-2.5-pro,         url: "http://pool-kaohsiung-gemini:8000",  capacity_tps: 300,  price_per_1k: 0.005 }
+
+# alias：只有用 alias 的 client 才接受降級到別的模型
+aliases:
+  chat-large: { primary: deepseek-v3-fp4, fallback: [llama-3.3-70b-instruct] }
+
+# 對應 RouterPolicy CRD
+router:
+  spill_enter_pressure: 0.88
+  spill_exit_pressure: 0.70
+  enter_ticks: 2
+  spill_step_up: 0.15
+  spill_step_down: 0.05
+  spill_max: 0.85
+  remote_max_pressure: 0.95
+  stale_after_s: 5
+  static_after_s: 30
+  w_rtt: 4
+  w_payload_per_kb: 0.5
+  w_inflight: 25
+  w_err: 300
+  batch_min_headroom: 0.3
+  affinity_max_pressure: 0.8

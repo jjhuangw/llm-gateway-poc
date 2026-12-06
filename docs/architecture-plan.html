@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM Gateway POC 計畫</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an architecture plan read by engineers and managers, calm and exact
+   IDEA a scientific plate: one large labelled figure of the system, prose and tables beside it
+   PICTURE the multi-region request path: entry, regional gateways, GPU pools, spill-over hop, control plane
+   COLOUR white ground, ink #10131a, prussian #0b4f8a for the hot path, carmine #c1121f for the spill-over and key warnings
+   TYPE Literata / Noto Serif TC 600 for headings, Noto Sans TC for text
+   LAYOUT prussian header band with title and verdict, tab row beneath, one tab panel at a time up to 1240px; stacks under 600px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e6e9ef);--muted:light-dark(#4d5562,#a3abb8);--rule:light-dark(#d5dae2,#2c333f);--panel:light-dark(#f2f5f9,#171c24);--tint:light-dark(#eef4fa,#132030);--blue:light-dark(#0b4f8a,#86bdf0);--red:light-dark(#c1121f,#ff7b84);--head:light-dark(#0b4f8a,#0c2a47);--headink:#ffffff;--ok:light-dark(#1d6b3a,#7fd3a0);--part:light-dark(#8a5a00,#f0c36a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Literata,"Noto Serif TC",Georgia,serif;font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(30px,4.2vw,46px);line-height:1.12;margin:0 0 14px}
+h2{font-size:clamp(24px,2.8vw,32px);line-height:1.2;margin:0 0 14px}
+h3{font-size:20px;line-height:1.3;margin:36px 0 10px}
+p{margin:0 0 14px;max-width:72ch}
+a{color:var(--blue)}
+.band{padding-block:clamp(26px,4vw,52px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--head);color:var(--headink)}
+header p{color:#dce8f5;font-size:17px;max-width:80ch}
+header .meta{font-size:14px;color:#b9cde3;margin:0}
+nav{border-bottom:1px solid var(--rule);background:var(--bg);z-index:5}
+.tabs{display:flex;gap:2px;overflow-x:auto;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px);scrollbar-width:thin}
+.tabs button{flex:none;font:500 15px/1 "Noto Sans TC",system-ui,sans-serif;color:var(--muted);background:none;border:0;border-bottom:3px solid transparent;padding:16px 12px 13px;min-height:48px;cursor:pointer}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--blue);border-bottom-color:var(--blue)}
+.tabs button:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+@media(min-width:900px){nav{position:sticky;top:0}}
+main section{max-width:1240px;margin:0 auto}
+.lede{font-size:18px;max-width:76ch}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+@media(max-width:820px){.grid2{grid-template-columns:minmax(0,1fr)}}
+figure{margin:22px 0 28px}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px;max-width:90ch}
+.dia{overflow-x:auto;border:1px solid var(--rule);border-radius:10px;padding:12px;background:var(--bg)}
+.dia svg{display:block;width:100%;min-width:860px;height:auto}
+.bx{fill:var(--bg);stroke:var(--rule);stroke-width:1.2}
+.bx.hot{stroke:var(--blue);stroke-width:1.6}
+.rg{fill:var(--tint);stroke:none}
+.cp{fill:var(--panel);stroke:var(--rule);stroke-dasharray:5 4}
+.dt{font:600 15px "Noto Sans TC",system-ui,sans-serif;fill:var(--ink)}
+.dh{font:700 16px "Noto Sans TC",system-ui,sans-serif;fill:var(--blue)}
+.ds{font:12.5px "Noto Sans TC",system-ui,sans-serif;fill:var(--muted)}
+.dr{font:700 13px "Noto Sans TC",system-ui,sans-serif;fill:var(--red);paint-order:stroke;stroke:var(--bg);stroke-width:5px}
+.dm{font:12.5px "Noto Sans TC",system-ui,sans-serif;fill:var(--muted);paint-order:stroke;stroke:var(--tint);stroke-width:5px}
+.lb{stroke:var(--blue);stroke-width:1.8;fill:none}
+.lr{stroke:var(--red);stroke-width:2.2;fill:none}
+.lm{stroke:var(--muted);stroke-width:1.4;stroke-dasharray:4 4;fill:none}
+.fb{fill:var(--blue)}.fr{fill:var(--red)}.fm{fill:var(--muted)}
+.tw{overflow-x:auto;margin:10px 0 24px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--rule)}
+th{font-weight:700;border-bottom:2px solid var(--ink);white-space:nowrap}
+td:first-child{font-weight:500}
+.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+code{font:0.9em ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--panel);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.code{position:relative;margin:10px 0 24px}
+.code .cap{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);padding:6px 0}
+.code button{font:500 13px "Noto Sans TC",system-ui,sans-serif;color:var(--blue);background:var(--bg);border:1px solid var(--rule);border-radius:6px;padding:6px 12px;min-height:34px;cursor:pointer}
+.code button:focus-visible{outline:2px solid var(--blue)}
+pre{overflow-x:auto;margin:0;background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:14px 16px;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre code{background:none;padding:0;overflow-wrap:normal}
+ul,ol{padding-left:1.3em;max-width:76ch}
+li{margin:4px 0}
+.steps{list-style:none;padding:0;margin:14px 0 26px;max-width:none}
+.steps li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:14px;padding:12px 0;border-top:1px solid var(--rule);margin:0}
+.steps li b:first-child{font:600 22px/1.2 Literata,"Noto Serif TC",serif;color:var(--blue)}
+.pill{display:inline-block;font-size:13px;font-weight:700;padding:1px 9px;border-radius:99px;border:1.5px solid currentColor;white-space:nowrap}
+.ok{color:var(--ok)}.part{color:var(--part)}.no{color:var(--red)}
+.note{border-left:4px solid var(--red);padding:10px 16px;background:var(--panel);margin:16px 0 22px;max-width:90ch}
+.note p:last-child{margin:0}
+.key{border-left:4px solid var(--blue);padding:10px 16px;background:var(--panel);margin:16px 0 22px;max-width:90ch}
+.key p:last-child{margin:0}
+.route{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr) minmax(0,1fr);gap:34px;margin:18px 0 8px}
+.stn{border:1px solid var(--rule);border-radius:10px;padding:14px 16px;position:relative;background:var(--bg)}
+.stn h4{margin:0 0 8px;font-size:15px}
+.stn:not(:last-child)::after{content:"";position:absolute;right:-26px;top:50%;border:9px solid transparent;border-left:12px solid var(--blue)}
+@media(max-width:820px){.route{grid-template-columns:minmax(0,1fr);gap:26px}.stn:not(:last-child)::after{right:auto;left:50%;top:auto;bottom:-24px;border:9px solid transparent;border-top:12px solid var(--blue)}}
+.meter{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 3em;gap:8px;align-items:center;font-size:13.5px;margin:6px 0}
+.meter .bar{height:10px;background:var(--panel);border-radius:5px;overflow:hidden}
+.meter .bar i{display:block;height:100%;background:var(--muted)}
+.meter.pick{font-weight:700;color:var(--blue)}
+.meter.pick .bar i{background:var(--blue)}
+.meter.hot .bar i{background:var(--red)}
+.meter span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.logbars{margin:18px 0 6px}
+.lrow{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 6.5em;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--rule)}
+.lrow .bar{height:18px;background:var(--panel);border-radius:3px}
+.lrow .bar i{display:block;height:100%;background:var(--blue);border-radius:3px}
+.lrow.red .bar i{background:var(--red)}
+.lrow b{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.gantt{display:grid;grid-template-columns:minmax(0,12em) repeat(10,minmax(0,1fr));gap:6px 3px;align-items:center;margin:18px 0 8px;font-size:14px}
+.gantt .wk{font-size:12.5px;color:var(--muted);text-align:center}
+.gantt .g{height:24px;border-radius:4px;background:var(--blue)}
+.gantt .g.sp{background:var(--red)}
+.gantt .g.lt{background:color-mix(in srgb,var(--blue) 45%,var(--bg))}
+.gantt .lbl{font-weight:500;padding-right:8px}
+@media(max-width:600px){.gantt{grid-template-columns:minmax(0,7em) repeat(10,minmax(0,1fr));font-size:12.5px}.gantt .wk{font-size:11px}}
+.next{display:flex;justify-content:flex-end;margin-top:36px;padding-top:18px;border-top:1px solid var(--rule)}
+.next a{font-weight:700;text-decoration:none;padding:10px 0}
+.next a:hover{text-decoration:underline}
+.src{font-size:14px}
+@media(max-width:600px){table{font-size:13.5px}th,td{padding:8px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.2em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.8em;margin-inline-start:-7.2em;color:var(--muted);font-weight:500;white-space:normal}.stack td:empty{display:none}.steps li{grid-template-columns:3em minmax(0,1fr)}.lrow{grid-template-columns:minmax(0,1fr) 5.5em}.lrow .bar{grid-column:1/-1;grid-row:2}.meter{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 2.6em}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap">
+  <h1>LLM Gateway POC 架構計畫</h1>
+  <p>單一入口、就近進入、本地優先；GPU 塞車時依同模型的餘裕跨區溢流。配額只在入口檢查一次，跨區用每秒異步廣播同步。自研範圍只剩 Global Router 和一層 Quota adapter，其餘用開源元件組合。</p>
+  <p class="meta">草案 · 2026 年 12 月 6 日 · 範圍：新竹 H200（vLLM）、台中 H200（vLLM）、新竹 B300（Dynamo）、高雄地端 Gemini</p>
+ </div>
+</header>
+
+<nav aria-label="章節">
+ <div class="tabs" role="tablist" id="tabs">
+  <button role="tab" id="t-overview" aria-controls="overview">總覽</button>
+  <button role="tab" id="t-architecture" aria-controls="architecture">整體架構</button>
+  <button role="tab" id="t-entry-ha" aria-controls="entry-ha">單一入口與 HA</button>
+  <button role="tab" id="t-network" aria-controls="network">網路與頻寬</button>
+  <button role="tab" id="t-routing" aria-controls="routing">GPU 路由與 EPP</button>
+  <button role="tab" id="t-router-impl" aria-controls="router-impl">Global Router 實作</button>
+  <button role="tab" id="t-quota" aria-controls="quota">TPM／RPM／Budget</button>
+  <button role="tab" id="t-nodejs-async" aria-controls="nodejs-async">node.js 與 Async</button>
+  <button role="tab" id="t-opensource" aria-controls="opensource">開源選型</button>
+  <button role="tab" id="t-roadmap" aria-controls="roadmap">時程與驗收</button>
+ </div>
+</nav>
+
+<main>
+
+<!-- ============ 總覽 ============ -->
+<section class="band" role="tabpanel" id="overview" aria-labelledby="t-overview">
+ <h2>拿掉 FOC 中央繞行，讓請求就近進入、在本區用 GPU，塞車才跨區</h2>
+ <p class="lede">既有架構讓所有請求先繞到 FOC 再轉回各地區，payload 在 WAN 上多走兩趟，路由也看不到 GPU 狀態。新架構把「決策」和「資料」分開：GPU 容量狀態很小，在全域同步；payload 只走最短路徑。</p>
+
+ <figure>
+  <div class="dia">
+  <svg viewBox="0 0 1200 545" role="img" aria-label="多區域 LLM Gateway 架構：client 經 k8gb 進入最近地區的 AI Gateway，在本區 GPU pool 處理；本區飽和時溢流到其他地區同模型的 pool；控制面同步容量與配額狀態，不在請求路徑上。">
+   <defs>
+    <marker id="mb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="fb"/></marker>
+    <marker id="mr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="fr"/></marker>
+    <marker id="mm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" class="fm"/></marker>
+   </defs>
+   <rect class="bx hot" x="490" y="14" width="220" height="46" rx="8"/>
+   <text class="dt" x="600" y="43" text-anchor="middle">Client → llm.corp</text>
+   <line class="lb" x1="600" y1="60" x2="600" y2="90" marker-end="url(#mb)"/>
+   <rect class="bx" x="50" y="94" width="1100" height="42" rx="8"/>
+   <text class="dh" x="68" y="121">k8gb</text>
+   <text class="ds" x="124" y="120">企業 DNS 委派 llm.corp，回傳離 client 最近且健康的 zone VIP（TTL 30 秒）</text>
+   <line class="lb" x1="215" y1="136" x2="215" y2="166" marker-end="url(#mb)"/>
+   <line class="lb" x1="600" y1="136" x2="600" y2="166" marker-end="url(#mb)"/>
+   <line class="lb" x1="985" y1="136" x2="985" y2="166" marker-end="url(#mb)"/>
+
+   <rect class="rg" x="50" y="170" width="330" height="228" rx="10"/>
+   <rect class="rg" x="435" y="170" width="330" height="228" rx="10"/>
+   <rect class="rg" x="820" y="170" width="330" height="228" rx="10"/>
+   <text class="dh" x="64" y="196">新竹</text><text class="ds" x="366" y="196" text-anchor="end">fz1 · fz2 不同站點</text>
+   <text class="dh" x="449" y="196">台中</text><text class="ds" x="751" y="196" text-anchor="end">fz1 · fz2 不同站點</text>
+   <text class="dh" x="834" y="196">高雄</text><text class="ds" x="1136" y="196" text-anchor="end">fz1 · fz2 不同站點</text>
+
+   <rect class="bx hot" x="64" y="210" width="144" height="58" rx="7"/><text class="dt" x="136" y="235" text-anchor="middle">AI GW fz1</text><text class="ds" x="136" y="255" text-anchor="middle">authz · router</text>
+   <rect class="bx hot" x="222" y="210" width="144" height="58" rx="7"/><text class="dt" x="294" y="235" text-anchor="middle">AI GW fz2</text><text class="ds" x="294" y="255" text-anchor="middle">authz · router</text>
+   <rect class="bx hot" x="449" y="210" width="144" height="58" rx="7"/><text class="dt" x="521" y="235" text-anchor="middle">AI GW fz1</text><text class="ds" x="521" y="255" text-anchor="middle">authz · router</text>
+   <rect class="bx hot" x="607" y="210" width="144" height="58" rx="7"/><text class="dt" x="679" y="235" text-anchor="middle">AI GW fz2</text><text class="ds" x="679" y="255" text-anchor="middle">authz · router</text>
+   <rect class="bx hot" x="834" y="210" width="144" height="58" rx="7"/><text class="dt" x="906" y="235" text-anchor="middle">AI GW fz1</text><text class="ds" x="906" y="255" text-anchor="middle">authz · router</text>
+   <rect class="bx hot" x="992" y="210" width="144" height="58" rx="7"/><text class="dt" x="1064" y="235" text-anchor="middle">AI GW fz2</text><text class="ds" x="1064" y="255" text-anchor="middle">authz · router</text>
+
+   <path class="lb" d="M136,268V284H294V268M136,284V298M294,284V298" marker-end="url(#mb)"/>
+   <line class="lb" x1="136" y1="284" x2="136" y2="298" marker-end="url(#mb)"/>
+   <path class="lb" d="M521,268V284H679V268M600,284V298" marker-end="url(#mb)"/>
+   <path class="lb" d="M906,268V284H1064V268M985,284V298" marker-end="url(#mb)"/>
+
+   <rect class="bx" x="64" y="302" width="144" height="58" rx="7"/><text class="dt" x="136" y="327" text-anchor="middle">Dynamo · B300</text><text class="ds" x="136" y="347" text-anchor="middle">KV router</text>
+   <rect class="bx" x="222" y="302" width="144" height="58" rx="7"/><text class="dt" x="294" y="327" text-anchor="middle">vLLM · H200</text><text class="ds" x="294" y="347" text-anchor="middle">InferencePool + EPP</text>
+   <rect class="bx" x="449" y="302" width="302" height="58" rx="7"/><text class="dt" x="600" y="327" text-anchor="middle">vLLM · H200</text><text class="ds" x="600" y="347" text-anchor="middle">InferencePool + EPP</text>
+   <rect class="bx" x="834" y="302" width="302" height="58" rx="7"/><text class="dt" x="985" y="327" text-anchor="middle">地端 Gemini</text><text class="ds" x="985" y="347" text-anchor="middle">LiteLLM adapter · 併發上限</text>
+
+   <text class="ds" x="64" y="386">B300 與 H200 不共用權重</text>
+   <text class="ds" x="449" y="386">和新竹 H200 是等價群組</text>
+   <text class="ds" x="834" y="386">看不到 GPU 指標，用被動訊號</text>
+
+   <path class="lr" d="M449,232H408V338H370" marker-end="url(#mr)"/>
+   <text class="dr" x="408" y="292" text-anchor="middle">溢流</text>
+   <line class="lm" x1="751" y1="239" x2="834" y2="239"/>
+   <text class="ds" x="792" y="230" text-anchor="middle">mesh</text>
+
+   <line class="lm" x1="215" y1="430" x2="215" y2="402" marker-end="url(#mm)"/>
+   <line class="lm" x1="600" y1="430" x2="600" y2="402" marker-end="url(#mm)"/>
+   <line class="lm" x1="985" y1="430" x2="985" y2="402" marker-end="url(#mm)"/>
+   <rect class="cp" x="50" y="430" width="1100" height="102" rx="10"/>
+   <text class="dt" x="66" y="453">控制面（不在 hot path 上）</text>
+   <rect class="bx" x="64" y="464" width="344" height="56" rx="7"/><text class="dt" x="80" y="487">容量狀態：collector → NATS KV</text><text class="ds" x="80" y="507">讀 EPP／Dynamo／Gemini 指標，每秒發佈</text>
+   <rect class="bx" x="428" y="464" width="344" height="56" rx="7"/><text class="dt" x="444" y="487">配額：Quota adapter + Gubernator</text><text class="ds" x="444" y="507">本地計數，跨 zone 每秒異步同步</text>
+   <rect class="bx" x="792" y="464" width="344" height="56" rx="7"/><text class="dt" x="808" y="487">結算與設定：OpenMeter · ArgoCD</text><text class="ds" x="808" y="507">Budget ledger · Model Catalog CRD</text>
+  </svg>
+  </div>
+  <figcaption>藍線是一般請求路徑，紅線是溢流範例：台中的 H200 飽和時，台中 AI GW 直接把請求送到新竹的 H200 pool，不經過新竹的 AI GW（反方向同理）。虛線是控制面，只同步容量和用量，不承載 payload。</figcaption>
+ </figure>
+
+ <h3>每項需求怎麼解</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>需求</th><th>解法</th><th>細節</th></tr></thead>
+  <tbody>
+   <tr><td>1 單一 endpoint</td><td>一個網域 <code>llm.corp</code>，OpenAI-compatible API；k8gb 依 client 子網回傳最近地區；同網域依 path 分流 sync、async、key 管理</td><td><a href="#entry-ha">單一入口與 HA</a></td></tr>
+   <tr><td>2 TPM／RPM／Budget</td><td>只在入口的 AI GW 檢查一次（ext_authz → Quota adapter）；計數用 Gubernator，跨 zone 每秒異步同步；Budget 由 OpenMeter ledger 結算</td><td><a href="#quota">TPM／RPM／Budget</a></td></tr>
+   <tr><td>3 運行在 k8s、兩個 zone</td><td>每個 zone 是獨立的 k8gb 成員和 InferencePool；Istio multi-cluster 加 locality failover；ArgoCD 管設定</td><td><a href="#architecture">整體架構</a></td></tr>
+   <tr><td>4 HA、不中斷</td><td>每層都有降級方式：EPP FailOpen、router failure_mode_allow、配額退回本地限流、路由表 fail-static；串流只在第一個 token 前換 pool</td><td><a href="#entry-ha">單一入口與 HA</a></td></tr>
+   <tr><td>5 網路延遲與頻寬</td><td>就近進入、本地優先；跨區只多一跳；KV cache 永不出 cluster；大 payload 偏好本地；多模態改傳 URL</td><td><a href="#network">網路與頻寬</a></td></tr>
+   <tr><td>6 找到 GPU 最充裕的地方</td><td>兩層排程：Global Router 依同群組 pool 的絕對餘裕選 pool，EPP／Dynamo 在 pool 內挑 pod；async 改成讓有空的地區自己來拉</td><td><a href="#routing">GPU 路由與 EPP</a></td></tr>
+  </tbody>
+ </table></div>
+
+ <div class="grid2">
+  <div>
+   <h3>既有架構的問題</h3>
+   <div class="tw"><table class="stack">
+    <thead><tr><th>問題</th><th>影響</th></tr></thead>
+    <tbody>
+     <tr><td>所有請求先繞到 FOC</td><td>payload 在 WAN 上多走兩趟</td></tr>
+     <tr><td>兩層 LiteLLM</td><td>多一跳；Python 在高併發 SSE 下效能難控制</td></tr>
+     <tr><td>路由看不到 GPU</td><td>只知道自己 instance 的視角，不知道 vLLM 的 queue 和 KV cache</td></tr>
+     <tr><td>限流共用跨站 Redis</td><td>每個請求多一次跨站 RTT，Redis 成為單點</td></tr>
+     <tr><td>FOC 是唯一入口</td><td>FOC 出事，整個服務中斷</td></tr>
+    </tbody>
+   </table></div>
+  </div>
+  <div>
+   <h3>設計原則</h3>
+   <ol>
+    <li><b>控制面和資料面分開。</b>容量狀態全域同步，payload 走最短路徑。</li>
+    <li><b>就近進入、本地優先、塞車才溢流。</b></li>
+    <li><b>Hot path 上不做跨區同步呼叫。</b>驗證、限流、路由都查本地。</li>
+    <li><b>兩層排程。</b>全域選 pool，區內選 pod。</li>
+    <li><b>壞掉時降級，不中斷。</b>控制面掛了，資料面用最後一份已知狀態繼續跑。</li>
+   </ol>
+  </div>
+ </div>
+
+ <h3>已確認的前提</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>問題</th><th>答案</th><th>對設計的影響</th></tr></thead>
+  <tbody>
+   <tr><td>高雄 Gemini 在哪裡</td><td>地端</td><td>高雄是正式地區；Gemini 是沒有 GPU 指標的 pool，用延遲、錯誤率、adaptive concurrency 判斷容量</td></tr>
+   <tr><td>node.js 負責什麼</td><td>提供 sync／async 介面，建立 LiteLLM virtual key</td><td>node.js 保留但退出 sync hot path，轉為 async 調度和 key 管理；既有 key 不用重發</td></tr>
+   <tr><td>B300 和 H200 能否跑同一份權重</td><td>不能</td><td>兩者不能互相溢流；可以跨區備援的只有新竹 H200 ↔ 台中 H200；降級要靠 alias 且由 client 同意</td></tr>
+   <tr><td>有沒有 GSLB／Anycast</td><td>沒有</td><td>單一入口用 k8gb 自建，企業 DNS 只需要一筆 NS 委派</td></tr>
+   <tr><td>Prompt 能否跨區傳送</td><td>可以</td><td>跨區溢流沒有法規限制；稽核 log 可以集中，但要異步寫入</td></tr>
+  </tbody>
+ </table></div>
+</section>
+
+<!-- ============ 整體架構 ============ -->
+<section class="band" role="tabpanel" id="architecture" aria-labelledby="t-architecture" hidden>
+ <h2>AI Gateway 只在入口區管 policy，Inference Gateway 貼近 GPU 管排程</h2>
+ <p class="lede">把 gateway 拆成兩種角色，就不會再出現「兩層 LiteLLM」。請求跨區時，入口區的 AI Gateway 直接打遠端的 Inference Gateway，policy 只處理一次。</p>
+
+ <div class="tw"><table class="stack">
+  <thead><tr><th>角色</th><th>執行位置</th><th>負責</th><th>元件</th></tr></thead>
+  <tbody>
+   <tr><td>AI Gateway</td><td>請求進入的那一區、那個 zone</td><td>驗證、TPM／RPM／Budget、選 pool、協定正規化、第一個 token 前的備援</td><td>Envoy AI Gateway v1.x + ext_authz（Quota adapter）+ ext_proc（Global Router）</td></tr>
+   <tr><td>Inference Gateway</td><td>每個有 GPU 的 zone</td><td>在 pool 內挑 pod、依優先權丟棄、只接受 AI GW 的 mTLS 身分</td><td>Istio Gateway + InferencePool/EPP；Dynamo Frontend；高雄是 LiteLLM adapter</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>各層元件</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>層</th><th>元件</th><th>說明</th></tr></thead>
+  <tbody>
+   <tr><td>入口</td><td>k8gb + MetalLB VIP</td><td>每個 zone 一個 k8gb 成員，DNS 一次回傳最近地區兩個 zone 的 IP</td></tr>
+   <tr><td>Policy</td><td>Envoy AI Gateway、Quota adapter、Gubernator</td><td>每個 zone 至少 2 個 replica，無狀態</td></tr>
+   <tr><td>全域路由</td><td>Global Router（ext_proc）</td><td>自研；只看 header，回傳路由決策，bytes 由 Envoy 搬</td></tr>
+   <tr><td>區內排程</td><td>GIE InferencePool + EPP（或 llm-d）、Dynamo KV router</td><td>依 queue、KV 使用率、prefix 命中挑 pod</td></tr>
+   <tr><td>後端</td><td>vLLM（H200）、Dynamo（B300）、地端 Gemini</td><td>Gemini 經 LiteLLM adapter 轉譯</td></tr>
+   <tr><td>Mesh</td><td>Istio multi-cluster（multi-primary + east-west gateway）</td><td>mTLS、locality failover、outlier detection</td></tr>
+   <tr><td>控制面</td><td>capacity collector、NATS JetStream、OpenMeter、ArgoCD</td><td>NATS 同時承載容量狀態（KV）和 async 任務佇列</td></tr>
+   <tr><td>觀測</td><td>OpenTelemetry、Prometheus、Langfuse</td><td>GenAI semantic conventions；log 本文異步寫入</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>一個請求怎麼走</h3>
+ <ol class="steps">
+  <li><b>①</b><div>Client 經 k8gb 進到<b>台中 fz1 的 AI GW</b>，也就是離它最近的一區。</div></li>
+  <li><b>②</b><div>本地完成驗證、RPM +1、TPM 預扣、Budget 檢查，只查同 zone 的 Quota adapter 和 Gubernator，約 1–2ms。</div></li>
+  <li><b>③</b><div>Global Router 判斷：台中 H200 壓力 0.92 已飽和，新竹 H200 fz1 只有 0.46，選新竹（數字為示意）。</div></li>
+  <li><b>④</b><div>經 mesh east-west gateway（mTLS、HTTP/2、大 body 壓縮）<b>直接送到新竹的 Inference GW</b>，由新竹的 EPP 挑出 KV cache 命中的 pod。</div></li>
+  <li><b>⑤</b><div>串流回傳給 client；用實際 usage 校正 TPM，成本依實際 pool 單價計算，usage event 寫進 OpenMeter。</div></li>
+ </ol>
+
+ <h3>同一個網域，依 path 分流</h3>
+ <div class="code"><div class="cap"><span>路由規則</span><button type="button">複製</button></div><pre><code>https://llm.corp
+ ├─ /v1/chat/completions, /v1/completions, /v1/embeddings  ─▶ Envoy AI GW（sync，hot path）
+ ├─ /v1/async/*（或 /v1/batches、/v1/files）              ─▶ node.js Async Service
+ └─ /admin/keys/*                                          ─▶ node.js Key Service</code></pre></div>
+</section>
+
+<!-- ============ 單一入口與 HA ============ -->
+<section class="band" role="tabpanel" id="entry-ha" aria-labelledby="t-entry-ha" hidden>
+ <h2>沒有 GSLB 也能有單一入口：k8gb 自建，任何一層故障都只降級</h2>
+ <p class="lede">企業 DNS 只需要一筆 NS 委派。就算 DNS 快取指到不是最佳的地區，那一區的 AI GW 仍會把請求轉給對的 pool，只是多一跳，不會失敗。</p>
+
+ <div class="code"><div class="cap"><span>k8gb DNS 委派</span><button type="button">複製</button></div><pre><code>企業 DNS（Infoblox / BIND / Windows DNS）
+  └─ NS 委派  llm.corp  ─▶  各 zone 的 k8gb CoreDNS（MetalLB 對外露出 IP）
+                              │ 各成員互相交換健康狀態
+                              ▼
+        回應 = 離 client 最近、而且健康的那一區 fz1 / fz2 VIP</code></pre></div>
+
+ <ul>
+  <li><b>判斷「最近」</b>：用 k8gb 的 geoip 策略，自己做一份 mmdb，把各廠區子網對應到地區（例如新竹辦公網 → 新竹）。</li>
+  <li><b>健康檢查</b>：k8gb 看後端 Service 有沒有 ready endpoint，所以 AI GW 的 readiness probe 要做成 deep check：gateway 正常，而且至少一個 pool 可達。</li>
+  <li><b>TTL 30 秒</b>，搭配 client SDK 的 retry。</li>
+  <li><b>遷移期間</b>把 FOC 當成一個沒有 GPU 的地區接進 k8gb，舊 client 不用改。</li>
+ </ul>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>備選</th><th>做法</th><th>取捨</th></tr></thead>
+  <tbody>
+   <tr><td>Split-horizon DNS</td><td>依查詢來源子網回傳本區 VIP，故障時用 script 加 external-dns 改記錄</td><td>比較輕，但切換慢、容易出錯</td></tr>
+   <tr><td>Client SDK 多 endpoint</td><td>SDK 內建地區清單，依序嘗試</td><td>當關鍵應用的第二道保險，和 k8gb 並用</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>故障情境與行為</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>故障</th><th>行為</th></tr></thead>
+  <tbody>
+   <tr><td>Gateway pod 掛掉</td><td>每個 zone 至少 2 個 replica，HPA、PDB、topologySpread；mesh outlier detection 剔除</td></tr>
+   <tr><td>單一 zone 掛掉</td><td>Istio locality failover 切到同區另一個 zone；k8gb 健康檢查更新 DNS</td></tr>
+   <tr><td>整個地區掛掉</td><td>k8gb 把流量導到其他地區；其他區的 router 把該區 pool 標成不健康</td></tr>
+   <tr><td>某個 GPU pool 飽和或掛掉</td><td>Global Router 溢流到同群組其他 pool；Envoy 在第一個 token 前 retry 到備援 pool</td></tr>
+   <tr><td>EPP 掛掉</td><td><code>failureMode: FailOpen</code>，gateway 退回隨機挑 pod</td></tr>
+   <tr><td>Global Router 掛掉</td><td>ext_proc <code>failure_mode_allow: true</code>，走沒有路由 header 的預設路由：直接送本區 pool</td></tr>
+   <tr><td>NATS（容量狀態）掛掉</td><td>路由表保持最後狀態，5 秒後信心值開始衰減，30 秒後退回靜態權重</td></tr>
+   <tr><td>Gubernator／Redis 掛掉</td><td>退回 process 內本地限流，每個 replica 額度 = 上限 ÷ replica 數</td></tr>
+   <tr><td>Key DB 掛掉</td><td>繼續用記憶體快取的 key；Postgres 用 CloudNativePG，fz1 primary、fz2 replica</td></tr>
+   <tr><td>跨區網路分區</td><td>配額進入保守模式（見 <a href="#quota">TPM／RPM／Budget</a>）；路由只看得到本側 pool</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>長連線串流的規則</h3>
+ <ul>
+  <li><b>只在送出第一個 token 前 retry 或換 pool。</b>串流開始後失敗，就送 error event，由 client 重試。Envoy 只在送出 response header 前 retry，剛好符合這個語意。</li>
+  <li>分層 timeout：connect 1 秒、TTFT 30 秒、stream idle 60 秒。</li>
+  <li>部署時要讓進行中的串流跑完：</li>
+ </ul>
+ <div class="code"><div class="cap"><span>Deployment 片段</span><button type="button">複製</button></div><pre><code>spec:
+  strategy:
+    rollingUpdate: { maxUnavailable: 0, maxSurge: 1 }
+  template:
+    spec:
+      terminationGracePeriodSeconds: 600   # 至少等於最長生成時間
+      containers:
+      - name: gateway
+        lifecycle:
+          preStop:
+            exec: { command: ["/bin/sh", "-c", "curl -s -XPOST localhost:19000/drain_listeners?graceful; sleep 590"] }</code></pre></div>
+</section>
+
+<!-- ============ 網路與頻寬 ============ -->
+<section class="band" role="tabpanel" id="network" aria-labelledby="t-network" hidden>
+ <h2>跨區只傳 token；KV cache 比 prompt 大 8 萬倍，永遠不出 cluster</h2>
+ <p class="lede">純文字 payload 很小，跨區溢流的頻寬成本可以接受。真正會壓垮網路的是 KV cache 傳輸、多模態檔案和 log，這三樣都要留在本地。</p>
+
+ <figure>
+  <div class="logbars" role="img" aria-label="各類資料量的對數比較：輸出串流約 16KB，128K token prompt 約 500KB，一張 base64 圖片約 5MB，Llama-70B 128K context 的 KV cache 約 40GB。">
+   <div class="lrow"><span>輸出串流（約 4K token）</span><div class="bar"><i style="width:15%"></i></div><b>約 16 KB</b></div>
+   <div class="lrow"><span>Prompt（128K token）</span><div class="bar"><i style="width:34%"></i></div><b>約 500 KB</b></div>
+   <div class="lrow"><span>一張圖片（base64）</span><div class="bar"><i style="width:46%"></i></div><b>約 5 MB</b></div>
+   <div class="lrow red"><span>KV cache（Llama-70B、BF16、128K context）</span><div class="bar"><i style="width:95%"></i></div><b>約 40 GB</b></div>
+  </div>
+  <figcaption>對數刻度。KV cache 每個 token 約 320KB（80 layers × 8 KV heads × 128 dim × K、V 兩份 × 2 bytes）。圖片大小為典型值。</figcaption>
+ </figure>
+
+ <h3>六項措施</h3>
+ <ol>
+  <li><b>KV 傳輸絕不跨區。</b>Dynamo 的 P/D 分離（NIXL）和 KV routing 限制在同一個 cluster、同一個 RDMA domain。</li>
+  <li><b>就近進入加本地優先</b>，消除 hairpin；跨區時 AI GW 直接打遠端的 Inference GW，只有一跳。</li>
+  <li><b>路由考量 payload 大小</b>：大請求（例如超過 256KB，或多模態）提高留在本地的權重。</li>
+  <li><b>多模態改傳 URL</b>：client 先上傳到區域物件儲存（Ceph、MinIO），請求只帶 URL，路由優先選資料所在地區。</li>
+  <li><b>跨區傳輸優化</b>：大 body 開 zstd／gzip（prompt 通常能壓 3–4 倍）；HTTP/2 長連線池、mTLS session 重用；SSE 關掉 buffering。</li>
+  <li><b>Log 異步</b>：prompt 可以跨區，所以稽核 log 可以集中，但要經 Kafka 異步寫入，不拖慢 hot path。</li>
+ </ol>
+
+ <div class="key"><p><b>路由權重的關鍵觀察</b>：台灣境內跨站 RTT 約 2–8ms，GPU queue 的等待卻是百毫秒到秒級。所以評分時<b>容量的權重應該遠大於 RTT</b>。跨區真正的成本在頻寬和故障範圍，不在延遲。</p></div>
+</section>
+
+<!-- ============ GPU 路由與 EPP ============ -->
+<section class="band" role="tabpanel" id="routing" aria-labelledby="t-routing" hidden>
+ <h2>兩層排程：Global Router 選 pool，EPP 選 pod</h2>
+ <p class="lede">EPP（Gateway API Inference Extension 的 InferencePool + Endpoint Picker）很擅長在同一個 cluster 裡挑 pod，但 InferencePool 只能選同 cluster 的 pod。跨區選 pool 交給自研的 Global Router，兩者都是掛在 Envoy 上的 ext_proc。</p>
+
+ <div class="route" role="img" aria-label="兩層排程示意：請求進入台中，Global Router 比較四個 H200 pool 的壓力後選中新竹 fz1，新竹的 EPP 再挑出 prefix cache 命中的 pod。">
+  <div class="stn">
+   <h4>請求</h4>
+   <p style="margin:0"><code>model=llama-3.3-70b</code><br>進入台中 fz1 的 AI GW<br>payload 18 KB，互動式</p>
+  </div>
+  <div class="stn">
+   <h4>Global Router：比較同群組 pool 的壓力</h4>
+   <div class="meter hot"><span>台中 H200 fz1（本地）</span><div class="bar"><i style="width:92%"></i></div><span>0.92</span></div>
+   <div class="meter hot"><span>台中 H200 fz2</span><div class="bar"><i style="width:88%"></i></div><span>0.88</span></div>
+   <div class="meter pick"><span>新竹 H200 fz1 ← 選中</span><div class="bar"><i style="width:46%"></i></div><span>0.46</span></div>
+   <div class="meter"><span>新竹 H200 fz2</span><div class="bar"><i style="width:61%"></i></div><span>0.61</span></div>
+  </div>
+  <div class="stn">
+   <h4>EPP（新竹 fz1）：挑 pod</h4>
+   <div class="meter"><span>pod-1 queue 6</span><div class="bar"><i style="width:70%"></i></div><span>0.70</span></div>
+   <div class="meter pick"><span>pod-3 prefix 命中</span><div class="bar"><i style="width:38%"></i></div><span>0.38</span></div>
+   <div class="meter"><span>pod-4 queue 2</span><div class="bar"><i style="width:44%"></i></div><span>0.44</span></div>
+  </div>
+ </div>
+ <p class="src" style="color:var(--muted)">圖中數字為示意。B300 不在這個群組裡，因為它和 H200 不共用權重。</p>
+
+ <h3>EPP 能涵蓋哪些需求</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>需求</th><th>EPP</th><th>說明</th></tr></thead>
+  <tbody>
+   <tr><td>1 單一 endpoint</td><td><span class="pill no">不行</span></td><td>DNS（k8gb）和 Gateway 的工作</td></tr>
+   <tr><td>2 TPM／RPM／Budget</td><td><span class="pill part">部分</span></td><td>只有優先權和滿載時丟棄，能保護 GPU，不是配額</td></tr>
+   <tr><td>3 運行在 k8s</td><td><span class="pill ok">可以</span></td><td>本來就是 CRD 加 Gateway API</td></tr>
+   <tr><td>4 HA</td><td><span class="pill part">部分</span></td><td>FailOpen 讓 EPP 掛掉時仍能隨機挑 pod；跨 cluster failover 不在它的範圍</td></tr>
+   <tr><td>5 網路延遲</td><td><span class="pill part">部分</span></td><td>prefix 親和減少重算；不知道 WAN 的存在</td></tr>
+   <tr><td>6 GPU 路由</td><td><span class="pill part">區內可以</span></td><td>區內依 queue、KV、prefix 挑 pod；跨區不行</td></tr>
+  </tbody>
+ </table></div>
+ <p>EPP 在這個架構還有第二個用途：它本來就高頻抓取每個 vLLM pod 的指標，也輸出 pool 層級匯總（例如 <code>inference_pool_average_kv_cache_utilization</code>、<code>inference_pool_average_queue_size</code>、<code>inference_pool_ready_pods</code>，名稱依版本確認），capacity collector 直接讀這些即可。</p>
+
+ <h3>模型等價群組</h3>
+ <p>只有權重、版本、量化方式、tokenizer、最大 context 都一致的 pool 才算同一個模型，用 <code>modelDigest</code> 強制檢查。指定具體模型名稱是嚴格模式，絕不換模型；用 alias 才代表 client 同意降級。</p>
+ <div class="code"><div class="cap"><span>Model Catalog（ModelRoute CRD）</span><button type="button">複製</button></div><pre><code>- canonical: llama-3.3-70b-instruct        # H200 群組：可以跨區互相溢流
+  modelDigest: sha256:...
+  pools: [hsinchu-h200-fz1, hsinchu-h200-fz2, taichung-h200-fz1, taichung-h200-fz2]
+- canonical: &lt;b300-model&gt;                   # B300 群組：只在 Dynamo 叢集內排程
+  pools: [hsinchu-b300]
+- canonical: gemini-&lt;ver&gt;                   # 高雄地端
+  pools: [kaohsiung-gemini]
+- alias: chat-large                         # 只有用 alias 的 client 才接受降級
+  primary: &lt;b300-model&gt;
+  fallback: [llama-3.3-70b-instruct]</code></pre></div>
+ <div class="note"><p><b>風險</b>：如果 B300 只在新竹的一個 zone，那個模型沒有跨站 HA。需要在架構審查時明確接受，或在 fz2 也放 B300 節點，或靠 alias 降級。</p></div>
+
+ <h3>各後端怎麼接</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>後端</th><th>接法</th></tr></thead>
+  <tbody>
+   <tr><td>新竹、台中 H200（vLLM）</td><td>InferencePool + EPP，標準用法；每個 zone 一個 pool</td></tr>
+   <tr><td>新竹 B300（Dynamo）</td><td>POC 先讓 Dynamo Frontend 掛在一般 Service 後面，用內建 KV router；Dynamo 和 GIE 的 EPP 整合依版本再評估</td></tr>
+   <tr><td>高雄地端 Gemini</td><td>不適用 InferencePool（不是 k8s pod）；用 AI GW 的外部 Backend 加 LiteLLM adapter，開 adaptive concurrency（AIMD）保護後端並估計容量</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>CRD 範例</h3>
+ <p><code>InferencePool</code> 已 GA（<code>inference.networking.k8s.io/v1</code>），<code>InferenceObjective</code> 等其他 CRD 還在 alpha，欄位請依安裝版本確認。</p>
+ <div class="code"><div class="cap"><span>InferencePool：每個 zone 各一個</span><button type="button">複製</button></div><pre><code>apiVersion: inference.networking.k8s.io/v1
+kind: InferencePool
+metadata:
+  name: llama70b-h200-fz1
+  namespace: llm
+spec:
+  selector:
+    matchLabels:
+      app: vllm-llama70b
+      topology.corp/zone: fz1
+  targetPorts:
+  - number: 8000
+  endpointPickerRef:
+    name: llama70b-h200-fz1-epp
+    port:
+      number: 9002
+    failureMode: FailOpen        # EPP 掛掉時不中斷服務</code></pre></div>
+ <div class="code"><div class="cap"><span>InferenceObjective：互動式和 batch</span><button type="button">複製</button></div><pre><code>apiVersion: inference.networking.x-k8s.io/v1alpha2
+kind: InferenceObjective
+metadata: { name: interactive, namespace: llm }
+spec:
+  priority: 100
+  poolRef: { name: llama70b-h200-fz1 }
+---
+apiVersion: inference.networking.x-k8s.io/v1alpha2
+kind: InferenceObjective
+metadata: { name: batch, namespace: llm }
+spec:
+  priority: -10                  # 負數 = sheddable，滿載時優先被拒絕
+  poolRef: { name: llama70b-h200-fz1 }</code></pre></div>
+ <p>AI GW 依請求來源加上 objective header：sync 請求是 <code>interactive</code>，async dispatcher 送出的是 <code>batch</code>。「async 只吃空檔」的規則因此在 pod 層由 EPP 再保證一次。</p>
+ <div class="code"><div class="cap"><span>HTTPRoute：依模型名稱導到 pool</span><button type="button">複製</button></div><pre><code>apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata: { name: llama70b, namespace: llm }
+spec:
+  parentRefs:
+  - name: inference-gw
+  rules:
+  - matches:
+    - headers:
+      - name: X-Gateway-Model-Name     # 由 Body-Based Router 或 AI GW 從 body 解析
+        value: llama-3.3-70b-instruct
+    backendRefs:
+    - group: inference.networking.k8s.io
+      kind: InferencePool
+      name: llama70b-h200-fz1</code></pre></div>
+ <div class="code"><div class="cap"><span>EndpointPickerConfig（plugin 名稱依版本確認）</span><button type="button">複製</button></div><pre><code>apiVersion: inference.networking.x-k8s.io/v1alpha1
+kind: EndpointPickerConfig
+plugins:
+- type: queue-scorer
+- type: kv-cache-utilization-scorer
+- type: prefix-cache-scorer
+- type: max-score-picker
+schedulingProfiles:
+- name: default
+  plugins:
+  - { pluginRef: queue-scorer, weight: 1 }
+  - { pluginRef: kv-cache-utilization-scorer, weight: 1 }
+  - { pluginRef: prefix-cache-scorer, weight: 2 }   # 多輪對話、共用 system prompt 時加重
+  - { pluginRef: max-score-picker }</code></pre></div>
+ <p>需要精準的 prefix cache 命中（用 vLLM 的 KV events 建立索引），可以改用 llm-d 的 EPP。</p>
+
+ <h3>為什麼跨區不用 EPP</h3>
+ <ul>
+  <li>InferencePool 和 EPP 的範圍都是單一 cluster。</li>
+  <li>GKE 有 multi-cluster Inference Gateway，做的正是依 KV cache 把請求送到容量最多的 cluster，驗證了這個方向，但只能在 GKE 上用。上游沒有可以用在地端的 multi-cluster 規格。</li>
+  <li>就算日後有了，它處理的是轉送，不處理「該不該跨區」：本地優先、hysteresis、payload 大小、頻寬成本。這部分仍由 Global Router 負責。</li>
+ </ul>
+</section>
+
+<!-- ============ Global Router 實作 ============ -->
+<section class="band" role="tabpanel" id="router-impl" aria-labelledby="t-router-impl" hidden>
+ <h2>Global Router 只回傳決策：讀 header、改路由，bytes 交給 Envoy</h2>
+ <p class="lede">router 不在資料路徑上，效能和 SSE 都交給 Envoy。只看 header、不讀 body，決策 p99 可以壓在 1ms 以內。</p>
+
+ <div class="tw"><table class="stack">
+  <thead><tr><th>負責</th><th>不負責</th></tr></thead>
+  <tbody>
+   <tr><td>依容量、距離、payload 大小、優先權、親和性選 pool</td><td>驗證、TPM／RPM／Budget</td></tr>
+   <tr><td>本地優先、hysteresis、按比例溢流</td><td>在 pool 內挑 pod（EPP）</td></tr>
+   <tr><td>指定第一個 token 前的備援 pool</td><td>轉送 payload、處理 SSE（Envoy）</td></tr>
+   <tr><td>記錄每個決策的原因</td><td>協定轉譯（AI GW、LiteLLM adapter）</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>三個關鍵決定</h3>
+ <ol>
+  <li><b>ext_proc 只回傳決策，不當 proxy。</b>改 header 後讓 Envoy 重新比對路由，Envoy AI Gateway 和 GIE 的 Body-Based Router 也是這個做法。</li>
+  <li><b>只看 header。</b><code>model</code> 已由 AI GW 從 body 解析成 header，大小看 <code>content-length</code>，tenant 和 priority 由 ext_authz 注入。</li>
+  <li><b>完成事件走 gRPC Access Log（ALS）。</b>用來修正「自己送出、還在進行中的請求數」，並取得被動健康訊號。</li>
+ </ol>
+
+ <div class="code"><div class="cap"><span>決策與資料分開</span><button type="button">複製</button></div><pre><code> EPP pool 指標 ─┐
+ Dynamo 指標 ──┼─▶ capacity-collector（每個 zone）─▶ NATS JetStream KV（每 1 秒，TTL 5 秒）
+ Gemini 被動訊號┘                                          │ watch
+ ModelRoute CRD ─▶ router-controller ─▶ Envoy Gateway 路由資源     ▼（記憶體快照，原子替換）
+Client ─▶ Envoy AI GW ─▶ ext_authz ─▶ ext_proc：router ─▶ 設定 x-llmgw-route + clear_route_cache
+                                          Envoy 依 header 重新比對路由
+                                            ├─▶ 本區 InferencePool（EPP）
+                                            └─▶ 遠端 Inference GW（mesh，主要 + 備援）
+         ALS 回饋：完成、狀態碼、TTFT、usage ─▶ router</code></pre></div>
+
+ <h3>元件</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>元件</th><th>部署</th><th>職責</th></tr></thead>
+  <tbody>
+   <tr><td><code>capacity-collector</code></td><td>每個 zone 2 個 replica，leader election</td><td>讀 EPP、Dynamo、Gemini adapter 指標，算出 PoolState，寫入 NATS KV <code>pool.&lt;model&gt;.&lt;pool&gt;</code></td></tr>
+   <tr><td><code>router</code></td><td>每個 zone 至少 3 個 replica，和 AI GW 同 zone</td><td>ext_proc gRPC server 加 ALS receiver；watch NATS KV 維持記憶體快照；做決策</td></tr>
+   <tr><td><code>router-controller</code></td><td>每個 cluster 1 個 active</td><td>watch ModelRoute、RouterPolicy CRD，產生 HTTPRoute／AIGatewayRoute、遠端 Backend、retry 和 outlier policy</td></tr>
+  </tbody>
+ </table></div>
+
+ <div class="code"><div class="cap"><span>PoolState</span><button type="button">複製</button></div><pre><code>type PoolState struct {
+    Pool         string    // taichung-h200-fz2
+    Model        string    // canonical model
+    Region, Zone string
+    Engine       string    // vllm | dynamo | gemini
+    ReadyEPs     int
+    CapacityTPS  float64   // 壓測得到的基準吞吐量，用來把 H200 / B300 標準化
+    Pressure     float64   // 0~1+，依引擎正規化
+    QueueDepth   float64
+    KVUtil       float64
+    TTFTp90      float64   // 最近 30 秒
+    ErrRate      float64
+    UpdatedAt    time.Time
+}</code></pre></div>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>引擎</th><th>Pressure 計算</th></tr></thead>
+  <tbody>
+   <tr><td>vLLM（EPP）</td><td><code>max(queue/queue_limit, kv_util, running/max_num_seqs)</code></td></tr>
+   <tr><td>Dynamo</td><td>同樣概念，取 frontend／KV router 的 queue 和 KV 使用率</td></tr>
+   <tr><td>Gemini</td><td><code>inflight / adaptive_concurrency_limit</code></td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>路由怎麼落地</h3>
+ <p>每個（model, 主要 pool）組合產生一條路由：主要 pool 是 priority 0，靜態距離最近的同群組 pool 當備援 priority 1。Retry 只在 connect-failure、reset、503，而且還沒送出 response header 前觸發。每個模型的 pool 不超過 4 個，組合數量很小。另外保留一條沒有 header 時直接送本區 pool 的預設路由。</p>
+ <div class="code"><div class="cap"><span>產生的路由（示意）</span><button type="button">複製</button></div><pre><code>- matches:
+  - headers:
+    - name: x-llmgw-route
+      value: llama-3.3-70b.taichung-h200-fz1
+  backendRefs:
+  - name: taichung-h200-fz1    # 本區 InferencePool
+    priority: 0
+  - name: hsinchu-h200-fz1     # 遠端 Inference GW（mesh）
+    priority: 1</code></pre></div>
+
+ <h3>決策演算法</h3>
+ <div class="code"><div class="cap"><span>Decide 與 score</span><button type="button">複製</button></div><pre><code>func (r *Router) Decide(in Input, s *Snapshot) Decision {
+    g := s.Group(in.Model)
+    if g == nil { return r.defaultRoute(in, "unknown-model") }
+
+    cands := g.Eligible(s.Now, in.Priority)   // 健康、沒過期、batch 只能用 headroom &gt; 30% 的 pool
+    if len(cands) == 0 { return r.shedOrAlias(in) }  // 429，或 alias 降級（需 tenant 同意）
+
+    local := g.LocalPool(r.zone)
+    if r.hyst.StayLocal(in.Model, local) {    // 狀態機：LOCAL / SPILLING
+        return r.route(local, "local")
+    }
+    if rand.Float64() &gt; r.hyst.SpillRatio(in.Model) {   // 只送出 spillRatio 比例
+        return r.route(local, "local-under-spill")
+    }
+    if p := r.affinity.Lookup(in.SessionKey, cands); p != nil {   // bounded-load consistent hash
+        return r.route(p, "affinity")
+    }
+    a, b := r.weightedSample2(cands, r.score)  // power-of-two-choices
+    return r.route(maxScore(a, b), "spill-p2c")
+}
+
+func (r *Router) score(p *PoolState, in Input) float64 {
+    headroom := (1 - p.Pressure) * p.CapacityTPS          // 絕對餘裕
+    pen := r.w.RTT*r.rtt(p) +
+           r.w.Payload*payloadPenalty(in.Bytes, p.Region != r.region) +
+           r.w.Err*p.ErrRate +
+           r.w.Inflight*float64(r.inflight.Get(p.Pool))   // 補償快照的 1 秒延遲
+    return headroom*freshness(p.UpdatedAt) - pen
+}</code></pre></div>
+
+ <div class="tw"><table class="stack">
+  <thead><tr><th>Hysteresis 狀態轉換</th><th>條件（RouterPolicy 可調）</th></tr></thead>
+  <tbody>
+   <tr><td>LOCAL → SPILLING</td><td>本地 Pressure &gt; 0.85，或 TTFT p90 &gt; SLO，連續 3 次 tick</td></tr>
+   <tr><td>SPILLING 期間</td><td>spillRatio 每秒 +10%，最多 80%</td></tr>
+   <tr><td>本地恢復</td><td>spillRatio 每秒 −5%（加快、減慢，避免震盪）</td></tr>
+   <tr><td>SPILLING → LOCAL</td><td>本地 Pressure &lt; 0.7 持續 10 秒，且 spillRatio 已降到 0</td></tr>
+  </tbody>
+ </table></div>
+ <ul>
+  <li><b>防羊群效應</b>：按比例溢流、power-of-two-choices、每個 replica 閾值加 ±5% 抖動。</li>
+  <li><b>快照過期</b>：超過 5 秒開始線性衰減，超過 30 秒退回 ModelRoute 的靜態權重。</li>
+  <li><b>決策原因</b>：<code>local</code>、<code>spill-p2c</code>、<code>affinity</code>、<code>stale-static</code>、<code>shed</code> 等，寫進 debug header <code>x-llmgw-decision</code>、metrics label 和決策 log。</li>
+ </ul>
+
+ <h3>ext_proc 骨架</h3>
+ <div class="code"><div class="cap"><span>Go</span><button type="button">複製</button></div><pre><code>func (s *Server) Process(stream extprocv3.ExternalProcessor_ProcessServer) error {
+    for {
+        req, err := stream.Recv()
+        if err != nil { return nil }
+        h, ok := req.Request.(*extprocv3.ProcessingRequest_RequestHeaders)
+        if !ok { continue }
+
+        in := parseInput(h.RequestHeaders.Headers) // model、tenant、priority、session、content-length
+        d := s.router.Decide(in, s.snap.Load())    // atomic.Pointer[Snapshot]，無鎖
+        s.inflight.Inc(d.Pool)                     // 收到 ALS 完成事件時再 Dec
+
+        _ = stream.Send(&amp;extprocv3.ProcessingResponse{
+            Response: &amp;extprocv3.ProcessingResponse_RequestHeaders{
+                RequestHeaders: &amp;extprocv3.HeadersResponse{
+                    Response: &amp;extprocv3.CommonResponse{
+                        ClearRouteCache: true,     // 讓 Envoy 依新 header 重新比對路由
+                        HeaderMutation: &amp;extprocv3.HeaderMutation{
+                            SetHeaders: []*corev3.HeaderValueOption{
+                                hv("x-llmgw-route", d.RouteKey),
+                                hv("x-llmgw-decision", d.Reason),
+                            }}}}}})
+    }
+}</code></pre></div>
+ <p>Envoy 端：<code>processing_mode</code> 只送 request headers，其他階段 <code>SKIP</code>／<code>NONE</code>；<code>failure_mode_allow: true</code>；message timeout 約 50ms。</p>
+
+ <h3>專案結構</h3>
+ <div class="code"><div class="cap"><span>repo</span><button type="button">複製</button></div><pre><code>llm-router/
+├─ api/v1alpha1/                       # ModelRoute、RouterPolicy CRD（kubebuilder）
+├─ cmd/{router,collector,controller}/
+├─ pkg/
+│  ├─ state/                           # PoolState、Snapshot、NATS KV watcher
+│  ├─ sources/{epp,dynamo,gemini}/     # 各引擎的指標轉換
+│  ├─ scoring/  hysteresis/  affinity/ # 純函式，好測試
+│  ├─ extproc/  feedback/              # ext_proc server、ALS receiver
+│  └─ render/                          # CRD → Envoy Gateway 資源
+├─ sim/                                # 離線模擬器（用決策 log 重播）
+└─ deploy/helm/</code></pre></div>
+
+ <h3>測試策略</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>層級</th><th>工具</th><th>重點</th></tr></thead>
+  <tbody>
+   <tr><td>Unit</td><td>Go table-driven tests</td><td>scoring、hysteresis 狀態轉換、affinity 負載上限</td></tr>
+   <tr><td>離線模擬</td><td><code>sim/</code> 離散事件模擬，重播真實 trace</td><td>調權重和閾值的主要手段，不必在 GPU 上試錯</td></tr>
+   <tr><td>整合（不用 GPU）</td><td>kind 多 cluster + Istio + llm-d inference-sim</td><td>端到端路由、溢流、備援、FailOpen</td></tr>
+   <tr><td>壓測（GPU）</td><td>guidellm 或 k6</td><td>和 round-robin 比較 goodput、TTFT p90</td></tr>
+   <tr><td>Chaos</td><td>Chaos Mesh</td><td>殺 router、切斷 NATS、注入跨區延遲、拔掉 zone</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>風險與退路</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>風險</th><th>處理</th></tr></thead>
+  <tbody>
+   <tr><td>Envoy AI GW 的 filter 順序或跨 pool retry 做不到</td><td>方案 B：router 改成獨立的 Go reverse proxy，自己處理第一個 token 前的備援，代價是多一跳約 1ms</td></tr>
+   <tr><td>多個 replica 各自決策造成羊群效應</td><td>按比例溢流、p2c、閾值抖動、ALS in-flight 修正；在模擬器驗證</td></tr>
+   <tr><td>快照延遲 1 秒導致誤判</td><td>in-flight 補償、freshness 衰減；必要時把 collector 提高到 500ms</td></tr>
+   <tr><td>CapacityTPS 基準不準</td><td>用 guidellm 實測回填，之後改成線上 EWMA 自動估計</td></tr>
+   <tr><td>NATS 可用性</td><td>3 個站點組 R3；掛掉時先用最後快照，再退回靜態權重</td></tr>
+  </tbody>
+ </table></div>
+</section>
+
+<!-- ============ TPM／RPM／Budget ============ -->
+<section class="band" role="tabpanel" id="quota" aria-labelledby="t-quota" hidden>
+ <h2>配額只在入口檢查一次；跨區每秒異步同步，不做即時強一致</h2>
+ <p class="lede">sync 請求由 Envoy 透過 ext_authz 呼叫 Quota adapter，async 請求由 node.js 呼叫同一個 adapter。之後的 Global Router、遠端 Inference GW、EPP 都不再檢查配額，只負責保護 GPU 容量。</p>
+
+ <h3>「配額」和「容量保護」是兩件事</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>層</th><th>控制什麼</th><th>元件</th><th>目的</th></tr></thead>
+  <tbody>
+   <tr><td>入口 AI GW</td><td>每個 key、team、model 的 RPM、TPM、Budget</td><td>Quota adapter（ext_authz）</td><td>公平性和成本，唯一的配額控制點</td></tr>
+   <tr><td>Async 入口</td><td>同上，送出 job 時預扣</td><td>node.js 呼叫同一個 adapter</td><td>和 sync 共用同一份額度</td></tr>
+   <tr><td>Global Router</td><td>只管 batch 和互動式的優先權</td><td>router</td><td>決定送到哪個 pool</td></tr>
+   <tr><td>Inference GW／EPP</td><td>滿載時先丟低優先請求</td><td>InferenceObjective</td><td>保護 GPU</td></tr>
+   <tr><td>後端</td><td><code>max_num_seqs</code>、Gemini adaptive concurrency</td><td>vLLM、AI GW</td><td>保護 GPU 和 Gemini 授權上限</td></tr>
+  </tbody>
+ </table></div>
+ <p>遠端的 Inference GW 用 Istio <code>AuthorizationPolicy</code> 只接受 AI GW 的 service account，不重新驗證 key，跨區也不會被扣兩次。</p>
+
+ <h3>一個請求的配額生命週期</h3>
+ <ol class="steps">
+  <li><b>①</b><div><b>ext_authz → Quota adapter（同 zone，約 1–2ms）</b>：API key 做 hash 查 policy（記憶體快取，P1 直接讀 LiteLLM 的 key DB）；RPM 在 key、team、key×model 三層同時 +1；TPM 預扣「prompt 估計 + min(max_tokens, 上限)」；Budget 檢查「剩餘額度 − 已預留 ≥ 預估成本」。通過就注入 <code>x-tenant</code>、<code>x-priority</code>、<code>x-quota-reservation-id</code>；拒絕回 429（<code>rate_limit_exceeded</code>／<code>insufficient_quota</code>）。</div></li>
+  <li><b>②</b><div><b>Global Router 選 pool</b>，不管配額。預扣成本先用候選 pool 中最高單價，偏保守。</div></li>
+  <li><b>③</b><div><b>生成並串流</b>；gateway 強制加上 <code>stream_options.include_usage=true</code>，從最後一個 chunk 取得實際 usage。</div></li>
+  <li><b>④</b><div><b>結算</b>：ALS 送出 reservation id、實際 token 數、實際 pool；TPM 退回或補扣差額；成本 = token 數 × 實際 pool 單價；usage event 寫進 OpenMeter。</div></li>
+ </ol>
+ <ul>
+  <li><b>Client 中途斷線</b>：用 prompt 估計值加已串流的 chunk 數結算；reservation 15 分鐘沒結算就按估計值扣款，額度不會卡住。</li>
+  <li>回應附上 <code>x-ratelimit-remaining-requests/tokens</code> 和 <code>x-ratelimit-reset-*</code>，OpenAI SDK 的退避重試可以直接運作。</li>
+ </ul>
+
+ <h3>資料放在哪裡</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>資料</th><th>位置</th><th>說明</th></tr></thead>
+  <tbody>
+   <tr><td>限額設定</td><td>Postgres（P1 沿用 LiteLLM 的表）→ adapter 記憶體快取</td><td>tpm_limit、rpm_limit、max_budget、budget_duration、model 層級限額；改動時 pub/sub 失效</td></tr>
+   <tr><td>RPM／TPM 計數</td><td>Gubernator（每個 zone 一組節點）</td><td>限額每次請求帶入，動態 virtual key 不用改設定檔</td></tr>
+   <tr><td>花費（真實來源）</td><td>OpenMeter（Kafka + ClickHouse）</td><td>依 budget_duration 每日或每月重置</td></tr>
+   <tr><td>剩餘額度快取</td><td>adapter 記憶體，每 5–10 秒刷新</td><td>最大超支 ≈ 花費速率 × 刷新間隔</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>為什麼一定要跨區同步</h3>
+ <p>同一把 key 一定會出現在多個區域或 zone：HA 切換、多站點部署的 client、DNS 快取和重試。同一地區的 fz1 和 fz2 實體上也在不同站點，一樣要同步。完全不同步只有兩種做法，都有問題：</p>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>不同步的做法</th><th>問題</th></tr></thead>
+  <tbody>
+   <tr><td>每個 zone 都給完整額度</td><td>key 出現在 K 個 zone，最多可以用到 K 倍額度</td></tr>
+   <tr><td>按比例靜態切額度</td><td><b>破壞 HA</b>：fz1 掛掉、流量全到 fz2，fz2 只有一半額度，正常用量的 client 在切換期間大量收到 429</td></tr>
+  </tbody>
+ </table></div>
+
+ <div class="tw"><table class="stack">
+  <thead><tr><th>指標</th><th>同步需求</th><th>一致性</th><th>機制</th><th>可接受誤差</th></tr></thead>
+  <tbody>
+   <tr><td>RPM</td><td>要，寬鬆</td><td>最終一致，約 1 秒</td><td>本地計數 + 每秒廣播增量</td><td class="num">1–3%</td></tr>
+   <tr><td>TPM</td><td>要，寬鬆</td><td>最終一致，約 1 秒</td><td>同上，結束後依實際 usage 校正</td><td class="num">3–5%</td></tr>
+   <tr><td>Budget</td><td>要，全域</td><td>最終一致，約 5–10 秒</td><td>ledger 為真實來源，各 zone 快取餘額</td><td>花費速率 × 延遲</td></tr>
+   <tr><td>Pool 容量保護</td><td>不用</td><td>—</td><td>各 pool 自己控制</td><td>—</td></tr>
+  </tbody>
+ </table></div>
+
+ <div class="code"><div class="cap"><span>本地執行 + 每秒廣播用量</span><button type="button">複製</button></div><pre><code>每個 zone：
+  看到的用量 = 本地計數（即時） + Σ 其他 zone 最近一次廣播的計數
+  判斷：看到的用量 + 本次請求 ≤ 上限 ? 放行 : 429
+
+每 1 秒：
+  把本 zone 有變動的 key 增量打包成一則訊息 ─▶ 其他 zone 訂閱
+
+Budget 餘額 = ledger 餘額（每 5–10 秒刷新）
+            − 本地尚未結算的預留
+            − 其他 zone 廣播的尚未結算金額</code></pre></div>
+ <ul>
+  <li><b>Hot path 上沒有跨區呼叫</b>，延遲維持在 1–2ms。</li>
+  <li><b>流量很小</b>：每秒 1 萬把 key 有用量、每把 30 bytes，每個 zone 約 300KB/s。</li>
+  <li><b>誤差上限 ≈ 每秒用量 × 廣播間隔 × (K−1)</b>；RPM 是 60 秒視窗、廣播 1 秒時，最壞約 1/60 × (K−1)。</li>
+  <li><b>HA 切換不會誤擋</b>：故障 zone 的計數不再更新，視窗結束後自然歸零，存活的 zone 拿回完整額度。</li>
+  <li><b>Budget</b>：soft limit（80% 告警）和 hard limit 分開設，hard limit 可設 98% 把誤差預留在內。</li>
+ </ul>
+ <div class="key"><p><b>Gubernator 的 GLOBAL behavior 已經做好這件事</b>：先用本地計數決定，再把用量異步送到負責那把 key 的節點，由它廣播最新計數。限額是每次請求帶入的參數，正好配合 node.js 動態建立的大量 virtual key。跨 WAN 節點和網路分區的行為要在 spike 實測；不符合要求就自寫「Redis + NATS 廣播」，約 300–500 行 Go。</p></div>
+
+ <h3>例外與故障</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>情境</th><th>做法</th></tr></thead>
+  <tbody>
+   <tr><td>要求零超量的 key（<code>strict: true</code>）</td><td>計數器只放在一個 home zone，各 zone 跨區去扣，每次多 5–10ms；home zone 掛掉時依 policy fail-close 或切備援。只給少數 key 用</td></tr>
+   <tr><td>某 zone 廣播超過 10 秒沒更新</td><td>保守模式：本地額度 = 上限 × 本 zone 最近 10 分鐘流量佔比 + 20% 緩衝；網路恢復後自動回到正常模式</td></tr>
+   <tr><td>Gubernator 掛掉</td><td>退回 process 內本地限流，額度 = 上限 ÷ replica 數</td></tr>
+  </tbody>
+ </table></div>
+
+ <div class="note"><p><b>遷移時不要扣兩次</b>：高雄 Gemini 仍經過 LiteLLM adapter，那一層要用 master key 呼叫並關掉它的 budget／rate limit。OpenMeter 的期初餘額從 LiteLLM key 的 <code>spend</code> 欄位匯入。</p></div>
+
+ <h3>為什麼不只用 Envoy AI Gateway 內建的 token rate limit</h3>
+ <ul>
+  <li>限額寫在 CRD 裡，管不了成千上萬個各自不同限額的動態 virtual key。</li>
+  <li>開源版沒有 budget（金額）概念，也沒有跨區同步。</li>
+  <li>可以保留當全域安全網，例如「某模型全系統 TPM 上限」，防止 adapter 出錯時打爆 GPU。</li>
+ </ul>
+</section>
+
+<!-- ============ node.js 與 Async ============ -->
+<section class="band" role="tabpanel" id="nodejs-async" aria-labelledby="t-nodejs-async" hidden>
+ <h2>node.js 退出 sync 熱路徑，轉為 async 調度和 key 管理</h2>
+ <p class="lede">Sync 請求直接走 Envoy AI GW，少一跳，也避開 Node 層處理 SSE 背壓的問題。node.js 在每個地區、每個 zone 部署，維持無狀態。既有 sync 介面若有非 OpenAI 格式，先在 AI GW 前掛一層 node.js 相容層，等 client 改完再拿掉。</p>
+
+ <h3>Virtual key 遷移：client 無感</h3>
+ <p>既有 key 存在 LiteLLM 的 Postgres（<code>LiteLLM_VerificationToken</code>），內容是 hash 過的 token，加上 <code>models</code>、<code>tpm_limit</code>、<code>rpm_limit</code>、<code>max_budget</code>、<code>budget_duration</code>、<code>spend</code> 等欄位（依 LiteLLM 版本確認）。</p>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>階段</th><th>做法</th></tr></thead>
+  <tbody>
+   <tr><td>P1</td><td>Quota adapter 直接讀 LiteLLM 的表，key 一筆都不用搬；node.js 建立 key 的 API 不變</td></tr>
+   <tr><td>P2</td><td>node.js 建立 key 時同時寫 LiteLLM 和新的 Key Service</td></tr>
+   <tr><td>P3</td><td>新 Key Service 成為唯一來源，spend 改由 OpenMeter 結算，LiteLLM key DB 退役</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>Async 是「找出 GPU 最充裕的地方」最好的工具</h3>
+ <p>Sync 只能推（push）；async 可以改成讓有空的地區自己來拉（pull），天然落在最閒的地方，不需要中央排程器。</p>
+ <div class="code"><div class="cap"><span>Pull 模式</span><button type="button">複製</button></div><pre><code>Client ─POST /v1/async─▶ node.js（任一區）
+   1. 驗證 key，預扣 quota（和 sync 共用 Quota adapter）
+   2. payload 存進「進入區」的物件儲存（Ceph / MinIO）
+   3. job 推進 NATS JetStream work-queue（每個 model 一條 subject）
+                                 │
+      ┌──────────────────────────┼──────────────────────────┐
+  新竹 Dispatcher           台中 Dispatcher             高雄 Dispatcher
+  （本地 pool 有餘裕才     （同左）                    （只拉 gemini-* job）
+   fetch 下一個 job）
+      ▼
+  呼叫本區 Inference GW（objective = batch）─▶ 結果寫回物件儲存 ─▶ webhook 或輪詢</code></pre></div>
+ <ul>
+  <li><b>Pull consumer 只在本地有餘裕時才拿 job</b>，不會出現羊群效應。</li>
+  <li><b>Delay scheduling</b>：job 進來的前 N 秒（例如 10 秒）只讓 payload 所在地區拿，超過 N 秒其他區才能拿。大部分 payload 不跨區，也不會餓死。</li>
+  <li><b>Async 屬於 batch 等級</b>：只吃 headroom 超過 30% 的容量，sync 永遠優先，等於拿 async 填 GPU 的離峰空檔。EPP 的 InferenceObjective 在 pod 層再保證一次。</li>
+  <li><b>配額</b>：送出時預扣，執行時不再檢查，完成後用 reservation id 結算。client 不能靠改用 async 繞過限制；跨週期的 job 歸到送出當時的週期。</li>
+  <li><b>NATS JetStream 至少 3 個節點放在 3 個站點</b>（例如新竹、台中、高雄），quorum 承受任一站點掛掉。POC 也可以先用 Postgres <code>SELECT ... FOR UPDATE SKIP LOCKED</code>。</li>
+ </ul>
+</section>
+
+<!-- ============ 開源選型 ============ -->
+<section class="band" role="tabpanel" id="opensource" aria-labelledby="t-opensource" hidden>
+ <h2>用開源元件組合，自研只剩 Global Router 和一層 Quota adapter</h2>
+ <p class="lede">沒有單一開源專案能涵蓋多區 GPU 感知路由加配額。最能省工的三個是 Envoy AI Gateway、GIE／llm-d、Gubernator。</p>
+
+ <div class="tw"><table class="stack">
+  <thead><tr><th>元件</th><th>建議採用</th><th>備選</th><th>成熟度與注意事項</th></tr></thead>
+  <tbody>
+   <tr><td>單一入口</td><td>k8gb</td><td>Kuadrant DNSPolicy</td><td>k8gb 是 CNCF sandbox；Kuadrant 需確認你們的 DNS 在支援的 provider 內</td></tr>
+   <tr><td>AI Gateway</td><td>Envoy AI Gateway v1.x</td><td>agentgateway、Higress、APISIX</td><td>v1.0 於 2026-06 GA：InferencePool、provider fallback、token rate limit、QuotaPolicy。有第三方文章稱 2026-09 改名 Agent Router，官方來源未確認</td></tr>
+   <tr><td>區內排程</td><td>GIE EPP 或 llm-d</td><td>AIBrix</td><td>llm-d 多了精準 prefix cache 和 P/D 分離</td></tr>
+   <tr><td>B300 排程</td><td>Dynamo KV router</td><td>—</td><td>不需額外元件</td></tr>
+   <tr><td>Gemini 轉譯</td><td>LiteLLM（沿用）</td><td>AI GW 內建 provider 轉譯</td><td>關掉 LiteLLM 的 budget 檢查</td></tr>
+   <tr><td>RPM／TPM 計數</td><td>Gubernator</td><td>Kuadrant TokenRateLimitPolicy + Limitador</td><td>Gubernator 已搬到 gubernator-io；Kuadrant 方案仍是 v1alpha1，適合按方案分級而非每把 key 各自設定</td></tr>
+   <tr><td>Budget ledger</td><td>OpenMeter</td><td>Lago；P1 沿用 LiteLLM spend</td><td>架構就是 Kafka + ClickHouse；開源版的用量上限功能要先確認</td></tr>
+   <tr><td>Async 佇列</td><td>NATS JetStream</td><td>Postgres SKIP LOCKED</td><td>同時承載容量 KV 和任務佇列</td></tr>
+   <tr><td>LLM 觀測</td><td>OpenTelemetry + Langfuse</td><td>OpenLIT、Arize Phoenix</td><td>搭配既有 Prometheus、Grafana</td></tr>
+   <tr><td>測試</td><td>llm-d inference-sim、guidellm、Chaos Mesh</td><td>k6</td><td>inference-sim 讓整合測試完全不需要 GPU</td></tr>
+   <tr><td>多 cluster 部署</td><td>Istio multi-cluster + ArgoCD ApplicationSet</td><td>Karmada、OCM</td><td>沿用既有 mesh</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>一站式方案為什麼不適合</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>方案</th><th>優點</th><th>為什麼不能只用它</th></tr></thead>
+  <tbody>
+   <tr><td>AIBrix</td><td>整合 gateway、路由、限流、autoscaling</td><td>以 vLLM 和單一 cluster 為中心，不支援 Dynamo、Gemini 混合，沒有跨區設計</td></tr>
+   <tr><td>Higress</td><td>有 AI token 限流和 quota 外掛</td><td>看不到 GPU 狀態，沒有跨區 GPU 路由</td></tr>
+   <tr><td>Bifrost、Portkey、LiteLLM</td><td>virtual key、budget、多 provider 齊全</td><td>應用層 gateway，看不到 GPU 指標，正是現有架構的瓶頸</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>對工作量的影響</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>項目</th><th>原本</th><th>採用開源後</th></tr></thead>
+  <tbody>
+   <tr><td>Quota</td><td>自寫計數、跨區廣播、ledger</td><td>只剩 key 查詢、預留、結算的 adapter，粗估省 2–3 週</td></tr>
+   <tr><td>Budget ledger</td><td>自建 Kafka → ClickHouse 管線</td><td>OpenMeter</td></tr>
+   <tr><td>整合測試環境</td><td>要 GPU 或自寫 mock</td><td>inference-sim</td></tr>
+   <tr><td>Global Router</td><td>自研</td><td>仍自研，範圍較小：容量讀 EPP、備援交給 AI GW fallback</td></tr>
+   <tr><td>Async dispatcher</td><td>自研</td><td>仍自研（node.js + NATS）</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>參考來源</h3>
+ <ul class="src">
+  <li><a href="https://aigateway.envoyproxy.io/release-notes/v1.0/">Envoy AI Gateway v1.0 release notes</a></li>
+  <li><a href="https://aigateway.envoyproxy.io/release-notes/v0.7/">Envoy AI Gateway v0.7 release notes（QuotaPolicy）</a></li>
+  <li><a href="https://aigateway.envoyproxy.io/release-notes/v1.1">Envoy AI Gateway v1.1 release notes</a></li>
+  <li><a href="https://www.truefoundry.com/blog/envoy-ai-gateway-review">TrueFoundry：Envoy AI Gateway review（提到改名）</a></li>
+  <li><a href="https://cloud.google.com/blog/products/containers-kubernetes/multi-cluster-gke-inference-gateway-helps-scale-ai-workloads">GKE multi-cluster Inference Gateway</a></li>
+  <li><a href="https://docs.cloud.google.com/kubernetes-engine/docs/how-to/setup-multicluster-inference-gateway">GKE multi-cluster Inference Gateway 設定文件</a></li>
+  <li><a href="https://gateway-api-inference-extension.sigs.k8s.io/concepts/api-overview/">Gateway API Inference Extension API 概覽</a></li>
+  <li><a href="https://deploy-preview-225--graceful-kangaroo-3c9c10.netlify.app/kuadrant-operator/doc/overviews/token-rate-limiting">Kuadrant token rate limiting</a></li>
+  <li><a href="https://docs.redhat.com/ko/documentation/red_hat_connectivity_link/1.2/html/configuring_and_deploying_gateway_policies_with_connectivity_link/proc-configure-token-based-rate-limiting_rhcl">Red Hat Connectivity Link：token-based rate limiting</a></li>
+  <li><a href="https://github.com/mailgun/gubernator/blob/v2.4.0/docs/architecture.md">Gubernator architecture</a></li>
+  <li><a href="https://de.github.com/mailgun/gubernator">Gubernator 遷移公告（新 repo）</a></li>
+ </ul>
+</section>
+
+<!-- ============ 時程與驗收 ============ -->
+<section class="band" role="tabpanel" id="roadmap" aria-labelledby="t-roadmap" hidden>
+ <h2>10 週 POC：前 2 週 spike 決定路線，最後 2 週 chaos 驗收</h2>
+ <p class="lede">第一件事是驗證 Envoy AI Gateway 的 filter 順序和跨 pool retry，結果決定 Global Router 走 ext_proc（方案 A）還是獨立 proxy（方案 B），後面所有工作都以它為基礎。</p>
+
+ <figure>
+  <div class="tw">
+  <div class="gantt" role="img" aria-label="十週甘特圖：spike 在第 1 到 2 週；入口與 gateway 第 3 到 4 週；Global Router 第 3 到 8 週；配額與 budget 第 3 到 6 週及第 9 到 10 週；async 第 5 到 8 週；後端接入第 7 到 10 週；驗證第 7 到 10 週。">
+   <span></span><span class="wk">W1</span><span class="wk">W2</span><span class="wk">W3</span><span class="wk">W4</span><span class="wk">W5</span><span class="wk">W6</span><span class="wk">W7</span><span class="wk">W8</span><span class="wk">W9</span><span class="wk">W10</span>
+  </div>
+  </div>
+  <figcaption>紅色是 spike，藍色是主要開發，淺藍是持續調整。</figcaption>
+ </figure>
+
+ <h3>各階段</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>週</th><th>內容</th><th>完成條件</th></tr></thead>
+  <tbody>
+   <tr><td class="num">1–2</td><td>Spike：Envoy AI GW 的 ext_proc 改 header 重新比對路由、filter 順序（解析 model → ext_authz → router）、跨 pool retry、QuotaPolicy；Gubernator 跨 zone 誤差和分區行為；OpenMeter 能否查 budget 上限；k8gb DNS 委派；kind + inference-sim 環境</td><td>各項有結論，決定方案 A 或 B</td></tr>
+   <tr><td class="num">3–4</td><td>k8gb + AI GW + GIE 上新竹、台中；collector + NATS KV；router v0（本地優先、靜態閾值）；controller 從 CRD 產生路由；Quota adapter 讀 LiteLLM DB + Gubernator</td><td>本區滿載時導到遠端；router 掛掉服務不中斷；既有 key 可用</td></tr>
+   <tr><td class="num">5–6</td><td>router v1：scoring、hysteresis、按比例溢流、p2c、affinity、ALS 回饋；OpenMeter ledger；async pull（JetStream + dispatcher + delay scheduling）；Grafana dashboard；決策 log 進 Kafka</td><td>模擬器重播不震盪；決策 p99 &lt; 1ms；async 跑通</td></tr>
+   <tr><td class="num">7–8</td><td>接真實 H200（新竹、台中）；guidellm 壓測和調參；B300 Dynamo 群組與 alias</td><td>goodput、TTFT p90 明顯優於 round-robin</td></tr>
+   <tr><td class="num">9–10</td><td>高雄 Gemini（LiteLLM adapter + adaptive concurrency）；strict key；網路分區保守模式；Chaos Mesh；驗收報告；DNS 灰度切流計畫</td><td>符合下方驗收指標</td></tr>
+  </tbody>
+ </table></div>
+
+ <h3>驗收指標</h3>
+ <div class="tw"><table class="stack">
+  <thead><tr><th>面向</th><th>指標</th></tr></thead>
+  <tbody>
+   <tr><td>延遲</td><td>Gateway 增加延遲 p99 &lt; 10ms（不含跨區）；router 決策 p99 &lt; 1ms</td></tr>
+   <tr><td>HA</td><td>拔掉一個 zone：非串流請求 0 失敗（含 retry），只有該 zone 上進行中的串流中斷，新請求 5 秒內恢復；某區 VIP 掛掉後 DNS 30–60 秒完成切換；殺掉 EPP 請求不失敗</td></tr>
+   <tr><td>路由</td><td>新竹打滿時 2–3 秒內開始溢流；goodput、TTFT p90 優於 round-robin；hairpin 為 0，並量測每請求跨區 bytes</td></tr>
+   <tr><td>配額</td><td>兩區同時壓測，RPM／TPM 超量 ≤ 5%；拔掉 zone 時正常用量的 key 0 次誤擋；網路分區 60 秒，超量不超過保守模式上限</td></tr>
+   <tr><td>相容</td><td>既有 LiteLLM virtual key 100% 可用，沒有 key 需要重發</td></tr>
+   <tr><td>Async</td><td>離峰 GPU 使用率提升，且 sync TTFT p90 不變差</td></tr>
+  </tbody>
+ </table></div>
+
+ <div class="grid2">
+  <div>
+   <h3>人力</h3>
+   <ul>
+    <li>Go 後端 2 人：Global Router、Quota adapter</li>
+    <li>Platform／SRE 1 人：Envoy、Istio、k8gb、k8s</li>
+    <li>推論工程 0.5 人：vLLM、Dynamo 指標與壓測</li>
+    <li>node.js 既有團隊：async dispatcher、key API 雙寫</li>
+   </ul>
+  </div>
+  <div>
+   <h3>還需要確認的事</h3>
+   <ol>
+    <li>企業 DNS 能不能做子網域 NS 委派？不行就退回 split-horizon DNS。</li>
+    <li>B300 只在一個 zone，還是 fz1、fz2 都有？決定 B300 模型的 HA 等級。</li>
+    <li>Async 目前的 job 量和 SLA？決定 delay scheduling 的 N 秒，以及 Gemini 是否納入 async。</li>
+    <li>地端 Gemini 的併發上限或授權配額？決定 adaptive concurrency 的上限。</li>
+   </ol>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<script>
+{
+ const rows=[
+  ["Spike 驗證",1,2,"sp"],
+  ["入口與 Gateway",3,4,""],
+  ["Global Router",3,6,""],
+  ["Router 調參",7,8,"lt"],
+  ["配額與 Budget",3,6,""],
+  ["分區與 strict key",9,10,""],
+  ["Async 與 node.js",5,8,""],
+  ["後端接入",7,10,""],
+  ["壓測與 Chaos",7,10,"lt"]
+ ];
+ const g=document.querySelector('.gantt');
+ g.insertAdjacentHTML('beforeend',rows.map(([n,a,b,c],i)=>`<span class="lbl" style="grid-row:${i+2};grid-column:1">${n}</span><span class="g ${c}" style="grid-row:${i+2};grid-column:${a+1}/${b+2}"></span>`).join(''));
+
+ for(const b of document.querySelectorAll('.code button')){
+  b.addEventListener('click',async()=>{
+   const t=b.closest('.code').querySelector('pre').innerText;
+   try{await navigator.clipboard.writeText(t);b.textContent='已複製'}catch(e){b.textContent='無法複製'}
+   setTimeout(()=>{b.textContent='複製'},1600);
+  });
+ }
+
+ const tabs=[...document.querySelectorAll('[role=tab]')];
+ const panels=[...document.querySelectorAll('[role=tabpanel]')];
+ const ids=panels.map(p=>p.id);
+ const bar=document.getElementById('tabs');
+ const nav=document.querySelector('nav');
+
+ panels.forEach((p,i)=>{
+  const n=tabs[i+1];
+  if(n)p.insertAdjacentHTML('beforeend',`<div class="next"><a href="#${n.getAttribute('aria-controls')}">下一頁：${n.textContent} →</a></div>`);
+ });
+
+ const show=(id,scroll)=>{
+  if(!ids.includes(id))id='overview';
+  panels.forEach(p=>{p.hidden=p.id!==id});
+  tabs.forEach(t=>{
+   const on=t.getAttribute('aria-controls')===id;
+   t.setAttribute('aria-selected',on?'true':'false');
+   t.tabIndex=on?0:-1;
+   if(on)bar.scrollTo({left:Math.max(0,t.offsetLeft-40),behavior:'smooth'});
+  });
+  if(scroll){
+   const sticky=innerWidth>=900;
+   const top=sticky?document.querySelector('main').getBoundingClientRect().top+scrollY-nav.offsetHeight:nav.getBoundingClientRect().top+scrollY;
+   if(scrollY>top||sticky)scrollTo({top:Math.min(scrollY,top)});
+  }
+ };
+
+ tabs.forEach(t=>t.addEventListener('click',()=>{
+  const id=t.getAttribute('aria-controls');
+  if(location.hash==='#'+id)show(id,true);else location.hash=id;
+ }));
+ bar.addEventListener('keydown',e=>{
+  const i=tabs.indexOf(document.activeElement);
+  if(i<0)return;
+  let j=null;
+  if(e.key==='ArrowRight')j=(i+1)%tabs.length;
+  if(e.key==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;
+  if(e.key==='Home')j=0;
+  if(e.key==='End')j=tabs.length-1;
+  if(j===null)return;
+  e.preventDefault();tabs[j].focus();tabs[j].click();
+ });
+ addEventListener('hashchange',()=>show(location.hash.slice(1),true));
+ show(location.hash.slice(1),false);
+ addEventListener('load',()=>requestAnimationFrame(()=>scrollTo(0,0)));
+}
+</script>
+</body>
+</html>
