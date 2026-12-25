@@ -41,6 +41,26 @@
    "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics."
   },
+  "057414f2b5dcbfa7": {
+   "category": "models",
+   "fetched": "2026-12-25T17:16:54.456054+00:00",
+   "id": "057414f2b5dcbfa7",
+   "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "published": "2026-12-16T20:03:38+00:00",
+   "source": "Google DeepMind",
+   "summary": "",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+  },
+  "05b4320b4b5f3f7d": {
+   "category": "agents",
+   "fetched": "2026-12-25T17:16:54.456054+00:00",
+   "id": "05b4320b4b5f3f7d",
+   "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "published": "2026-12-22T14:02:46+00:00",
+   "source": "Google DeepMind",
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "title": "Bringing real-time security oversight to AI agents"
+  },
   "081a44a659dd0a38": {
    "category": "sdlc",
    "fetched": "2026-12-25T09:54:30.500969+00:00",
@@ -411,6 +431,16 @@
    "summary": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
    "title": "One dev, a new language, three months: the story of Exact"
   },
+  "2ec9060bd9533f2e": {
+   "category": "models",
+   "fetched": "2026-12-25T17:16:54.456054+00:00",
+   "id": "2ec9060bd9533f2e",
+   "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "published": "2026-12-10T17:06:40+00:00",
+   "source": "Google DeepMind",
+   "summary": "",
+   "title": "Accurate, robust transcription for real-world audio"
+  },
   "2ed7806fbc35809a": {
    "category": "agents",
    "fetched": "2026-12-25T09:54:30.777112+00:00",
@@ -430,6 +460,16 @@
    "source": "arXiv cs.SE (LLM)",
    "summary": "arXiv:2612.41096v1 Announce Type: new Abstract: As more and more coding work is delegated to generative artificial intelligence (AI), the last line of code written by a human engineer may be closer than we think. For a profession whose contributions have long been made visible, and judged, through code, this is a fundamental shift. Research on this shift is growing but we still know little about…",
    "title": "The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding"
+  },
+  "309d0c9ecfc1484b": {
+   "category": "models",
+   "fetched": "2026-12-25T17:16:54.456054+00:00",
+   "id": "309d0c9ecfc1484b",
+   "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "published": "2026-12-10T13:59:25+00:00",
+   "source": "Google DeepMind",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell"
   },
   "312ca1110c5b420a": {
    "category": "industry",
@@ -830,6 +870,16 @@
    "source": "Latent Space",
    "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
    "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest"
+  },
+  "547eb3e54a832c10": {
+   "category": "models",
+   "fetched": "2026-12-25T17:16:54.456054+00:00",
+   "id": "547eb3e54a832c10",
+   "link": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "published": "2026-12-15T09:55:26+00:00",
+   "source": "Google DeepMind",
+   "summary": "",
+   "title": "Gemini Decision 2: A frontier decision model"
   },
   "552a9eb695f2a74f": {
    "category": "sdlc",
@@ -1541,6 +1591,16 @@
    "summary": "arXiv:2612.39864v1 Announce Type: new Abstract: When several people give the same answers on a short questionnaire, what additional information helps recover their full PHQ-9 score category? We examined a published speech score and follow-up questions in a retrospective replay of completed questionnaires from DAM. Among 152 people with identical answers about energy, self-worth and concentration,…",
    "title": "What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds"
   },
+  "ae32fbd774cb5e7f": {
+   "category": "models",
+   "fetched": "2026-12-25T17:16:54.456054+00:00",
+   "id": "ae32fbd774cb5e7f",
+   "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "published": "2026-12-15T18:01:30+00:00",
+   "source": "Google DeepMind",
+   "summary": "",
+   "title": "Lyria 4: Evolving music generation into co-production"
+  },
   "ae88ebb4773570c9": {
    "category": "research",
    "fetched": "2026-12-25T09:54:30.777112+00:00",
@@ -1751,6 +1811,16 @@
    "summary": "Anthropic於12月21日發布Claude Opus 5.6及Sonnet 5.6，兩款模型採用新版結構化輸出機制（Structured Outputs v2），不再保證JSON輸出符合開發者指定的格式。即使模型未能產生符合規格的資料，Claude API仍會回傳代表請求成功的HTTP狀態碼200，並收取費用。 企業將大型語言模型整合至既有應用程式時，可透過結構化輸出功能，以JSON Schema指定模型回傳的資料欄位、型別及結構，例如開發者可要求模型從發票中擷取發票號碼、交易日期及金額，依照指定格式回傳，供後端系統直接處理。",
    "title": "Claude新模型不再保證JSON輸出符合指定格式，規格不符仍計費"
   },
+  "ce0ffadaa6aeab05": {
+   "category": "models",
+   "fetched": "2026-12-25T17:16:54.456054+00:00",
+   "id": "ce0ffadaa6aeab05",
+   "link": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "published": "2026-12-08T14:20:38+00:00",
+   "source": "Google DeepMind",
+   "summary": "",
+   "title": "Introducing Gemini Helium"
+  },
   "cf6e610fc68a6d94": {
    "category": "research",
    "fetched": "2026-12-25T09:54:30.836872+00:00",
@@ -1891,6 +1961,16 @@
    "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
    "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo"
   },
+  "dae8af6d855396c0": {
+   "category": "models",
+   "fetched": "2026-12-25T17:16:54.456054+00:00",
+   "id": "dae8af6d855396c0",
+   "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "published": "2026-12-08T14:20:38+00:00",
+   "source": "Google DeepMind",
+   "summary": "",
+   "title": "Nano Banana 3 brings precise creative control to your images"
+  },
   "db176e854d3617ed": {
    "category": "sdlc",
    "fetched": "2026-12-25T09:54:30.364227+00:00",
@@ -1930,6 +2010,16 @@
    "source": "Latent Space",
    "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
    "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity"
+  },
+  "dd771960aa9cfc89": {
+   "category": "models",
+   "fetched": "2026-12-25T17:16:54.456054+00:00",
+   "id": "dd771960aa9cfc89",
+   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "published": "2026-12-11T14:59:34+00:00",
+   "source": "Google DeepMind",
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "title": "Easing power grid congestion"
   },
   "dece009a35fa33db": {
    "category": "industry",
@@ -2200,7 +2290,7 @@
   "GitHub Blog · AI & ML": "ok (10)",
   "GitHub Changelog": "ok (4)",
   "Google AI Blog": "ok (19)",
-  "Google DeepMind": "error: ParseError: not well-formed (invalid token): line 1, column 0",
+  "Google DeepMind": "ok (11)",
   "Hacker News (AI)": "ok (20)",
   "Hugging Face Blog": "ok (20)",
   "InfoQ AI/ML": "ok (15)",
@@ -2215,8 +2305,8 @@
   "The Pragmatic Engineer": "ok (4)",
   "arXiv cs.CL": "ok (10)",
   "arXiv cs.SE (LLM)": "ok (15)",
-  "iThome": "ok (11)",
+  "iThome": "ok (10)",
   "vLLM Releases": "ok (3)"
  },
- "updated": "2026-12-25T09:54:31.330347+00:00"
+ "updated": "2026-12-25T17:16:55.346144+00:00"
 }
