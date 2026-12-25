@@ -1,0 +1,2222 @@
+{
+ "highlights": [],
+ "items": {
+  "026de195031cf1b0": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "026de195031cf1b0",
+   "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "published": "2026-12-23T19:17:45+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1552 # Comments: 533",
+   "title": "Open-source AI backers are organizing for a Washington fight"
+  },
+  "0421ea39a5d6d62a": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "0421ea39a5d6d62a",
+   "link": "https://latent.space/p/openai-agentic-modes/",
+   "published": "2026-12-23T15:00:00+00:00",
+   "source": "Latent Space",
+   "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots"
+  },
+  "048c2f4d811995b8": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.392132+00:00",
+   "id": "048c2f4d811995b8",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+   "published": "2026-12-21T19:35:06+00:00",
+   "source": "Claude Code Releases",
+   "summary": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model…",
+   "title": "Claude Code v2.1.354"
+  },
+  "04cd69e36341112a": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "04cd69e36341112a",
+   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "published": "2026-12-08T17:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics."
+  },
+  "081a44a659dd0a38": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.500969+00:00",
+   "id": "081a44a659dd0a38",
+   "link": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "published": "2026-12-21T22:00:36+00:00",
+   "source": "GitHub Changelog",
+   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog .",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot"
+  },
+  "0dde7744e969a034": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.687801+00:00",
+   "id": "0dde7744e969a034",
+   "link": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+   "published": "2026-12-09T16:27:02+00:00",
+   "source": "The Pragmatic Engineer",
+   "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+   "title": "Building a bare-metal cloud provider with 48 people: Railway"
+  },
+  "0eda5178725f50a2": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "0eda5178725f50a2",
+   "link": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-19T14:17:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about six years to reach one million pull requests and about six months to reach two million, and Zhou asked engineering leaders to help customer-facing teams keep pace. By Andrew Hoblitzell",
+   "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations"
+  },
+  "116f61e384eaefda": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "116f61e384eaefda",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "published": "2026-12-15T18:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+   "title": "A more helpful creative agent in Google Flow"
+  },
+  "11af01232ac10b2f": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "11af01232ac10b2f",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "published": "2026-12-23T00:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "title": "A Sonnet for Another Machine"
+  },
+  "1222a7e2b195d983": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "1222a7e2b195d983",
+   "link": "https://latent.space/p/ainews-claude-conjectures/",
+   "published": "2026-12-18T03:39:31+00:00",
+   "source": "Latent Space",
+   "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads"
+  },
+  "12b229bd67840bb8": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "12b229bd67840bb8",
+   "link": "https://latent.space/p/ainews-openhands-micro1/",
+   "published": "2026-12-23T07:44:11+00:00",
+   "source": "Latent Space",
+   "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+   "title": "[AINews] The $100M market for your company's data"
+  },
+  "14fd495f21ac0df8": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "14fd495f21ac0df8",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "published": "2026-12-09T22:30:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "title": "Try your Google AI Ultra plan in eligible coding agents"
+  },
+  "161319e6b534ba7a": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "161319e6b534ba7a",
+   "link": "https://openai.com/index/gpt-ada-physics",
+   "published": "2026-12-21T06:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems"
+  },
+  "165670d1e59170ff": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.440346+00:00",
+   "id": "165670d1e59170ff",
+   "link": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+   "published": "2026-12-14T17:00:00+00:00",
+   "source": "NVIDIA Developer",
+   "summary": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
+   "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin"
+  },
+  "19e31c1d63ba9b9d": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "19e31c1d63ba9b9d",
+   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "published": "2026-12-16T12:20:44+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "Hugging Face Memo Series"
+  },
+  "1ac5fc03cecc59b5": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.836872+00:00",
+   "id": "1ac5fc03cecc59b5",
+   "link": "https://arxiv.org/abs/2612.39779",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.39779v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers. We present PeerEval, an open toolkit and public leaderboard that ranks LLMs by peer review: every model answers the same questions, every model judges anonymous…",
+   "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review"
+  },
+  "1c1029e3ac6adc66": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "1c1029e3ac6adc66",
+   "link": "https://huggingface.co/blog/diffusersjs",
+   "published": "2026-12-15T00:00:00+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser"
+  },
+  "1c81d5727beb1106": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "1c81d5727beb1106",
+   "link": "https://arxiv.org/abs/2612.40537",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.40537v1 Announce Type: new Abstract: In spec-driven development (SDD), coding agents implement software from a specification of its intended behavior. In a recent study of SDD, practitioners report \"spec decay\": the code changes, but the specification does not. To our knowledge, no prior work has measured how often later changes contradict the specification. We study 257 OpenSpec…",
+   "title": "Spec Decay in OpenSpec: An Empirical Study of Spec-Code Contradictions"
+  },
+  "1c9692f315920718": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "1c9692f315920718",
+   "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "published": "2026-12-21T00:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3"
+  },
+  "1d334f1fc6a5af9c": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "1d334f1fc6a5af9c",
+   "link": "https://news.ycombinator.com/item?id=51004044",
+   "published": "2026-12-22T09:36:14+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1325 # Comments: 586",
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?"
+  },
+  "1db7d8237c51fcc5": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "1db7d8237c51fcc5",
+   "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "published": "2026-12-10T16:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+   "title": "Our work with the Farm Bureau to support U.S. farmers"
+  },
+  "1dbe473a80561a27": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "1dbe473a80561a27",
+   "link": "https://news.ycombinator.com/item?id=51019938",
+   "published": "2026-12-23T08:07:08+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.…",
+   "title": "Tell HN: Claude is stopping my everything"
+  },
+  "1f025b68f62feaa5": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.836872+00:00",
+   "id": "1f025b68f62feaa5",
+   "link": "https://arxiv.org/abs/2612.39880",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.39880v1 Announce Type: new Abstract: ALET evaluates when and how language models call tools in 100 human-authored Turkish conversations covering 11 domains. We analyze 13,720 predictions from 28 configurations and 4,410 predictions from nine repeated runs. The primary Decision score excludes post-result stops, retaining 298 action decisions. On the 17-entry Turkish Function Calling…",
+   "title": "ALET: Evaluating When and How to Call Tools in Turkish Conversations"
+  },
+  "1f2a872a86babf6f": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "1f2a872a86babf6f",
+   "link": "https://news.ycombinator.com/item?id=51016411",
+   "published": "2026-12-23T00:28:03+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does…",
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
+  },
+  "202a809fcc513c46": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "202a809fcc513c46",
+   "link": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-25T06:06:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "Hardwood 1.1, a JVM library for Apache Parquet, adds multi-threaded writing to local storage and S3 alongside its existing reader. It includes faster reads, new format features such as ALP encoding, and automated benchmarks that caught a performance regression. Upgrading requires handling breaking changes, and ALP and ColumnWriter remain experimental. By Olimpiu Pop",
+   "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage"
+  },
+  "20d95044de5d5dc2": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:31.068075+00:00",
+   "id": "20d95044de5d5dc2",
+   "link": "https://www.ithome.com.tw/news/181673",
+   "published": "2026-12-25T09:54:31.068075+00:00",
+   "source": "iThome",
+   "summary": "微軟周三（12/23）公布最新資安研究，指出該公司發現數百臺因配置不當而曝露於網際網路的駭客伺服器，透過分析駭客與AI代理人的對話、配置及工作檔案，揭露AI網攻的運作方式、自主性及超低廉的攻擊成本。",
+   "title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元"
+  },
+  "224080d5625f3e12": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "224080d5625f3e12",
+   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "published": "2026-12-17T17:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+   "title": "Introducing EmbeddingGemma for Biomedicine"
+  },
+  "228384d8548ed211": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.773775+00:00",
+   "id": "228384d8548ed211",
+   "link": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+   "published": "2026-12-24T09:14:36+00:00",
+   "source": "vLLM Releases",
+   "summary": "[Bugfix][MiniMax-M3] Chunk eager vision tower forward to bound peak a…",
+   "title": "vLLM v0.36.0rc2"
+  },
+  "241b674d37f63529": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:31.068075+00:00",
+   "id": "241b674d37f63529",
+   "link": "https://www.ithome.com.tw/news/181651",
+   "published": "2026-12-25T09:54:31.068075+00:00",
+   "source": "iThome",
+   "summary": "OpenAI於12月23日推出文字轉音訊模型，整合至ChatGPT與Codex，使用者可透過文字指令，替遊戲、影片及動畫生成音效、環境聲、器樂配樂及語音，指定各種聲音出現的時間，並將多種聲音混合成立體聲音訊。新功能已開始向全球ChatGPT付費用戶開放，尚未提供API。",
+   "title": "OpenAI推出文字轉音訊模型，ChatGPT與Codex支援多層次立體聲混音"
+  },
+  "2521eacaea280db2": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "2521eacaea280db2",
+   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "published": "2026-12-17T00:00:00+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+  },
+  "26d6637d48f5b112": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "26d6637d48f5b112",
+   "link": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-16T14:56:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "GitHub introduced the open Agent Host Protocol (AHP), enabling AI agent sessions to continue across editors, mobile apps, and cloud environments. It uses URI-identified channels and reducer-based state to synchronize clients, reconcile interrupted actions, and support TypeScript and Rust implementations. By Leela Kumili",
+   "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions"
+  },
+  "27223cb455dd0271": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "27223cb455dd0271",
+   "link": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+   "published": "2026-12-15T07:03:53+00:00",
+   "source": "Latent Space",
+   "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+   "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use"
+  },
+  "27b1f68b201bd109": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.392132+00:00",
+   "id": "27b1f68b201bd109",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+   "published": "2026-12-22T05:55:45+00:00",
+   "source": "Claude Code Releases",
+   "summary": "What's changed Bug fixes and reliability improvements",
+   "title": "Claude Code v2.1.355"
+  },
+  "2859eb926e5d7839": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "2859eb926e5d7839",
+   "link": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-24T12:00:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "HashiCorp and IBM are looking to close a persistent gap in enterprise security: turning infrastructure vulnerability findings into controlled, verifiable remediation By Craig Risi",
+   "title": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action"
+  },
+  "2861dbab71dff3fa": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.294231+00:00",
+   "id": "2861dbab71dff3fa",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+   "published": "2026-12-22T19:38:45+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill.",
+   "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey"
+  },
+  "28d6296fcf06ccad": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "28d6296fcf06ccad",
+   "link": "https://latent.space/p/ainews-agent-oversight/",
+   "published": "2026-12-24T08:09:05+00:00",
+   "source": "Latent Space",
+   "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines"
+  },
+  "28d968d7b7b008c0": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "28d968d7b7b008c0",
+   "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "published": "2026-12-22T00:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "title": "Opening an OpenAI Office in Canada"
+  },
+  "2a964702e794a8be": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "2a964702e794a8be",
+   "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "published": "2026-12-10T09:18:08+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
+  },
+  "2bce7c1a02278a90": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "2bce7c1a02278a90",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "published": "2026-12-18T00:00:00+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level"
+  },
+  "2ca55c19428e91e6": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.364227+00:00",
+   "id": "2ca55c19428e91e6",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20",
+   "published": "2026-12-25T00:00:40+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.20",
+   "title": "OpenAI Codex 0.181.0-alpha.20"
+  },
+  "2ec4fe86c1d0b755": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.687801+00:00",
+   "id": "2ec4fe86c1d0b755",
+   "link": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+   "published": "2026-12-15T17:37:25+00:00",
+   "source": "The Pragmatic Engineer",
+   "summary": "The creator of Expo built a new “AI-native” language and framework to address issues with React Native. A near-impossible project only last year, it has been pulled off (almost) solo in just 3 months.",
+   "title": "One dev, a new language, three months: the story of Exact"
+  },
+  "2ed7806fbc35809a": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "2ed7806fbc35809a",
+   "link": "https://arxiv.org/abs/2612.41217",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.41217v1 Announce Type: cross Abstract: Running uncommitted code is not new. AI coding agents now do it themselves, on developers' machines and in continuous integration (CI), where an agent can run a script and submit only the script's edits. Before a maintainer sees the patch, the script can read the job's secrets and send data out. We call code ephemeral software if the agent writes…",
+   "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents"
+  },
+  "2fccb5d5a1007054": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "2fccb5d5a1007054",
+   "link": "https://arxiv.org/abs/2612.41096",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.41096v1 Announce Type: new Abstract: As more and more coding work is delegated to generative artificial intelligence (AI), the last line of code written by a human engineer may be closer than we think. For a profession whose contributions have long been made visible, and judged, through code, this is a fundamental shift. Research on this shift is growing but we still know little about…",
+   "title": "The Last Line of Code! Reconstituting the Role of Software Engineers in Agentic Coding"
+  },
+  "312ca1110c5b420a": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.068075+00:00",
+   "id": "312ca1110c5b420a",
+   "link": "https://www.ithome.com.tw/news/181648",
+   "published": "2026-12-25T09:54:31.068075+00:00",
+   "source": "iThome",
+   "summary": "OpenAI執行長Sam Altman周四（12/24）於X上發文，呼籲美國政府成立聯邦AI監管機構，負責監管最先進的AI系統、制定共同安全標準及設定超級智慧（Superintelligence，SI）的能力上限，以確保人類不會喪失對未來的控制權。 Altman指出，AI模型在某些重要領域已比人類更聰明，這是一項質的轉變，需要聯邦政府予以重視。OpenAI已主動大幅放緩AI能力提升的速度，將重心轉向安全及資安，且認為能否繼續提升AI模型的智慧程度，主要取決於是否具備充分的安全性證據。",
+   "title": "OpenAI籲美國成立聯邦AI監管機構，為超級智慧設定能力上限"
+  },
+  "347d71f1c41d10e8": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "347d71f1c41d10e8",
+   "link": "https://huggingface.co/blog/hf-s3ream",
+   "published": "2026-12-11T00:00:00+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets"
+  },
+  "349bca1a08ccae47": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "349bca1a08ccae47",
+   "link": "https://huggingface.co/blog/phonon-15-languages",
+   "published": "2026-12-10T00:00:00+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "Phonon TTS now speaks 15 languages"
+  },
+  "3508108cb3aee117": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.628305+00:00",
+   "id": "3508108cb3aee117",
+   "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0",
+   "published": "2026-12-24T01:23:21+00:00",
+   "source": "Ollama Releases",
+   "summary": "parsers: new improved version of Muse Glimmer tool calling ( #20855 )",
+   "title": "Ollama v0.40.26-rc0"
+  },
+  "35ec53f6a6620361": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.687801+00:00",
+   "id": "35ec53f6a6620361",
+   "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+   "published": "2026-12-10T17:36:16+00:00",
+   "source": "The Pragmatic Engineer",
+   "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more",
+   "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?"
+  },
+  "387e9364dd0db1c0": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.294231+00:00",
+   "id": "387e9364dd0db1c0",
+   "link": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "published": "2026-12-24T01:38:04+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+   "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore"
+  },
+  "39f2f216dfa58f07": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.068075+00:00",
+   "id": "39f2f216dfa58f07",
+   "link": "https://www.ithome.com.tw/news/181667",
+   "published": "2026-12-25T09:54:31.068075+00:00",
+   "source": "iThome",
+   "summary": "要訓練一款臺灣保險業共用的大語言模型，各家保險公司的算力資源，是模型選型的關鍵考量。 國泰人壽首席數據分析師黃喬敬透露，根據同業初步調查結果，臺灣保險大語言模型（InsurLLM）專案將以20B等級模型為發展主力。 雖然80B等級模型也是選項，但有不少保險業者反映，自家算力不見得能負荷這麼大型的模型。黃喬敬希望，專案能產出一大一小兩種規模的模型，小模型約為20B至30B，大模型的參數規模則視屆時可取得的基礎模型而定。",
+   "title": "要幫保險業者走完AI開發的前30步，國泰人壽揭露保險大語言模型建置策略"
+  },
+  "3a6ac2084d35b910": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "3a6ac2084d35b910",
+   "link": "https://arxiv.org/abs/2612.41219",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.41219v1 Announce Type: new Abstract: Fault diagnosis is important for timely recovery in big-data platforms. Existing multimodal methods combine metrics and logs for fault diagnosis. However, metrics collected within a monitoring window can provide limited information for distinguishing fault types. Existing studies mainly examine the effect of removing metrics and provide limited…",
+   "title": "MIF-Diag: LLM-based metric-log fusion for metrics-insufficient fault diagnosis in big-data platforms"
+  },
+  "3ac06279d1eff6a1": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "3ac06279d1eff6a1",
+   "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "published": "2026-12-23T19:56:25+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 214 # Comments: 107",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes"
+  },
+  "3aeade938fbaf241": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "3aeade938fbaf241",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "published": "2026-12-18T08:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video"
+  },
+  "3b535143f8aa33bc": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "3b535143f8aa33bc",
+   "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "published": "2026-12-10T00:00:00+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations"
+  },
+  "3bf7f4bcfffbb288": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "3bf7f4bcfffbb288",
+   "link": "https://openai.com/business/customer-stories/perfectted",
+   "published": "2026-12-17T00:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "title": "PerfectTed is making AI everyone’s advantage"
+  },
+  "3d6d4be851bd4ef9": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.068075+00:00",
+   "id": "3d6d4be851bd4ef9",
+   "link": "https://www.ithome.com.tw/news/181663",
+   "published": "2026-12-25T09:54:31.068075+00:00",
+   "source": "iThome",
+   "summary": "想像一下，未來使用者不再自己逛網站，而是派AI Agent來預約，網站該如何因應？OpenAI在12月21日發布一篇開發者部落格文章，以一次「第一次沒約到、第二次才成功」的預約情境為例，來說明未來網站的AI Agent，如何與自家AI助理dot合作，把事情辦完。",
+   "title": "網站如何與使用者的AI Agent打交道？OpenAI用一次預約，拆解dot與WebMCP的協作方法"
+  },
+  "3ecf475c1cdfab98": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.628305+00:00",
+   "id": "3ecf475c1cdfab98",
+   "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+   "published": "2026-12-24T04:00:55+00:00",
+   "source": "Ollama Releases",
+   "summary": "llama.cpp: link CoreGraphics so GGUF models load on macOS 14 ( #20870 )",
+   "title": "Ollama v0.40.26-rc1"
+  },
+  "3f12ae7f4aeb7e89": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.364227+00:00",
+   "id": "3f12ae7f4aeb7e89",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
+   "published": "2026-12-25T01:50:48+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.21",
+   "title": "OpenAI Codex 0.181.0-alpha.21"
+  },
+  "40da420b4fe5caf1": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.533136+00:00",
+   "id": "40da420b4fe5caf1",
+   "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf",
+   "published": "2026-12-18T01:11:33+00:00",
+   "source": "Gemini CLI Releases",
+   "summary": "What's Changed fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in #30835 fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in #30893 fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in #30894 fix(cli): handle registry ports when deriving sandbox container names by @luisfelipe-alt in…",
+   "title": "Release v0.76.0-nightly.20261218.gd2cc59adf"
+  },
+  "42107066beb353e0": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "42107066beb353e0",
+   "link": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-20T18:00:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub. By Sergio De Simone",
+   "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs"
+  },
+  "42d3eac7fee01b96": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "42d3eac7fee01b96",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "published": "2026-12-10T17:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+   "title": "Playground is expanding to more countries and languages around the world."
+  },
+  "4373e9bd5a0ebede": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "4373e9bd5a0ebede",
+   "link": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-23T09:00:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "As software development teams start to leverage AI software factories, how fast code gets written stops being the problem. The problem is whether anybody can tell that the code is right. In this article, author Tejas Kumar discusses the failures an LLM judge can hide, the experiments that expose them, and the application changes needed to turn those findings into reliable release checks. By Tejas…",
+   "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship"
+  },
+  "43878a38edcd1a79": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "43878a38edcd1a79",
+   "link": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-24T21:00:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete training pipeline, synthetic task datasets, and evaluation harness. By Sergio De Simone",
+   "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio"
+  },
+  "43c0f01b1d2e1843": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.527605+00:00",
+   "id": "43c0f01b1d2e1843",
+   "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "published": "2026-12-16T17:31:44+00:00",
+   "source": "GitHub Blog · AI & ML",
+   "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+   "title": "How to use evals to make GitHub Copilot more effective"
+  },
+  "44846521f1a069f2": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.527605+00:00",
+   "id": "44846521f1a069f2",
+   "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+   "published": "2026-12-09T18:29:37+00:00",
+   "source": "GitHub Blog · AI & ML",
+   "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+   "title": "Creative coding from algoraves to quantum computing"
+  },
+  "474adca662cdb0f3": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.527605+00:00",
+   "id": "474adca662cdb0f3",
+   "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+   "published": "2026-12-10T01:36:41+00:00",
+   "source": "GitHub Blog · AI & ML",
+   "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+   "title": "GitHub availability report: November 2026"
+  },
+  "47c8b3394061b9a3": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "47c8b3394061b9a3",
+   "link": "https://openai.com/index/animating-worlds",
+   "published": "2026-12-23T00:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "title": "Animating worlds"
+  },
+  "47ee5c7a801b4c8d": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "47ee5c7a801b4c8d",
+   "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+   "published": "2026-12-22T03:18:21+00:00",
+   "source": "Latent Space",
+   "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+   "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy"
+  },
+  "4a027f04eea33748": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "4a027f04eea33748",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "published": "2026-12-15T17:30:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "title": "How Gemini 4 is helping scientists accelerate their research"
+  },
+  "4b94d9815923e3ad": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "4b94d9815923e3ad",
+   "link": "https://arxiv.org/abs/2612.40769",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.40769v1 Announce Type: cross Abstract: Multi-step LLM systems now research a market, generate product concepts, rank them and write the report with little supervision. Their builders add automated gates between steps, and a run in which every gate passes is easily read as a run whose conclusions hold. We examine that reading in a working engine for early-stage product innovation, using…",
+   "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation"
+  },
+  "4cbfc223236424ac": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.440346+00:00",
+   "id": "4cbfc223236424ac",
+   "link": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+   "published": "2026-12-16T17:00:00+00:00",
+   "source": "NVIDIA Developer",
+   "summary": "Every skill or plugin you install changes what your coding agent reads and runs, and it can include executable scripts. Before a team approves one, it needs to...",
+   "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills"
+  },
+  "4d6465fcf69d4bfa": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "4d6465fcf69d4bfa",
+   "link": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "published": "2026-12-21T19:58:55+00:00",
+   "source": "Latent Space",
+   "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator"
+  },
+  "4fd2cc89ad01d2aa": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "4fd2cc89ad01d2aa",
+   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "published": "2026-12-09T19:14:53+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+  },
+  "5004236b2894c2ae": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "5004236b2894c2ae",
+   "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "published": "2026-12-17T17:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights."
+  },
+  "51157f84ee58975b": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "51157f84ee58975b",
+   "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+   "published": "2026-12-23T13:24:42+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 210 # Comments: 341",
+   "title": "The great AI freakout is coming"
+  },
+  "51f2b3cffcab07e4": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "51f2b3cffcab07e4",
+   "link": "https://huggingface.co/blog/training-swarms-part-2",
+   "published": "2026-12-11T00:00:00+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?"
+  },
+  "521a7ef8dcb3e331": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.392132+00:00",
+   "id": "521a7ef8dcb3e331",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+   "published": "2026-12-23T03:05:04+00:00",
+   "source": "Claude Code Releases",
+   "summary": "What's changed Bug fixes and reliability improvements",
+   "title": "Claude Code v2.1.357"
+  },
+  "532c9cd437113018": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "532c9cd437113018",
+   "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+   "published": "2026-12-16T05:10:37+00:00",
+   "source": "Latent Space",
+   "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+   "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds"
+  },
+  "5355003ce5c8d59d": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "5355003ce5c8d59d",
+   "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+   "published": "2026-12-12T01:57:00+00:00",
+   "source": "Latent Space",
+   "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+   "title": "[AINews] TRACE Act tracks Open Weights Downloads"
+  },
+  "5356b7cf09b61cde": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "5356b7cf09b61cde",
+   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "published": "2026-12-08T17:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet."
+  },
+  "536770d2edd6cd92": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.533136+00:00",
+   "id": "536770d2edd6cd92",
+   "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+   "published": "2026-12-17T20:49:21+00:00",
+   "source": "Gemini CLI Releases",
+   "summary": "What's Changed fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in #30908 Full Changelog : v0.74.0...v0.74.1",
+   "title": "Release v0.74.1"
+  },
+  "536cad4750415f17": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.687801+00:00",
+   "id": "536cad4750415f17",
+   "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+   "published": "2026-12-16T17:06:32+00:00",
+   "source": "The Pragmatic Engineer",
+   "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+   "title": "Building AI agents with Angie Jones"
+  },
+  "54640eda3720078d": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "54640eda3720078d",
+   "link": "https://latent.space/p/harbor/",
+   "published": "2026-12-15T21:51:03+00:00",
+   "source": "Latent Space",
+   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest"
+  },
+  "552a9eb695f2a74f": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "552a9eb695f2a74f",
+   "link": "https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-21T11:00:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "In this episode, Mandeep Singh explores the evolving role of system design in the AI era. The conversation delves into the iterative nature of software design, emphasising that no architecture is final and systems must adapt to scale, budget, and business needs. Mandeep shares practical insights on avoiding vendor lock-in with battle-tested open-source software. By Mandeep Singh",
+   "title": "Podcast: System Design in AI Native: Evolving Architectures, Avoiding Drift & Iterating"
+  },
+  "56859022def3ab8b": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "56859022def3ab8b",
+   "link": "https://arxiv.org/abs/2612.40337",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.40337v1 Announce Type: new Abstract: Specification-Driven Development (SDD) has emerged as a promising paradigm in software development. This trend is fueled by recent advances in large language models (LLMs) to generate code from user intents expressed in natural language. However, the reliance on natural language specifications introduces ambiguity and challenges in ensuring…",
+   "title": "Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles"
+  },
+  "576328b8c7a10dc9": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.836872+00:00",
+   "id": "576328b8c7a10dc9",
+   "link": "https://arxiv.org/abs/2612.39962",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.39962v1 Announce Type: new Abstract: A language model can use context to choose how many and which groups of feed-forward units process each token. How much of the benefit can a new model recover if it knows only which groups each token type usually uses? We extract a lookup table from a trained router, discard the model weights and train a new model with the table fixed. On…",
+   "title": "Look It Up: A Static Token Table Carries Most of a Routed FFN's Gain"
+  },
+  "57c5bd7e2ee5045a": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "57c5bd7e2ee5045a",
+   "link": "https://arxiv.org/abs/2611.40353",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2611.40353v2 Announce Type: replace Abstract: Spreadsheets are a common interface for operational data management, but building realistic spreadsheet artifacts requires coordinated edits across tables, fields, formulas, views, dashboards, workflows, and permissions. We study this problem as an execution-guided code-agent task. Given a natural-language request and an initial spreadsheet…",
+   "title": "SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction"
+  },
+  "58c57a1404050388": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "58c57a1404050388",
+   "link": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-16T11:00:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal parsing, encoding non-textual temporal signals to prevent outdated retrieval, utilizing bootstrap statistical evals, and establishing continuous observability to survive strict banking governance.…",
+   "title": "Presentation: Reliable Retrieval for Production AI Systems"
+  },
+  "59ea06c82b03e46b": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.440346+00:00",
+   "id": "59ea06c82b03e46b",
+   "link": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+   "published": "2026-12-16T16:00:00+00:00",
+   "source": "NVIDIA Developer",
+   "summary": "Turn a camera into an assistant that understands your workspace, give a robot a conversational interface, or build a video monitor that detects events and...",
+   "title": "Build Your Next AI Project Using Open Models on NVIDIA Jetson"
+  },
+  "5a75674da0fbd437": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.744434+00:00",
+   "id": "5a75674da0fbd437",
+   "link": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+   "published": "2026-12-17T14:36:00+00:00",
+   "source": "Martin Fowler",
+   "summary": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against — the same way a voiceover or piece-to-camera constrains AI-generated motion graphics. One-shotting the whole process without that discipline produces generic, wordy slides and plausible-sounding slop. Sumeet…",
+   "title": "Owning the story and outsourcing visuals to AI"
+  },
+  "5bd7598fafbdec31": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.440346+00:00",
+   "id": "5bd7598fafbdec31",
+   "link": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+   "published": "2026-12-15T16:00:00+00:00",
+   "source": "NVIDIA Developer",
+   "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
+   "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents"
+  },
+  "5d946535ff754ccf": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "5d946535ff754ccf",
+   "link": "https://skepticalscience.com/ai-worse-for-climate.html",
+   "published": "2026-12-22T21:02:33+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 167",
+   "title": "AI is worse for the climate than previously known"
+  },
+  "5ee45df49d7e0bb8": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.527605+00:00",
+   "id": "5ee45df49d7e0bb8",
+   "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "published": "2026-12-21T16:00:00+00:00",
+   "source": "GitHub Blog · AI & ML",
+   "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+   "title": "These are the Copilot skills GitHub employees use every day"
+  },
+  "5fd8303f088f1ebf": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.500969+00:00",
+   "id": "5fd8303f088f1ebf",
+   "link": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+   "published": "2026-12-24T19:35:18+00:00",
+   "source": "GitHub Changelog",
+   "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Blog .",
+   "title": "Automations cron trigger and more in Copilot for JetBrains"
+  },
+  "606349267fad2b65": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "606349267fad2b65",
+   "link": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+   "published": "2026-12-17T15:00:00+00:00",
+   "source": "Latent Space",
+   "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+   "title": "Top 5 AI Software Development Trends of 2026"
+  },
+  "635d5d28366c7580": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.836872+00:00",
+   "id": "635d5d28366c7580",
+   "link": "https://arxiv.org/abs/2612.39972",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.39972v1 Announce Type: new Abstract: How much does a medical sycophancy score depend on who grades the answer and how long the model can respond? We evaluated Qwen3.5-2B before and after supervised fine-tuning on reference answers. We asked medical questions with and without a stated belief. At a limit of 1,024 tokens, we graded the same 700 answers from the pretrained model five ways.…",
+   "title": "Who Grades the Answer? Judge Choice and Token Budgets in Medical Sycophancy Evaluation"
+  },
+  "652ade8cbe3c2f74": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "652ade8cbe3c2f74",
+   "link": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-18T16:18:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynote covered task-scoped grants that narrow as they are delegated, revocation that services actually check and verified loops in which an agent earns each permission with evidence. By Andrew Hoblitzell",
+   "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production"
+  },
+  "65681294c6e88e1d": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "65681294c6e88e1d",
+   "link": "https://arxiv.org/abs/2612.41320",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.41320v1 Announce Type: new Abstract: Autonomous coding agents are typically evaluated by whether they ultimately produce a patch that resolves a software issue. Yet an agent may reach an intermediate state that is neither a complete failure nor a correct solution: its edit can fix the requested behavior while introducing regressions in functionality that previously worked. We study…",
+   "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents"
+  },
+  "66d4e214b264f8ff": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "66d4e214b264f8ff",
+   "link": "https://arxiv.org/abs/2612.40448",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.40448v1 Announce Type: new Abstract: Can a software license that singles out one AI provider change what enterprises buy? We examine the MIT + NO CLAUDE License (MITNC-1.0) against standard MIT, public procurement and governance documents, nine earlier restrictive licenses, Anthropic's commercial terms, statutes and court decisions, and the routes through which Claude is offered. The…",
+   "title": "The Impact of the MIT + NO CLAUDE License"
+  },
+  "66e7b70f03124102": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.527605+00:00",
+   "id": "66e7b70f03124102",
+   "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+   "published": "2026-12-15T16:00:00+00:00",
+   "source": "GitHub Blog · AI & ML",
+   "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+   "title": "How GitHub Copilot Fusion can save energy on coding agent tasks"
+  },
+  "6bce76f2428a65a8": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "6bce76f2428a65a8",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "published": "2026-12-18T16:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+  },
+  "6c6bf9729b708b2e": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "6c6bf9729b708b2e",
+   "link": "https://openai.com/index/voyager",
+   "published": "2026-12-21T14:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "title": "Introducing OpenAI Voyager"
+  },
+  "6d1aade10c4ed9f3": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "6d1aade10c4ed9f3",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "published": "2026-12-16T16:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "title": "Advancing frontier cyber defense with Gemini Titanium"
+  },
+  "6d71c6c048986d14": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.836872+00:00",
+   "id": "6d71c6c048986d14",
+   "link": "https://arxiv.org/abs/2612.39838",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.39838v1 Announce Type: new Abstract: Robust multimodal learning is commonly assessed by task performance under input degradation, yet similar errors can conceal different modality-use patterns. We identify this robustness-utility mismatch in multimodal sentiment analysis and introduce Robustness-Utility Matching via Interventions (RUMI). RUMI derives sample-wise supervision from the…",
+   "title": "Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation"
+  },
+  "6ec7d4fe59984e00": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "6ec7d4fe59984e00",
+   "link": "https://latent.space/p/ainews-gpt-live-1-2/",
+   "published": "2026-12-19T06:17:33+00:00",
+   "source": "Latent Space",
+   "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+   "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod"
+  },
+  "70f2d1a0b9bf859f": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.533136+00:00",
+   "id": "70f2d1a0b9bf859f",
+   "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e",
+   "published": "2026-12-17T01:16:32+00:00",
+   "source": "Gemini CLI Releases",
+   "summary": "What's Changed fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in #30597 fix(ci): scope linter cache by runtime and ignore .gemini-linters by @DavidAPierce in #30871 fix(core): fail closed on unclosed untrusted_context tags and preserve delimiters on truncation by @ssabat94 in #30870 fix(core,cli): add directory content signatures and filter CLI-managed…",
+   "title": "Release v0.76.0-nightly.20261217.g34a994f4e"
+  },
+  "723b4c30438b3b0e": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.836872+00:00",
+   "id": "723b4c30438b3b0e",
+   "link": "https://arxiv.org/abs/2612.39960",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.39960v1 Announce Type: new Abstract: Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs. Work on quantization, memory management and edge inference has made local models viable, but this work is typically done in isolation with different hardware and test sets, so there…",
+   "title": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts"
+  },
+  "7379159793efdd5e": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "7379159793efdd5e",
+   "link": "https://openai.com/index/global-post-election-report",
+   "published": "2026-12-17T17:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "title": "Global post-election report"
+  },
+  "73873f474fc528a2": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.527605+00:00",
+   "id": "73873f474fc528a2",
+   "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+   "published": "2026-12-18T16:00:00+00:00",
+   "source": "GitHub Blog · AI & ML",
+   "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+   "title": "Adding custom CodeQL queries to Code Scanning"
+  },
+  "73dd2a7b8870ab58": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "73dd2a7b8870ab58",
+   "link": "https://openai.com/index/market-beyond-your-means",
+   "published": "2026-12-18T00:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "title": "Market beyond your means"
+  },
+  "756019390af2caae": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "756019390af2caae",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "published": "2026-12-09T17:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+   "title": "We’re co-designing an AI research assistant for policymakers."
+  },
+  "75a9bf7d0639e169": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.500969+00:00",
+   "id": "75a9bf7d0639e169",
+   "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+   "published": "2026-12-18T19:18:01+00:00",
+   "source": "GitHub Changelog",
+   "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog .",
+   "title": "GitHub Copilot models deprecated on December 18, 2026"
+  },
+  "75e94c9f0abb3c0b": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.773775+00:00",
+   "id": "75e94c9f0abb3c0b",
+   "link": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+   "published": "2026-12-24T22:26:14+00:00",
+   "source": "vLLM Releases",
+   "summary": "[CI/Build] Mirror release images to the Hugging Face container regist…",
+   "title": "vLLM v0.36.0"
+  },
+  "7888e8526e565ff0": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.773775+00:00",
+   "id": "7888e8526e565ff0",
+   "link": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+   "published": "2026-12-18T13:18:22+00:00",
+   "source": "vLLM Releases",
+   "summary": "[CI/Build] Backport CUDA release runtime locks and torch backend sele…",
+   "title": "vLLM v0.36.0rc1"
+  },
+  "7937d54a3be5daec": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "7937d54a3be5daec",
+   "link": "https://openai.com/index/human-oversight-of-ai-research",
+   "published": "2026-12-18T11:30:00+00:00",
+   "source": "OpenAI News",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+  },
+  "7b1a45eb0a6a905c": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "7b1a45eb0a6a905c",
+   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "published": "2026-12-15T15:13:08+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models"
+  },
+  "7cc3ff756c93512e": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.533136+00:00",
+   "id": "7cc3ff756c93512e",
+   "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1",
+   "published": "2026-12-17T20:53:56+00:00",
+   "source": "Gemini CLI Releases",
+   "summary": "What's Changed fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in #30907 Full Changelog : v0.75.0-preview.0...v0.75.0-preview.1",
+   "title": "Release v0.75.0-preview.1"
+  },
+  "7d1b345beea8cc2b": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.392132+00:00",
+   "id": "7d1b345beea8cc2b",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+   "published": "2026-12-22T18:45:18+00:00",
+   "source": "Claude Code Releases",
+   "summary": "What's changed Bug fixes and reliability improvements",
+   "title": "Claude Code v2.1.356"
+  },
+  "7f261ffd7950021b": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.674821+00:00",
+   "id": "7f261ffd7950021b",
+   "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "published": "2026-12-21T23:47:39+00:00",
+   "source": "Simon Willison",
+   "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent…",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
+  },
+  "817f3317d116ac41": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "817f3317d116ac41",
+   "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "published": "2026-12-22T17:21:32+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 669 # Comments: 285",
+   "title": "Claude Opus 5.6 requires data retention by default"
+  },
+  "824bc9422260b81c": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "824bc9422260b81c",
+   "link": "https://huggingface.co/blog/smolswarm",
+   "published": "2026-12-17T00:00:00+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "SmolSwarm: learning to collaborate through self-distillation"
+  },
+  "826ff95d406e8277": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "826ff95d406e8277",
+   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "published": "2026-12-17T19:24:18+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
+  },
+  "82e2ef08ecd121b5": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "82e2ef08ecd121b5",
+   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "published": "2026-12-18T00:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
+  },
+  "83788c194e0c4cf3": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "83788c194e0c4cf3",
+   "link": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-25T07:09:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "AWS recently introduced Database Cluster Groups in preview for Aurora MySQL and PostgreSQL, allowing multiple independent database clusters to be managed as a single group. The feature coordinates upgrades, maintenance, telemetry, and backups, including point-in-time recovery across clusters. By Renato Losio",
+   "title": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL"
+  },
+  "838522de5eff5aca": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "838522de5eff5aca",
+   "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "published": "2026-12-23T13:19:20+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 596 # Comments: 188",
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails"
+  },
+  "838dd5a35c07c087": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "838dd5a35c07c087",
+   "link": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "published": "2026-12-22T20:11:22+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. There are some trade-offs, though. Links are keys, and not every provider gives its agents the same freedom to browse. We…",
+   "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)"
+  },
+  "83de79c271563e54": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.744434+00:00",
+   "id": "83de79c271563e54",
+   "link": "https://martinfowler.com/fragments/2026-12-21.html",
+   "published": "2026-12-21T20:38:00+00:00",
+   "source": "Martin Fowler",
+   "summary": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60’s and 70’s Formula 1 cars had powerful engines, but the safety measures didn’t keep up. So during that…",
+   "title": "Fragments: December 21"
+  },
+  "8426a1b67f6dce7d": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.294231+00:00",
+   "id": "8426a1b67f6dce7d",
+   "link": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "published": "2026-12-22T23:26:22+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI"
+  },
+  "84c676fec84ae494": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "84c676fec84ae494",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "published": "2026-12-07T18:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive"
+  },
+  "89ef39eb0c8b2861": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "89ef39eb0c8b2861",
+   "link": "https://mistral.ai/news/mistral-discovery/",
+   "published": "2026-12-22T15:58:09+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1587 # Comments: 335",
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists"
+  },
+  "8afb29c53cba0d4b": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.209449+00:00",
+   "id": "8afb29c53cba0d4b",
+   "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+   "published": "2026-12-21T19:31:37+00:00",
+   "source": "Anthropic Python SDK",
+   "summary": "Features api: add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) api: add resource-named ID fields to more delete responses and deprecate id api: add support for Academy enrollments api: add the cmek_not_approved error code to message creation api: remove the endpoint that deletes Admin API keys client: accept webhook_key on the Google…",
+   "title": "Anthropic Python SDK v2.24.0"
+  },
+  "8c1be17c4ba06f76": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.527605+00:00",
+   "id": "8c1be17c4ba06f76",
+   "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+   "published": "2026-12-10T22:01:44+00:00",
+   "source": "GitHub Blog · AI & ML",
+   "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+   "title": "Update on the May 2026 GitHub security incident"
+  },
+  "8fff96b7d4825e00": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "8fff96b7d4825e00",
+   "link": "https://latent.space/p/atlassian/",
+   "published": "2026-12-18T15:00:00+00:00",
+   "source": "Latent Space",
+   "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+   "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes"
+  },
+  "9160d05c2d995356": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.294231+00:00",
+   "id": "9160d05c2d995356",
+   "link": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+   "published": "2026-12-23T16:21:50+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
+   "title": "Centralize your dashboards in AWS Quick with agentic BI migration"
+  },
+  "91706a6749a50cd6": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.527605+00:00",
+   "id": "91706a6749a50cd6",
+   "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "published": "2026-12-17T23:34:10+00:00",
+   "source": "GitHub Blog · AI & ML",
+   "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day"
+  },
+  "921e8d36035be3c1": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.294231+00:00",
+   "id": "921e8d36035be3c1",
+   "link": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+   "published": "2026-12-23T21:52:19+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI"
+  },
+  "938a966d515df820": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.628305+00:00",
+   "id": "938a966d515df820",
+   "link": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+   "published": "2026-12-25T00:38:52+00:00",
+   "source": "Ollama Releases",
+   "summary": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 ) Faster streaming of long responses through the OpenAI-compatible Responses API ( #20733 ) /v1/chat/completions no longer returns an error when an earlier tool call…",
+   "title": "Ollama v0.40.26"
+  },
+  "9705c15bfffbd113": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "9705c15bfffbd113",
+   "link": "https://latent.space/p/yc-ai/",
+   "published": "2026-12-21T16:00:00+00:00",
+   "source": "Latent Space",
+   "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+   "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed"
+  },
+  "984859558f5386af": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.209449+00:00",
+   "id": "984859558f5386af",
+   "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+   "published": "2026-12-22T18:33:11+00:00",
+   "source": "Anthropic Python SDK",
+   "summary": "Features api: add schema_enforcement_failed to the beta stop_details types api: add support for Claude Tag Bundle credentials and domains api: add support for creating and renaming Claude Tag Bundles api: add support for resumption and server timeouts Send the resumption-2026-10-08 beta and enable resumption to continue a response that stopped at a limit. server_timeout_minutes sets how long the…",
+   "title": "Anthropic Python SDK v2.25.0"
+  },
+  "996a2b0ffaad8494": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "996a2b0ffaad8494",
+   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "published": "2026-12-21T00:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+  },
+  "9a58041aaa239946": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "9a58041aaa239946",
+   "link": "https://arxiv.org/abs/2612.40020",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.40020v1 Announce Type: cross Abstract: Agents increasingly need to improve their behavior on complex tasks through repeated execution, evaluation, and adaptation. However, improvement attempts are often treated as individual steps, leaving limited persistent knowledge of which modifications were tried, why they were proposed, and what consequences they produced. We propose MEM-GEPA, an…",
+   "title": "MEM-GEPA: Experience-Driven Evolution of LLM-Based Agents through Mutation Memory"
+  },
+  "9a633cb62f88c438": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.674821+00:00",
+   "id": "9a633cb62f88c438",
+   "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+   "published": "2026-12-09T04:01:29+00:00",
+   "source": "Simon Willison",
+   "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses…",
+   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky"
+  },
+  "a11a966eeeb8259f": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.533136+00:00",
+   "id": "a11a966eeeb8259f",
+   "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261216.g92fd5619b",
+   "published": "2026-12-16T01:12:04+00:00",
+   "source": "Gemini CLI Releases",
+   "summary": "What's Changed Changelog for v0.75.0-preview.0 by @gemini-cli-robot in #30852 Changelog for v0.74.0 by @gemini-cli-robot in #30853 chore(release): bump version to 0.76.0-nightly.20261215.ga637190d5 by @gemini-cli-robot in #30854 Full Changelog : v0.75.0-nightly.20261215.ga637190d5...v0.76.0-nightly.20261216.g92fd5619b",
+   "title": "Release v0.76.0-nightly.20261216.g92fd5619b"
+  },
+  "a1a890e0b687450f": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "a1a890e0b687450f",
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "published": "2026-12-21T18:12:39+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+  },
+  "a3020c32e9040e65": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "a3020c32e9040e65",
+   "link": "https://news.ycombinator.com/item?id=51010756",
+   "published": "2026-12-22T18:13:58+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage. If you've cancelled Claude for yourself, are you planning to try this out, too? Comments URL:…",
+   "title": "Ask HN: Are you going to stop using Claude at work?"
+  },
+  "a32d39abb7d49c7c": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "a32d39abb7d49c7c",
+   "link": "https://latent.space/p/greptile/",
+   "published": "2026-12-24T19:22:22+00:00",
+   "source": "Latent Space",
+   "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta"
+  },
+  "a33228a63f3c1d8e": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "a33228a63f3c1d8e",
+   "link": "https://arxiv.org/abs/2612.39844",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.39844v1 Announce Type: new Abstract: A coding agent can complete a task while taking actions that exceed its authorization, such as deleting a backup during routine cleanup. With the requested model fixed, the harness determines which proposed actions take effect, yet existing evaluations vary the agent or base model without isolating it, and identify overeager behavior by matching…",
+   "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses"
+  },
+  "a5cb5e940bbc2d0c": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.440346+00:00",
+   "id": "a5cb5e940bbc2d0c",
+   "link": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+   "published": "2026-12-15T18:00:00+00:00",
+   "source": "NVIDIA Developer",
+   "summary": "This roundup covers three updates for game developers working with neural rendering and detailed environments. Microsoft’s DirectX Agility SDK 1.621 makes...",
+   "title": "What’s New for Game Developers: DirectX Shader Model 6.10 and RTX Mega Geometry"
+  },
+  "a6c9a44f524871c1": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.836872+00:00",
+   "id": "a6c9a44f524871c1",
+   "link": "https://arxiv.org/abs/2612.39997",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.39997v1 Announce Type: new Abstract: Extracting reusable entity-attribute-value (EAV) records from operational documents requires locating the relevant text, associating the fields correctly, and avoiding extraction from passages that make no claim. We evaluate an encoder-based pipeline with a fine-tuned span highlighter, four grouping methods, and an optional classifier for rejecting…",
+   "title": "Grounded Entity-Attribute-Value Extraction from Operational Documents"
+  },
+  "a89af57cf2dda5b6": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "a89af57cf2dda5b6",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "published": "2026-12-10T17:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "title": "New updates to SynthID Detector"
+  },
+  "a914997cff1f97cb": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "a914997cff1f97cb",
+   "link": "https://huggingface.co/blog/phonon-small",
+   "published": "2026-12-15T00:00:00+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB"
+  },
+  "aaba4e5903a37e4f": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "aaba4e5903a37e4f",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "published": "2026-12-15T14:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+   "title": "3 things we learned from 60 million AI interactions"
+  },
+  "accfebce9b9418be": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "accfebce9b9418be",
+   "link": "https://news.ycombinator.com/item?id=51020354",
+   "published": "2026-12-23T08:57:45+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything…",
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?"
+  },
+  "acd3497ed9d41668": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.836872+00:00",
+   "id": "acd3497ed9d41668",
+   "link": "https://arxiv.org/abs/2612.39864",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.39864v1 Announce Type: new Abstract: When several people give the same answers on a short questionnaire, what additional information helps recover their full PHQ-9 score category? We examined a published speech score and follow-up questions in a retrospective replay of completed questionnaires from DAM. Among 152 people with identical answers about energy, self-worth and concentration,…",
+   "title": "What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds"
+  },
+  "ae88ebb4773570c9": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "ae88ebb4773570c9",
+   "link": "https://arxiv.org/abs/2608.24955",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2608.24955v2 Announce Type: replace Abstract: Decompilation has become a foundational technique in software engineering and security analysis, and it is now advancing through the integration of modern machine learning (ML) approaches. This article presents a systematic review of 67 decompilation studies published over the past decades and develops a taxonomy of methodologies employed in…",
+   "title": "Binary Decompilation in the Modern Era: A Taxonomy, Literature Review, and Future Perspectives"
+  },
+  "aeb6ccc70b9b6bc6": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "aeb6ccc70b9b6bc6",
+   "link": "https://openai.com/index/chatgpt-financial-services-updates",
+   "published": "2026-12-22T19:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+  },
+  "b060433a3bc04a57": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "b060433a3bc04a57",
+   "link": "https://latent.space/p/databricks-unity-ontology/",
+   "published": "2026-12-18T17:59:00+00:00",
+   "source": "Latent Space",
+   "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology"
+  },
+  "b102f97aea5970ad": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.364227+00:00",
+   "id": "b102f97aea5970ad",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+   "published": "2026-12-25T04:38:52+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.22",
+   "title": "OpenAI Codex 0.181.0-alpha.22"
+  },
+  "b2314f97e658b8a5": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "b2314f97e658b8a5",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "published": "2026-12-21T16:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "title": "70 of our most helpful tips and prompts of 2026"
+  },
+  "b3f95600f4c30c8b": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "b3f95600f4c30c8b",
+   "link": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-18T12:00:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
+   "title": "GitLab Demonstrates Governed Agentic Engineering across the Software Development Lifecycle"
+  },
+  "b4ac807f8d771cff": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "b4ac807f8d771cff",
+   "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "published": "2026-12-12T04:30:34+00:00",
+   "source": "Latent Space",
+   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode"
+  },
+  "b6847584f7bf2f5a": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:31.068075+00:00",
+   "id": "b6847584f7bf2f5a",
+   "link": "https://www.ithome.com.tw/news/181657",
+   "published": "2026-12-25T09:54:31.068075+00:00",
+   "source": "iThome",
+   "summary": "臺北市政府今天（12/24）公布新版《臺北市政府使用人工智慧作業指引》，因應AI代理人（AI Agent）逐漸具備自主規畫任務、調用工具及操作資訊系統的能力，新增代理式AI使用規範，涵蓋專屬帳號、最小權限、人工確認、操作紀錄及緊急停止等機制。",
+   "title": "北市府修正AI作業指引，納管AI代理人並推動AI-Ready Data"
+  },
+  "ba2aeecae33d96a7": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "ba2aeecae33d96a7",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "published": "2026-12-15T15:47:52+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation"
+  },
+  "bab42aca1526c7eb": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "bab42aca1526c7eb",
+   "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "published": "2026-12-16T00:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "title": "How Deutsche Telekom turns conversation into connection"
+  },
+  "bb6f3f5d47770d45": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.440346+00:00",
+   "id": "bb6f3f5d47770d45",
+   "link": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+   "published": "2026-12-17T18:00:00+00:00",
+   "source": "NVIDIA Developer",
+   "summary": "Domain-specific workflows need decisions that reflect their own categories and criteria. Financial news, for example, can describe an earnings surprise, a...",
+   "title": "Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch"
+  },
+  "bc5ac5f251f83bf9": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "bc5ac5f251f83bf9",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "published": "2026-12-22T19:47:35+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 489 # Comments: 255",
+   "title": "Google got Gemini back to the frontier"
+  },
+  "bc75fa07105947cc": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "bc75fa07105947cc",
+   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "published": "2026-12-10T17:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+   "title": "Search Live adds new visual responses for your voice conversations."
+  },
+  "beb6613493e0a01c": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.440346+00:00",
+   "id": "beb6613493e0a01c",
+   "link": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+   "published": "2026-12-17T17:00:00+00:00",
+   "source": "NVIDIA Developer",
+   "summary": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the...",
+   "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology"
+  },
+  "bedfa8202d0759e2": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.744434+00:00",
+   "id": "bedfa8202d0759e2",
+   "link": "https://martinfowler.com/fragments/2026-12-15.html",
+   "published": "2026-12-15T14:29:00+00:00",
+   "source": "Martin Fowler",
+   "summary": "Last week, we held another Thoughtworks Future of Software Development Retreat event, this time in Rishikesh, India. I was particularly happy to attend an event like this in India, since I haven’t heard enough Indian perspectives on the rise of agentic engineering . India is a major center of enterprise software development, so their perspective is important. As usual, I could only attend a few…",
+   "title": "Fragments: December 15"
+  },
+  "c0efd3bb69fc754a": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "c0efd3bb69fc754a",
+   "link": "https://openai.com/index/openai-safety-cases-update",
+   "published": "2026-12-22T12:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "title": "An update on OpenAI’s approach to safety cases"
+  },
+  "c4b0537d737b2e35": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "c4b0537d737b2e35",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "published": "2026-12-17T14:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+   "title": "What artists taught us about creative tools in 2026"
+  },
+  "c62bdb672c02da7a": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.500969+00:00",
+   "id": "c62bdb672c02da7a",
+   "link": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+   "published": "2026-12-21T14:43:59+00:00",
+   "source": "GitHub Changelog",
+   "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .",
+   "title": "GPT-Ada is now in private preview for GitHub Copilot"
+  },
+  "c84362bf071924be": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:31.068075+00:00",
+   "id": "c84362bf071924be",
+   "link": "https://www.ithome.com.tw/news/181647",
+   "published": "2026-12-25T09:54:31.068075+00:00",
+   "source": "iThome",
+   "summary": "Google Research於12月18日揭示正在開發的實驗性自主代理人系統（Experimental Autonomous Agent System）Model Specializer，協助缺乏機器學習工程背景的醫療、法務、政策等領域專家以自有資料透過自動化工具來調校LLM。",
+   "title": "Google公布多代理人研究系統Model Specializer協助領域專家調校LLM"
+  },
+  "caf11fb46704aa2d": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "caf11fb46704aa2d",
+   "link": "https://github.com/erfanzar/inferrex",
+   "published": "2026-12-23T13:43:24+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 335 # Comments: 108",
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
+  },
+  "cce85bf87136b7c1": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:31.068075+00:00",
+   "id": "cce85bf87136b7c1",
+   "link": "https://www.ithome.com.tw/news/181643",
+   "published": "2026-12-25T09:54:31.068075+00:00",
+   "source": "iThome",
+   "summary": "Anthropic於12月21日發布Claude Opus 5.6及Sonnet 5.6，兩款模型採用新版結構化輸出機制（Structured Outputs v2），不再保證JSON輸出符合開發者指定的格式。即使模型未能產生符合規格的資料，Claude API仍會回傳代表請求成功的HTTP狀態碼200，並收取費用。 企業將大型語言模型整合至既有應用程式時，可透過結構化輸出功能，以JSON Schema指定模型回傳的資料欄位、型別及結構，例如開發者可要求模型從發票中擷取發票號碼、交易日期及金額，依照指定格式回傳，供後端系統直接處理。",
+   "title": "Claude新模型不再保證JSON輸出符合指定格式，規格不符仍計費"
+  },
+  "cf6e610fc68a6d94": {
+   "category": "research",
+   "fetched": "2026-12-25T09:54:30.836872+00:00",
+   "id": "cf6e610fc68a6d94",
+   "link": "https://arxiv.org/abs/2612.39947",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.39947v1 Announce Type: new Abstract: Despite advances in neural language modeling, obtaining a good model on a large scale multi-domain dataset still remains a difficult task. We propose training methods for building neural language models for such a task, which are not only domain robust, but reasonable in model size and fast for evaluation. We combine knowledge distillation from…",
+   "title": "Domain Robust, Fast, And Compact Neural Language Models"
+  },
+  "d0c14dbf5a76a849": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "d0c14dbf5a76a849",
+   "link": "https://openai.com/business/customer-stories/qodo",
+   "published": "2026-12-18T00:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens"
+  },
+  "d1914c6140c3ffe0": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.440346+00:00",
+   "id": "d1914c6140c3ffe0",
+   "link": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+   "published": "2026-12-17T16:00:00+00:00",
+   "source": "NVIDIA Developer",
+   "summary": "Diffusion models power many generative visual AI applications, including text-to-image, image editing, and video restoration. When a diffusion workload runs on...",
+   "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX"
+  },
+  "d1de6f71c32c5bac": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.294231+00:00",
+   "id": "d1de6f71c32c5bac",
+   "link": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+   "published": "2026-12-22T21:40:14+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
+   "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore"
+  },
+  "d259095bd86aa2f9": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "d259095bd86aa2f9",
+   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "published": "2026-12-24T11:33:09+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1207 # Comments: 724",
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company"
+  },
+  "d2e5e381a1adf89c": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.316882+00:00",
+   "id": "d2e5e381a1adf89c",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "published": "2026-12-15T15:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+   "title": "How scientists really use AI, according to new data"
+  },
+  "d3bdb9d8b2a15bc7": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "d3bdb9d8b2a15bc7",
+   "link": "https://www.infoq.com/news/2026/12/human-tech-teams-AI/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-17T11:53:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "Humans feel dynamics like trust, intention, and belonging; we think together and can collectively work better. When we use AI, we should check our assumptions and be curious. Factors like the environment that we work in and psychological safety in our teams contribute to the performance of technology teams. By Ben Linders",
+   "title": "Human Advantages of Technology Teams in the Age of AI"
+  },
+  "d59d4867de925cb7": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "d59d4867de925cb7",
+   "link": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-23T22:00:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codebase readiness as the main bottleneck. By Mark Silvester",
+   "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org"
+  },
+  "d7185ea5b9e127b4": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "d7185ea5b9e127b4",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "published": "2026-12-21T17:08:49+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+  },
+  "d77e0a42b1be645d": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "d77e0a42b1be645d",
+   "link": "https://arxiv.org/abs/2612.41291",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.41291v1 Announce Type: new Abstract: Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that…",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements"
+  },
+  "d7e1ba763c15f50e": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "d7e1ba763c15f50e",
+   "link": "https://openai.com/index/how-we-built-intelligent-ui",
+   "published": "2026-12-18T08:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "title": "How we built Intelligent UI in ChatGPT"
+  },
+  "d89c0cd582d77935": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "d89c0cd582d77935",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "published": "2026-12-18T00:00:00+00:00",
+   "source": "OpenAI News",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "title": "From better models to faster inference with Etched"
+  },
+  "d93ed1bbbfcbb45a": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "d93ed1bbbfcbb45a",
+   "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+   "published": "2026-12-23T12:35:09+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "https://archive.ph/jdi31 Comments URL: https://news.ycombinator.com/item?id=51022204 Points: 188 # Comments: 133",
+   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point"
+  },
+  "d956c71f85e932c7": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.440346+00:00",
+   "id": "d956c71f85e932c7",
+   "link": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+   "published": "2026-12-18T17:00:00+00:00",
+   "source": "NVIDIA Developer",
+   "summary": "An optimization in vLLM, SGLang, or NVIDIA TensorRT-LLM can help the same GPUs generate more tokens per second. How much of that gain reaches users depends on...",
+   "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo"
+  },
+  "db176e854d3617ed": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.364227+00:00",
+   "id": "db176e854d3617ed",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
+   "published": "2026-12-24T18:17:22+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.18",
+   "title": "OpenAI Codex 0.181.0-alpha.18"
+  },
+  "db3041f9143365e7": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.527605+00:00",
+   "id": "db3041f9143365e7",
+   "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "published": "2026-12-21T17:30:16+00:00",
+   "source": "GitHub Blog · AI & ML",
+   "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+   "title": "Highlights from Git 2.98"
+  },
+  "dbd5e947011a7694": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.527605+00:00",
+   "id": "dbd5e947011a7694",
+   "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "published": "2026-12-22T16:00:00+00:00",
+   "source": "GitHub Blog · AI & ML",
+   "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+   "title": "What if your data analytics agent can learn in between requests?"
+  },
+  "dc5b507735c8b3a5": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "dc5b507735c8b3a5",
+   "link": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+   "published": "2026-12-17T08:45:17+00:00",
+   "source": "Latent Space",
+   "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+   "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity"
+  },
+  "dece009a35fa33db": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "dece009a35fa33db",
+   "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "published": "2026-12-23T17:46:50+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 487 # Comments: 241",
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models"
+  },
+  "df90618de2034297": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:31.068075+00:00",
+   "id": "df90618de2034297",
+   "link": "https://www.ithome.com.tw/news/181678",
+   "published": "2026-12-25T09:54:31.068075+00:00",
+   "source": "iThome",
+   "summary": "Google DeepMind本週公布Security Oversight Agent（安全監督代理人）的研究，結合預設安全政策、環境檢查和AI推理的多層架構取代單一AI監控器（AI Monitor），在AI代理人採取行動前進行檢查，使開源攻擊框架的攻擊成功率降至原本的四分之一。",
+   "title": "Google公布AI代理人行為的多層次監督架構，攻擊成功率降至原本的四分之一"
+  },
+  "e05c5016c96678a6": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.209449+00:00",
+   "id": "e05c5016c96678a6",
+   "link": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+   "published": "2026-12-18T18:43:12+00:00",
+   "source": "Anthropic Python SDK",
+   "summary": "Features api: add Claude Science to the product filter of the usage and cost reports api: add connector file upload and download counts to user analytics api: add each user's tagged request count to the analytics users report api: add images in MCP tool results Send mcp-client-2026-11-21 in place of earlier MCP beta headers. In the beta types, the items of mcp_tool_result content are now text or…",
+   "title": "Anthropic Python SDK v2.23.0"
+  },
+  "e184b8f6dde3238d": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "e184b8f6dde3238d",
+   "link": "https://arxiv.org/abs/2612.41014",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.41014v1 Announce Type: cross Abstract: A watermark is a signal embedded in a record to help verify its origin or integrity. A file read inserted to mark a coding agent's log also changes what the agent sees. Which successful repairs would have failed after the read? We show that two ways of pairing runs can preserve both policies and the joint law of test outcomes, yet assign losses to…",
+   "title": "Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents"
+  },
+  "e5a779891157d71a": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "e5a779891157d71a",
+   "link": "https://latent.space/p/langchain-agents/",
+   "published": "2026-12-17T14:07:52+00:00",
+   "source": "Latent Space",
+   "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+   "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain"
+  },
+  "e66e91e636212d0a": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.392132+00:00",
+   "id": "e66e91e636212d0a",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+   "published": "2026-12-24T03:55:01+00:00",
+   "source": "Claude Code Releases",
+   "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
+   "title": "Claude Code v2.1.358"
+  },
+  "ea0a5cfaebe23fe3": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.294231+00:00",
+   "id": "ea0a5cfaebe23fe3",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+   "published": "2026-12-22T19:42:53+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
+   "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge"
+  },
+  "ea938a8a6c71a6a1": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.294231+00:00",
+   "id": "ea938a8a6c71a6a1",
+   "link": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "published": "2026-12-22T23:03:22+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock"
+  },
+  "eabb06de47221432": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.836872+00:00",
+   "id": "eabb06de47221432",
+   "link": "https://arxiv.org/abs/2612.39825",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.39825v1 Announce Type: new Abstract: AI assistants on phones should keep their memory of past conversations on the device, for privacy and offline use. Most memory systems write that memory with a language model as the conversation unfolds, and on a phone that writer shares one chip and one battery with the model that answers. We present HandyMem, an on-device memory with no LLM calls…",
+   "title": "HandyMem: A Live Conversational Memory System for Edge Devices"
+  },
+  "eabb91c168470acf": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "eabb91c168470acf",
+   "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "published": "2026-12-22T19:28:08+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 505 # Comments: 261",
+   "title": "I do not consent to be governed by AI corporations"
+  },
+  "eb17e396c005eb5b": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.853512+00:00",
+   "id": "eb17e396c005eb5b",
+   "link": "https://latent.space/p/dyno/",
+   "published": "2026-12-17T02:22:56+00:00",
+   "source": "Latent Space",
+   "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
+   "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics"
+  },
+  "ebacc5aff535fb1f": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.674821+00:00",
+   "id": "ebacc5aff535fb1f",
+   "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "published": "2026-12-07T21:46:56+00:00",
+   "source": "Simon Willison",
+   "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano…",
+   "title": "A web app for running live transcription through Cohere Transcribe 2"
+  },
+  "ee9a46c1cdcaac1c": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.674821+00:00",
+   "id": "ee9a46c1cdcaac1c",
+   "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "published": "2026-12-13T22:16:51+00:00",
+   "source": "Simon Willison",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop…",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling"
+  },
+  "ef059b55ee808069": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.294231+00:00",
+   "id": "ef059b55ee808069",
+   "link": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+   "published": "2026-12-22T22:45:37+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
+   "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock"
+  },
+  "f15986585cb49ebb": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.440346+00:00",
+   "id": "f15986585cb49ebb",
+   "link": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
+   "published": "2026-12-17T16:00:00+00:00",
+   "source": "NVIDIA Developer",
+   "summary": "Physical AI and simulation agents can run for hours or days. Consider an agent building a simulated warehouse packing cell. It writes code to arrange equipment,...",
+   "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay"
+  },
+  "f213d469e56914e6": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "f213d469e56914e6",
+   "link": "https://huggingface.co/blog/color-speech",
+   "published": "2026-12-10T00:00:00+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "Accelerating Color’s beta development with open models"
+  },
+  "f258e33b5eb5e3ad": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "f258e33b5eb5e3ad",
+   "link": "https://huggingface.co/blog/tokenizers-v1-release",
+   "published": "2026-12-16T00:00:00+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere."
+  },
+  "f4110be563fa6a85": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.062225+00:00",
+   "id": "f4110be563fa6a85",
+   "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "published": "2026-12-17T17:52:43+00:00",
+   "source": "Hugging Face Blog",
+   "summary": "",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+  },
+  "f63c4d8b71c53fa6": {
+   "category": "models",
+   "fetched": "2026-12-25T09:54:30.183125+00:00",
+   "id": "f63c4d8b71c53fa6",
+   "link": "https://openai.com/index/next-generation-game-development",
+   "published": "2026-12-21T05:44:00+00:00",
+   "source": "OpenAI News",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "title": "The next generation of game development"
+  },
+  "f73cadd1f18e511a": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:31.324747+00:00",
+   "id": "f73cadd1f18e511a",
+   "link": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "published": "2026-12-23T06:40:37+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ Comments URL: https://news.ycombinator.com/item?id=51019266 Points: 230 # Comments: 201",
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"
+  },
+  "f893644184d81873": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:30.294231+00:00",
+   "id": "f893644184d81873",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "published": "2026-12-23T23:54:25+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick"
+  },
+  "f8ef3a6bff2b8475": {
+   "category": "sdlc",
+   "fetched": "2026-12-25T09:54:30.364227+00:00",
+   "id": "f8ef3a6bff2b8475",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
+   "published": "2026-12-24T22:25:46+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.19",
+   "title": "OpenAI Codex 0.181.0-alpha.19"
+  },
+  "f9826ca1316d7054": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.068075+00:00",
+   "id": "f9826ca1316d7054",
+   "link": "https://www.ithome.com.tw/news/181642",
+   "published": "2026-12-25T09:54:31.068075+00:00",
+   "source": "iThome",
+   "summary": "資安業者Palo Alto Networks周三（12/23）宣布將併購以色列AI資安新創Terra Security，計畫將AI代理人驅動的攻擊性資安（Offensive Security）技術整合至旗下資安平臺，以迎戰日益猖獗的AI自動化網路攻擊。",
+   "title": "Palo Alto Networks併購Terra Security，迎戰AI自動化網攻"
+  },
+  "fb5d8dfb714d924b": {
+   "category": "industry",
+   "fetched": "2026-12-25T09:54:31.068075+00:00",
+   "id": "fb5d8dfb714d924b",
+   "link": "https://www.ithome.com.tw/news/181645",
+   "published": "2026-12-25T09:54:31.068075+00:00",
+   "source": "iThome",
+   "summary": "德國ERP大廠SAP宣佈和法國AI企業規劃平臺Pigment的股東展開排他性收購談判，計畫讓AI代理人串聯企業ERP、CRM、HR等系統加速決策。",
+   "title": "SAP擬收購AI企業規劃平臺新創Pigment，金額可能高達30億歐元"
+  },
+  "fb7e6ea631fb272b": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.777112+00:00",
+   "id": "fb7e6ea631fb272b",
+   "link": "https://arxiv.org/abs/2612.40396",
+   "published": "2026-12-25T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.40396v1 Announce Type: cross Abstract: LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-oracle problem: no automatic criterion says what the agent should do with an injected tool response, and the usual alternatives (ASR, an LLM judge,…",
+   "title": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection"
+  },
+  "fbe4a2e3fb94cdcd": {
+   "category": "agents",
+   "fetched": "2026-12-25T09:54:30.794691+00:00",
+   "id": "fbe4a2e3fb94cdcd",
+   "link": "https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-22T13:00:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the optimizer on a baseline agent, AWS showed it improved pass rate and token usage on τ²-bench telecom and other benchmarks. By Anthony Alford",
+   "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage"
+  }
+ },
+ "status": {
+  "AWS Machine Learning": "ok (10)",
+  "Anthropic Python SDK": "ok (3)",
+  "Claude Code Releases": "ok (5)",
+  "Gemini CLI Releases": "ok (5)",
+  "GitHub Blog · AI & ML": "ok (10)",
+  "GitHub Changelog": "ok (4)",
+  "Google AI Blog": "ok (19)",
+  "Google DeepMind": "error: ParseError: not well-formed (invalid token): line 1, column 0",
+  "Hacker News (AI)": "ok (20)",
+  "Hugging Face Blog": "ok (20)",
+  "InfoQ AI/ML": "ok (15)",
+  "LangChain Blog": "error: ParseError: not well-formed (invalid token): line 1, column 2714",
+  "Latent Space": "ok (20)",
+  "Martin Fowler": "ok (3)",
+  "NVIDIA Developer": "ok (10)",
+  "Ollama Releases": "ok (3)",
+  "OpenAI Codex Releases": "ok (5)",
+  "OpenAI News": "ok (20)",
+  "Simon Willison": "ok (4)",
+  "The Pragmatic Engineer": "ok (4)",
+  "arXiv cs.CL": "ok (10)",
+  "arXiv cs.SE (LLM)": "ok (15)",
+  "iThome": "ok (11)",
+  "vLLM Releases": "ok (3)"
+ },
+ "updated": "2026-12-25T09:54:31.330347+00:00"
+}
