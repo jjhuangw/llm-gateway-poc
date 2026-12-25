@@ -199,3 +199,7 @@ Virtual key：
 - 配額廣播的是視窗總量；沒有實作網路分區時的保守模式和 `strict` key。
 - 預算存在記憶體；Gemini 的容量直接讀 mock 指標，正式環境要改用 gateway 的被動訊號（adaptive concurrency）。
 - NATS 只有單節點。
+
+## 附錄：AI 趨勢週報
+
+`ai-trends/` 是獨立的小工具：每天自動抓取模型更新、AI 與 SDLC 變化等消息，整理成 HTML 並部署到 GitHub Pages。說明見 [`ai-trends/README.md`](ai-trends/README.md)。

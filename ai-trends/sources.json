@@ -1,0 +1,33 @@
+{
+  "_comment": "category: models | sdlc | agents | research | industry。filter=true 代表只保留標題/摘要含 AI 關鍵字的項目（適用於綜合性來源）。max_items 限制每次每個來源最多收幾則。",
+  "sources": [
+    {"name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "category": "models"},
+    {"name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml", "category": "models"},
+    {"name": "Google AI Blog", "url": "https://blog.google/technology/ai/rss/", "category": "models"},
+    {"name": "Hugging Face Blog", "url": "https://huggingface.co/blog/feed.xml", "category": "models"},
+    {"name": "AWS Machine Learning", "url": "https://aws.amazon.com/blogs/machine-learning/feed/", "category": "industry", "max_items": 10},
+    {"name": "NVIDIA Developer", "url": "https://developer.nvidia.com/blog/feed", "category": "industry", "filter": true, "max_items": 10},
+
+    {"name": "Claude Code Releases", "url": "https://github.com/anthropics/claude-code/releases.atom", "category": "sdlc", "max_items": 5},
+    {"name": "Anthropic Python SDK", "url": "https://github.com/anthropics/anthropic-sdk-python/releases.atom", "category": "models", "max_items": 3},
+    {"name": "OpenAI Codex Releases", "url": "https://github.com/openai/codex/releases.atom", "category": "sdlc", "max_items": 5},
+    {"name": "Gemini CLI Releases", "url": "https://github.com/google-gemini/gemini-cli/releases.atom", "category": "sdlc", "max_items": 5},
+    {"name": "vLLM Releases", "url": "https://github.com/vllm-project/vllm/releases.atom", "category": "models", "max_items": 3},
+    {"name": "Ollama Releases", "url": "https://github.com/ollama/ollama/releases.atom", "category": "models", "max_items": 3},
+
+    {"name": "GitHub Blog · AI & ML", "url": "https://github.blog/ai-and-ml/feed/", "category": "sdlc"},
+    {"name": "GitHub Changelog", "url": "https://github.blog/changelog/feed/", "category": "sdlc", "filter": true},
+    {"name": "Martin Fowler", "url": "https://martinfowler.com/feed.atom", "category": "sdlc", "filter": true},
+    {"name": "InfoQ AI/ML", "url": "https://feed.infoq.com/ai-ml-data-eng/", "category": "sdlc"},
+    {"name": "The Pragmatic Engineer", "url": "https://newsletter.pragmaticengineer.com/feed", "category": "sdlc", "filter": true},
+    {"name": "Simon Willison", "url": "https://simonwillison.net/atom/entries/", "category": "agents"},
+    {"name": "Latent Space", "url": "https://www.latent.space/feed", "category": "agents"},
+    {"name": "LangChain Blog", "url": "https://blog.langchain.com/rss/", "category": "agents"},
+
+    {"name": "arXiv cs.SE (LLM)", "url": "https://rss.arxiv.org/rss/cs.SE", "category": "research", "filter": true, "max_items": 15},
+    {"name": "arXiv cs.CL", "url": "https://rss.arxiv.org/rss/cs.CL", "category": "research", "max_items": 10},
+
+    {"name": "Hacker News (AI)", "url": "https://hnrss.org/newest?q=LLM+OR+GPT+OR+Claude+OR+Gemini+OR+%22AI+agent%22&points=150", "category": "industry", "max_items": 20},
+    {"name": "iThome", "url": "https://www.ithome.com.tw/rss", "category": "industry", "filter": true, "max_items": 15}
+  ]
+}
