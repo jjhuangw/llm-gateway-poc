@@ -131,6 +131,16 @@
    "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
    "title": "[AINews] The $100M market for your company's data"
   },
+  "13855948658a76a8": {
+   "category": "industry",
+   "fetched": "2026-12-26T16:30:09.124543+00:00",
+   "id": "13855948658a76a8",
+   "link": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-26T10:00:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference implementation. By Sergio De Simone",
+   "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization"
+  },
   "14fd495f21ac0df8": {
    "category": "agents",
    "fetched": "2026-12-25T09:54:30.316882+00:00",
@@ -480,6 +490,16 @@
    "source": "iThome",
    "summary": "OpenAI執行長Sam Altman周四（12/24）於X上發文，呼籲美國政府成立聯邦AI監管機構，負責監管最先進的AI系統、制定共同安全標準及設定超級智慧（Superintelligence，SI）的能力上限，以確保人類不會喪失對未來的控制權。 Altman指出，AI模型在某些重要領域已比人類更聰明，這是一項質的轉變，需要聯邦政府予以重視。OpenAI已主動大幅放緩AI能力提升的速度，將重心轉向安全及資安，且認為能否繼續提升AI模型的智慧程度，主要取決於是否具備充分的安全性證據。",
    "title": "OpenAI籲美國成立聯邦AI監管機構，為超級智慧設定能力上限"
+  },
+  "32a173327a56d6a0": {
+   "category": "sdlc",
+   "fetched": "2026-12-26T16:30:08.683845+00:00",
+   "id": "32a173327a56d6a0",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+   "published": "2026-12-26T11:32:45+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.23",
+   "title": "OpenAI Codex 0.181.0-alpha.23"
   },
   "347d71f1c41d10e8": {
    "category": "models",
@@ -2290,7 +2310,7 @@
   "GitHub Blog · AI & ML": "ok (10)",
   "GitHub Changelog": "ok (4)",
   "Google AI Blog": "ok (19)",
-  "Google DeepMind": "error: ParseError: not well-formed (invalid token): line 1, column 0",
+  "Google DeepMind": "ok (11)",
   "Hacker News (AI)": "error: HTTPError: HTTP Error 502: Bad Gateway",
   "Hugging Face Blog": "ok (20)",
   "InfoQ AI/ML": "ok (15)",
@@ -2308,5 +2328,5 @@
   "iThome": "ok (9)",
   "vLLM Releases": "ok (3)"
  },
- "updated": "2026-12-26T06:16:22.512805+00:00"
+ "updated": "2026-12-26T16:30:15.638073+00:00"
 }
