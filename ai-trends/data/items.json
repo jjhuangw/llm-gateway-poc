@@ -2290,8 +2290,8 @@
   "GitHub Blog · AI & ML": "ok (10)",
   "GitHub Changelog": "ok (4)",
   "Google AI Blog": "ok (19)",
-  "Google DeepMind": "ok (11)",
-  "Hacker News (AI)": "ok (20)",
+  "Google DeepMind": "error: ParseError: not well-formed (invalid token): line 1, column 0",
+  "Hacker News (AI)": "error: HTTPError: HTTP Error 502: Bad Gateway",
   "Hugging Face Blog": "ok (20)",
   "InfoQ AI/ML": "ok (15)",
   "LangChain Blog": "error: ParseError: not well-formed (invalid token): line 1, column 2714",
@@ -2303,10 +2303,10 @@
   "OpenAI News": "ok (20)",
   "Simon Willison": "ok (4)",
   "The Pragmatic Engineer": "ok (4)",
-  "arXiv cs.CL": "ok (10)",
-  "arXiv cs.SE (LLM)": "ok (15)",
-  "iThome": "ok (10)",
+  "arXiv cs.CL": "ok (0)",
+  "arXiv cs.SE (LLM)": "ok (0)",
+  "iThome": "ok (9)",
   "vLLM Releases": "ok (3)"
  },
- "updated": "2026-12-25T17:16:55.346144+00:00"
+ "updated": "2026-12-26T06:16:22.512805+00:00"
 }
