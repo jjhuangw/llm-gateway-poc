@@ -91,6 +91,16 @@
    "summary": "At QCon AI New York 2026, Jason Zhou of OpenAI explained how the company's software factory moved the bottleneck from writing code to requirements, review, source control and testing. OpenAI needed about six years to reach one million pull requests and about six months to reach two million, and Zhou asked engineering leaders to help customer-facing teams keep pace. By Andrew Hoblitzell",
    "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations"
   },
+  "0f1ee0be9447fd03": {
+   "category": "models",
+   "fetched": "2026-12-27T17:00:31.033516+00:00",
+   "id": "0f1ee0be9447fd03",
+   "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "published": "2026-12-27T14:50:31+00:00",
+   "source": "Google DeepMind",
+   "summary": "",
+   "title": "Dedicated cryptanalysis safeguards for Gemini"
+  },
   "116f61e384eaefda": {
    "category": "agents",
    "fetched": "2026-12-25T09:54:30.316882+00:00",
@@ -160,6 +170,16 @@
    "source": "OpenAI News",
    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
    "title": "GPT-Ada helps physicists make progress on decades-old problems"
+  },
+  "161b6a4634fd1f91": {
+   "category": "sdlc",
+   "fetched": "2026-12-27T17:00:31.272520+00:00",
+   "id": "161b6a4634fd1f91",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
+   "published": "2026-12-27T16:13:47+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.31",
+   "title": "OpenAI Codex rust-v0.181.0-alpha.31"
   },
   "165670d1e59170ff": {
    "category": "industry",
@@ -1201,6 +1221,16 @@
    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
    "title": "Market beyond your means"
   },
+  "74cb359925128135": {
+   "category": "sdlc",
+   "fetched": "2026-12-27T17:00:31.272520+00:00",
+   "id": "74cb359925128135",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30",
+   "published": "2026-12-27T14:23:32+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.30",
+   "title": "OpenAI Codex 0.181.0-alpha.30"
+  },
   "756019390af2caae": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.316882+00:00",
@@ -1460,6 +1490,16 @@
    "source": "AWS Machine Learning",
    "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
    "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI"
+  },
+  "9360fd0abc5d892d": {
+   "category": "sdlc",
+   "fetched": "2026-12-27T17:00:31.272520+00:00",
+   "id": "9360fd0abc5d892d",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29",
+   "published": "2026-12-27T10:03:08+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.29",
+   "title": "OpenAI Codex 0.181.0-alpha.29"
   },
   "938a966d515df820": {
    "category": "models",
@@ -1871,6 +1911,16 @@
    "summary": "Google Research於12月18日揭示正在開發的實驗性自主代理人系統（Experimental Autonomous Agent System）Model Specializer，協助缺乏機器學習工程背景的醫療、法務、政策等領域專家以自有資料透過自動化工具來調校LLM。",
    "title": "Google公布多代理人研究系統Model Specializer協助領域專家調校LLM"
   },
+  "c9d026896e58a0af": {
+   "category": "sdlc",
+   "fetched": "2026-12-27T17:00:31.272520+00:00",
+   "id": "c9d026896e58a0af",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28",
+   "published": "2026-12-27T08:26:00+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.28",
+   "title": "OpenAI Codex 0.181.0-alpha.28"
+  },
   "caf11fb46704aa2d": {
    "category": "industry",
    "fetched": "2026-12-25T09:54:31.324747+00:00",
@@ -2191,6 +2241,16 @@
    "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
    "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock"
   },
+  "eaa544e9d2bcb628": {
+   "category": "industry",
+   "fetched": "2026-12-27T17:00:32.439312+00:00",
+   "id": "eaa544e9d2bcb628",
+   "link": "https://www.ithome.com.tw/news/181684",
+   "published": "2026-12-27T17:00:32.439312+00:00",
+   "source": "iThome",
+   "summary": "AI是當前企業最積極發展的IT應用技術，對企業級儲存系統廠商NetApp而言，目前的市場定位是為企業打造智慧型資料基礎架構，解決AI時代的資料分散與資安風險，他們透過4大核心價值建構資料平臺，分別是：AI就緒資料（AI-Ready Data）、統一化儲存（Unified Storage）、主動式防護（Proactive Protection），以及全面掌控（Complete Control）。",
+   "title": "展望2027年企業資料保護挑戰，NetApp揭AI時代的儲存系統安全策略"
+  },
   "eabb06de47221432": {
    "category": "agents",
    "fetched": "2026-12-25T09:54:30.836872+00:00",
@@ -2380,8 +2440,8 @@
   "GitHub Blog · AI & ML": "ok (10)",
   "GitHub Changelog": "ok (4)",
   "Google AI Blog": "ok (19)",
-  "Google DeepMind": "ok (11)",
-  "Hacker News (AI)": "error: HTTPError: HTTP Error 502: Bad Gateway",
+  "Google DeepMind": "ok (12)",
+  "Hacker News (AI)": "error: URLError: <urlopen error timed out>",
   "Hugging Face Blog": "ok (20)",
   "InfoQ AI/ML": "ok (15)",
   "LangChain Blog": "error: ParseError: not well-formed (invalid token): line 1, column 2714",
@@ -2395,8 +2455,8 @@
   "The Pragmatic Engineer": "ok (4)",
   "arXiv cs.CL": "ok (0)",
   "arXiv cs.SE (LLM)": "ok (0)",
-  "iThome": "ok (9)",
+  "iThome": "ok (10)",
   "vLLM Releases": "ok (3)"
  },
- "updated": "2026-12-27T06:03:20.580784+00:00"
+ "updated": "2026-12-27T17:00:51.552690+00:00"
 }
