@@ -651,6 +651,16 @@
    "summary": "What's Changed fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in #30835 fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in #30893 fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in #30894 fix(cli): handle registry ports when deriving sandbox container names by @luisfelipe-alt in…",
    "title": "Release v0.76.0-nightly.20261218.gd2cc59adf"
   },
+  "40e62c0bb35443ab": {
+   "category": "sdlc",
+   "fetched": "2026-12-27T06:03:19.829868+00:00",
+   "id": "40e62c0bb35443ab",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
+   "published": "2026-12-27T01:14:50+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.24",
+   "title": "OpenAI Codex 0.181.0-alpha.24"
+  },
   "42107066beb353e0": {
    "category": "sdlc",
    "fetched": "2026-12-25T09:54:30.794691+00:00",
@@ -1041,6 +1051,16 @@
    "summary": "At QCon AI New York 2026, Nancy Wang, who leads Cyber Products at OpenAI, opened the conference arguing that authorization, not authentication, is the hard problem for agents in production. The keynote covered task-scoped grants that narrow as they are delegated, revocation that services actually check and verified loops in which an agent earns each permission with evidence. By Andrew Hoblitzell",
    "title": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production"
   },
+  "65479f0d89d65d49": {
+   "category": "sdlc",
+   "fetched": "2026-12-27T06:03:19.829868+00:00",
+   "id": "65479f0d89d65d49",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25",
+   "published": "2026-12-27T03:01:15+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.25",
+   "title": "OpenAI Codex 0.181.0-alpha.25"
+  },
   "65681294c6e88e1d": {
    "category": "agents",
    "fetched": "2026-12-25T09:54:30.777112+00:00",
@@ -1120,6 +1140,16 @@
    "source": "Latent Space",
    "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
    "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod"
+  },
+  "6f8ddff015158af7": {
+   "category": "sdlc",
+   "fetched": "2026-12-27T06:03:19.829868+00:00",
+   "id": "6f8ddff015158af7",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26",
+   "published": "2026-12-27T04:57:17+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.26",
+   "title": "OpenAI Codex 0.181.0-alpha.26"
   },
   "70f2d1a0b9bf859f": {
    "category": "models",
@@ -1501,6 +1531,16 @@
    "summary": "What's Changed Changelog for v0.75.0-preview.0 by @gemini-cli-robot in #30852 Changelog for v0.74.0 by @gemini-cli-robot in #30853 chore(release): bump version to 0.76.0-nightly.20261215.ga637190d5 by @gemini-cli-robot in #30854 Full Changelog : v0.75.0-nightly.20261215.ga637190d5...v0.76.0-nightly.20261216.g92fd5619b",
    "title": "Release v0.76.0-nightly.20261216.g92fd5619b"
   },
+  "a17b5762c06c76df": {
+   "category": "sdlc",
+   "fetched": "2026-12-27T06:03:19.829868+00:00",
+   "id": "a17b5762c06c76df",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.27",
+   "published": "2026-12-27T05:22:16+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.27",
+   "title": "OpenAI Codex rust-v0.181.0-alpha.27"
+  },
   "a1a890e0b687450f": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.062225+00:00",
@@ -1561,6 +1601,16 @@
    "summary": "arXiv:2612.39997v1 Announce Type: new Abstract: Extracting reusable entity-attribute-value (EAV) records from operational documents requires locating the relevant text, associating the fields correctly, and avoiding extraction from passages that make no claim. We evaluate an encoder-based pipeline with a fine-tuned span highlighter, four grouping methods, and an optional classifier for rejecting…",
    "title": "Grounded Entity-Attribute-Value Extraction from Operational Documents"
   },
+  "a7f60aba24dc3c28": {
+   "category": "agents",
+   "fetched": "2026-12-27T06:03:20.032383+00:00",
+   "id": "a7f60aba24dc3c28",
+   "link": "https://latent.space/p/goodfire-2/",
+   "published": "2026-12-26T23:44:20+00:00",
+   "source": "Latent Space",
+   "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO"
+  },
   "a89af57cf2dda5b6": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.316882+00:00",
@@ -1590,6 +1640,16 @@
    "source": "Google AI Blog",
    "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
    "title": "3 things we learned from 60 million AI interactions"
+  },
+  "abe03427787f3a4a": {
+   "category": "sdlc",
+   "fetched": "2026-12-27T06:03:20.036151+00:00",
+   "id": "abe03427787f3a4a",
+   "link": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-26T20:19:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second across more than 300 models. They covered moving inference out of the JVM, replacing the Switchboard router with Lightbulb, and adding a Kubernetes backend for models too large for one eight-GPU node. By Andrew Hoblitzell",
+   "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model"
   },
   "accfebce9b9418be": {
    "category": "industry",
@@ -2031,6 +2091,16 @@
    "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
    "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity"
   },
+  "dd4abddd92cf4395": {
+   "category": "sdlc",
+   "fetched": "2026-12-27T06:03:19.781194+00:00",
+   "id": "dd4abddd92cf4395",
+   "link": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+   "published": "2026-12-26T20:43:11+00:00",
+   "source": "GitHub Changelog",
+   "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog .",
+   "title": "Secret scanning adds Anthropic and Baseten detectors"
+  },
   "dd771960aa9cfc89": {
    "category": "models",
    "fetched": "2026-12-25T17:16:54.456054+00:00",
@@ -2328,5 +2398,5 @@
   "iThome": "ok (9)",
   "vLLM Releases": "ok (3)"
  },
- "updated": "2026-12-26T16:30:15.638073+00:00"
+ "updated": "2026-12-27T06:03:20.580784+00:00"
 }
