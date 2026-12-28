@@ -211,6 +211,16 @@
    "summary": "In MLPerf Training v6.1, submissions using NVIDIA TensorRT LLM as the rollout engine achieved the fastest times to train on NVIDIA Vera Rubin at 56, 64, and...",
    "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin"
   },
+  "1710eb37c656ce8d": {
+   "category": "models",
+   "fetched": "2026-12-28T20:55:23.428784+00:00",
+   "id": "1710eb37c656ce8d",
+   "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "published": "2026-12-28T16:00:00+00:00",
+   "source": "Google AI Blog",
+   "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+   "title": "6 ways to stick to your 2027 resolutions with Search"
+  },
   "19e31c1d63ba9b9d": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.062225+00:00",
@@ -430,6 +440,16 @@
    "source": "Claude Code Releases",
    "summary": "What's changed Bug fixes and reliability improvements",
    "title": "Claude Code v2.1.355"
+  },
+  "27e5dd0797f3d433": {
+   "category": "agents",
+   "fetched": "2026-12-28T20:55:23.376633+00:00",
+   "id": "27e5dd0797f3d433",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "published": "2026-12-28T18:05:17+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every action attributable to a named identity.",
+   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore"
   },
   "2859eb926e5d7839": {
    "category": "sdlc",
@@ -651,6 +671,16 @@
    "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 214 # Comments: 107",
    "title": "Firecracker vs. GVisor for AI Agent Sandboxes"
   },
+  "3ad82c17e8319d0c": {
+   "category": "industry",
+   "fetched": "2026-12-28T20:55:24.755748+00:00",
+   "id": "3ad82c17e8319d0c",
+   "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "published": "2026-12-28T00:19:36+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 178 # Comments: 141",
+   "title": "AI in 2050: Three obsessions and a utopia"
+  },
   "3aeade938fbaf241": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.183125+00:00",
@@ -660,6 +690,16 @@
    "source": "OpenAI News",
    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
    "title": "Introducing GPT-Live-1.2 with full-duplex video"
+  },
+  "3afe6d22ea6db745": {
+   "category": "industry",
+   "fetched": "2026-12-28T20:55:24.755748+00:00",
+   "id": "3afe6d22ea6db745",
+   "link": "https://somebodygpt.com/",
+   "published": "2026-12-28T12:39:41+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 356 # Comments: 165",
+   "title": "SomebodyGPT – Humans Replace AI"
   },
   "3b535143f8aa33bc": {
    "category": "models",
@@ -1621,6 +1661,16 @@
    "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
    "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI"
   },
+  "92ddf548eb5e065a": {
+   "category": "sdlc",
+   "fetched": "2026-12-28T20:55:23.660009+00:00",
+   "id": "92ddf548eb5e065a",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
+   "published": "2026-12-28T18:03:38+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.34",
+   "title": "OpenAI Codex 0.181.0-alpha.34"
+  },
   "9360fd0abc5d892d": {
    "category": "sdlc",
    "fetched": "2026-12-27T17:00:31.272520+00:00",
@@ -2061,6 +2111,16 @@
    "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
    "title": "What artists taught us about creative tools in 2026"
   },
+  "c5a7244a0474a15d": {
+   "category": "industry",
+   "fetched": "2026-12-28T20:55:24.639317+00:00",
+   "id": "c5a7244a0474a15d",
+   "link": "https://www.ithome.com.tw/news/181732",
+   "published": "2026-12-28T20:55:24.639317+00:00",
+   "source": "iThome",
+   "summary": "AI生成的圖片、影音或文字，光靠人眼已經越來越難分辨。為此，歐盟要求生成式AI供應商，替產出內容加上機器看得懂的標記，還要提供對應的偵測工具，讓外界能辨識這份內容是不是 AI 生成或修改的。",
+   "title": "既有生成式AI系統得加上「機器看得懂」的標記，歐盟AI內容標記寬限期12月2日屆滿"
+  },
   "c62bdb672c02da7a": {
    "category": "sdlc",
    "fetched": "2026-12-25T09:54:30.500969+00:00",
@@ -2471,6 +2531,16 @@
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
    "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics"
   },
+  "eb2ba05f71bcec22": {
+   "category": "agents",
+   "fetched": "2026-12-28T20:55:23.376633+00:00",
+   "id": "eb2ba05f71bcec22",
+   "link": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "published": "2026-12-28T17:08:11+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent is and create your first agent and session.",
+   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)"
+  },
   "ebacc5aff535fb1f": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.674821+00:00",
@@ -2561,6 +2631,16 @@
    "summary": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ Comments URL: https://news.ycombinator.com/item?id=51019266 Points: 230 # Comments: 201",
    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"
   },
+  "f775a3644901a205": {
+   "category": "industry",
+   "fetched": "2026-12-28T20:55:23.376633+00:00",
+   "id": "f775a3644901a205",
+   "link": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+   "published": "2026-12-28T16:30:45+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configuration, a standing evaluation harness, and a pre-qualified fallback.",
+   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock"
+  },
   "f7d21b5e376b0532": {
    "category": "industry",
    "fetched": "2026-12-28T06:59:22.740361+00:00",
@@ -2601,6 +2681,16 @@
    "summary": "資安業者Palo Alto Networks周三（12/23）宣布將併購以色列AI資安新創Terra Security，計畫將AI代理人驅動的攻擊性資安（Offensive Security）技術整合至旗下資安平臺，以迎戰日益猖獗的AI自動化網路攻擊。",
    "title": "Palo Alto Networks併購Terra Security，迎戰AI自動化網攻"
   },
+  "fac814d7de66d67f": {
+   "category": "agents",
+   "fetched": "2026-12-28T20:55:24.030002+00:00",
+   "id": "fac814d7de66d67f",
+   "link": "https://latent.space/p/ai-media-2026/",
+   "published": "2026-12-28T15:00:00+00:00",
+   "source": "Latent Space",
+   "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+   "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds"
+  },
   "fb5d8dfb714d924b": {
    "category": "industry",
    "fetched": "2026-12-25T09:54:31.068075+00:00",
@@ -2630,6 +2720,16 @@
    "source": "InfoQ AI/ML",
    "summary": "AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the optimizer on a baseline agent, AWS showed it improved pass rate and token usage on τ²-bench telecom and other benchmarks. By Anthony Alford",
    "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage"
+  },
+  "fd9c32f41659fc5c": {
+   "category": "sdlc",
+   "fetched": "2026-12-28T20:55:23.584549+00:00",
+   "id": "fd9c32f41659fc5c",
+   "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "published": "2026-12-28T16:00:00+00:00",
+   "source": "GitHub Blog · AI & ML",
+   "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
+   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack"
   }
  },
  "status": {
@@ -2643,7 +2743,7 @@
   "Google DeepMind": "ok (12)",
   "Hacker News (AI)": "ok (20)",
   "Hugging Face Blog": "ok (20)",
-  "InfoQ AI/ML": "ok (15)",
+  "InfoQ AI/ML": "ok (14)",
   "LangChain Blog": "error: ParseError: not well-formed (invalid token): line 1, column 2714",
   "Latent Space": "ok (20)",
   "Martin Fowler": "ok (3)",
@@ -2655,8 +2755,8 @@
   "The Pragmatic Engineer": "ok (4)",
   "arXiv cs.CL": "ok (0)",
   "arXiv cs.SE (LLM)": "ok (0)",
-  "iThome": "ok (8)",
+  "iThome": "ok (3)",
   "vLLM Releases": "ok (3)"
  },
- "updated": "2026-12-28T06:59:22.743614+00:00"
+ "updated": "2026-12-28T20:55:24.759993+00:00"
 }
