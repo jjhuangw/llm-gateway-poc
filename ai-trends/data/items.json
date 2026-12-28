@@ -21,6 +21,16 @@
    "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
    "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots"
   },
+  "044b92dbc4078a27": {
+   "category": "models",
+   "fetched": "2026-12-28T06:59:22.740361+00:00",
+   "id": "044b92dbc4078a27",
+   "link": "https://www.ithome.com.tw/news/181688",
+   "published": "2026-12-28T06:59:22.740361+00:00",
+   "source": "iThome",
+   "summary": "為反制Anthropic限制外界以其高階Claude模型進行模型預訓練，加上Claude長期大量擷取平臺內容，中國主要Podcast基礎架構業者聲湃（WavPub）上週宣布限制Anthropic的Claude存取網站音訊內容及API、MCP服務。 聲湃（WavPub）是提供中文Podcast探索與發布服務的基礎架構平臺，作者可透過其服務將Podcast發布到Apple Podcasts、Spotify或YouTube等平臺。",
+   "title": "中國Podcast服務業者聲湃限制Anthropic爬蟲存取內容"
+  },
   "048c2f4d811995b8": {
    "category": "sdlc",
    "fetched": "2026-12-25T09:54:30.392132+00:00",
@@ -100,6 +110,16 @@
    "source": "Google DeepMind",
    "summary": "",
    "title": "Dedicated cryptanalysis safeguards for Gemini"
+  },
+  "112a8ad2be1c39f9": {
+   "category": "sdlc",
+   "fetched": "2026-12-28T06:59:21.742594+00:00",
+   "id": "112a8ad2be1c39f9",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
+   "published": "2026-12-27T20:29:53+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.32",
+   "title": "OpenAI Codex 0.181.0-alpha.32"
   },
   "116f61e384eaefda": {
    "category": "agents",
@@ -201,6 +221,16 @@
    "summary": "",
    "title": "Hugging Face Memo Series"
   },
+  "1aaf3cbed4e52da9": {
+   "category": "industry",
+   "fetched": "2026-12-28T06:59:22.267866+00:00",
+   "id": "1aaf3cbed4e52da9",
+   "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "published": "2026-12-27T19:28:49+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 216 # Comments: 154",
+   "title": "AI debt insurance cost surges to record level"
+  },
   "1ac5fc03cecc59b5": {
    "category": "research",
    "fetched": "2026-12-25T09:54:30.836872+00:00",
@@ -291,6 +321,16 @@
    "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does…",
    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
   },
+  "2004935c3fac39a8": {
+   "category": "sdlc",
+   "fetched": "2026-12-28T06:59:22.267866+00:00",
+   "id": "2004935c3fac39a8",
+   "link": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+   "published": "2026-12-28T00:07:54+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes Comments URL: https://news.ycombinator.com/item?id=51079731 Points: 151 # Comments: 4",
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority"
+  },
   "202a809fcc513c46": {
    "category": "sdlc",
    "fetched": "2026-12-25T09:54:30.794691+00:00",
@@ -340,6 +380,16 @@
    "source": "iThome",
    "summary": "OpenAI於12月23日推出文字轉音訊模型，整合至ChatGPT與Codex，使用者可透過文字指令，替遊戲、影片及動畫生成音效、環境聲、器樂配樂及語音，指定各種聲音出現的時間，並將多種聲音混合成立體聲音訊。新功能已開始向全球ChatGPT付費用戶開放，尚未提供API。",
    "title": "OpenAI推出文字轉音訊模型，ChatGPT與Codex支援多層次立體聲混音"
+  },
+  "2439b5d51133b302": {
+   "category": "industry",
+   "fetched": "2026-12-28T06:59:22.267866+00:00",
+   "id": "2439b5d51133b302",
+   "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "published": "2026-12-27T13:29:24+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 394 # Comments: 305",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
   },
   "2521eacaea280db2": {
    "category": "research",
@@ -811,6 +861,16 @@
    "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
    "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator"
   },
+  "4f2ac1f041582053": {
+   "category": "industry",
+   "fetched": "2026-12-28T06:59:22.267866+00:00",
+   "id": "4f2ac1f041582053",
+   "link": "https://news.ycombinator.com/item?id=51050528",
+   "published": "2026-12-25T15:34:21+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve…",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+  },
   "4fd2cc89ad01d2aa": {
    "category": "industry",
    "fetched": "2026-12-25T09:54:30.062225+00:00",
@@ -860,6 +920,16 @@
    "source": "Claude Code Releases",
    "summary": "What's changed Bug fixes and reliability improvements",
    "title": "Claude Code v2.1.357"
+  },
+  "522784e822cb5075": {
+   "category": "industry",
+   "fetched": "2026-12-28T06:59:22.267866+00:00",
+   "id": "522784e822cb5075",
+   "link": "https://news.ycombinator.com/item?id=51080871",
+   "published": "2026-12-28T02:37:09+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes) Comments URL: https://news.ycombinator.com/item?id=51080871 Points: 290 # Comments: 84",
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude"
   },
   "532c9cd437113018": {
    "category": "models",
@@ -941,6 +1011,16 @@
    "summary": "In this episode, Mandeep Singh explores the evolving role of system design in the AI era. The conversation delves into the iterative nature of software design, emphasising that no architecture is final and systems must adapt to scale, budget, and business needs. Mandeep shares practical insights on avoiding vendor lock-in with battle-tested open-source software. By Mandeep Singh",
    "title": "Podcast: System Design in AI Native: Evolving Architectures, Avoiding Drift & Iterating"
   },
+  "559e1a0309c88d1a": {
+   "category": "sdlc",
+   "fetched": "2026-12-28T06:59:21.742594+00:00",
+   "id": "559e1a0309c88d1a",
+   "link": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
+   "published": "2026-12-28T06:59:02+00:00",
+   "source": "OpenAI Codex Releases",
+   "summary": "Release 0.181.0-alpha.33",
+   "title": "OpenAI Codex 0.181.0-alpha.33"
+  },
   "56859022def3ab8b": {
    "category": "research",
    "fetched": "2026-12-25T09:54:30.777112+00:00",
@@ -971,6 +1051,16 @@
    "summary": "arXiv:2611.40353v2 Announce Type: replace Abstract: Spreadsheets are a common interface for operational data management, but building realistic spreadsheet artifacts requires coordinated edits across tables, fields, formulas, views, dashboards, workflows, and permissions. We study this problem as an execution-guided code-agent task. Given a natural-language request and an initial spreadsheet…",
    "title": "SheetCraft: Fine-Tuning Code Agents for Execution-Guided Spreadsheet Reasoning and Construction"
   },
+  "5837efec41d73713": {
+   "category": "sdlc",
+   "fetched": "2026-12-28T06:59:22.267866+00:00",
+   "id": "5837efec41d73713",
+   "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "published": "2026-12-28T02:32:15+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 920 # Comments: 257",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop"
+  },
   "58c57a1404050388": {
    "category": "agents",
    "fetched": "2026-12-25T09:54:30.794691+00:00",
@@ -980,6 +1070,16 @@
    "source": "InfoQ AI/ML",
    "summary": "Lan Chu explains how to build production-grade enterprise RAG systems beyond simple prototypes. Drawing from real-world deployments at Rabobank, she discusses replacing naive OCR with agentic multimodal parsing, encoding non-textual temporal signals to prevent outdated retrieval, utilizing bootstrap statistical evals, and establishing continuous observability to survive strict banking governance.…",
    "title": "Presentation: Reliable Retrieval for Production AI Systems"
+  },
+  "594b78570a58d7f8": {
+   "category": "sdlc",
+   "fetched": "2026-12-28T06:59:22.267866+00:00",
+   "id": "594b78570a58d7f8",
+   "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "published": "2026-12-27T23:05:55+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 253 # Comments: 231",
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\""
   },
   "59ea06c82b03e46b": {
    "category": "industry",
@@ -1050,6 +1150,16 @@
    "source": "Latent Space",
    "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
    "title": "Top 5 AI Software Development Trends of 2026"
+  },
+  "612ef0369f716e83": {
+   "category": "industry",
+   "fetched": "2026-12-28T06:59:22.740361+00:00",
+   "id": "612ef0369f716e83",
+   "link": "https://www.ithome.com.tw/news/181703",
+   "published": "2026-12-28T06:59:22.740361+00:00",
+   "source": "iThome",
+   "summary": "美國資安業者SOCRadar近日分析5臺曝露於網際網路上的駭客伺服器，發現已有51個美國政府組織及多家國防供應商成為開源AI攻擊框架ARTEX的攻擊或探測目標，ARTEX代理人甚至冒充美國空軍上校，取得美國國防部平臺的存取權限，並在多起攻擊行動中成功竊取大量敏感資料。",
+   "title": "ARTEX鎖定美國政府及其供應鏈，冒充軍官及竊取敏感資料"
   },
   "635d5d28366c7580": {
    "category": "research",
@@ -1131,6 +1241,16 @@
    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
    "title": "Introducing OpenAI Voyager"
   },
+  "6ca2fdb877d10461": {
+   "category": "industry",
+   "fetched": "2026-12-28T06:59:22.740361+00:00",
+   "id": "6ca2fdb877d10461",
+   "link": "https://www.ithome.com.tw/news/181691",
+   "published": "2026-12-28T06:59:22.740361+00:00",
+   "source": "iThome",
+   "summary": "SK海力士（SK hynix）周日（12/27）宣布，已完成第4代高頻寬記憶體的強化版本HBM4E的開發，並提前啟動8層堆疊、容量為32GB的HBM4E量產，其每接腳資料傳輸速率超過16Gbps，能源效率則較前一代HBM4提升逾20%。 高頻寬記憶體（High Bandwidth Memory，HBM）最初由AMD與SK海力士共同開發，透過垂直堆疊DRAM晶粒提升記憶體頻寬及能源效率，近年隨著生成式AI的興起，已成為AI加速器的關鍵元件，目前全球市場主要由SK海力士、三星（Samsung）及美光（Micron）主導。",
+   "title": "SK海力士提前量產HBM4E，能源效率較前代提升逾20%"
+  },
   "6d1aade10c4ed9f3": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.316882+00:00",
@@ -1210,6 +1330,16 @@
    "source": "GitHub Blog · AI & ML",
    "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
    "title": "Adding custom CodeQL queries to Code Scanning"
+  },
+  "73b3b05399e72be2": {
+   "category": "industry",
+   "fetched": "2026-12-28T06:59:22.267866+00:00",
+   "id": "73b3b05399e72be2",
+   "link": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "published": "2026-12-28T01:04:18+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934 Comments URL: https://news.ycombinator.com/item?id=51080089 Points: 152 # Comments: 8",
+   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'"
   },
   "73dd2a7b8870ab58": {
    "category": "models",
@@ -1531,6 +1661,16 @@
    "summary": "Features api: add schema_enforcement_failed to the beta stop_details types api: add support for Claude Tag Bundle credentials and domains api: add support for creating and renaming Claude Tag Bundles api: add support for resumption and server timeouts Send the resumption-2026-10-08 beta and enable resumption to continue a response that stopped at a limit. server_timeout_minutes sets how long the…",
    "title": "Anthropic Python SDK v2.25.0"
   },
+  "9901d116f7d17cec": {
+   "category": "industry",
+   "fetched": "2026-12-28T06:59:22.740361+00:00",
+   "id": "9901d116f7d17cec",
+   "link": "https://www.ithome.com.tw/news/181686",
+   "published": "2026-12-28T06:59:22.740361+00:00",
+   "source": "iThome",
+   "summary": "Google周日（12/27）宣布，將更新《生成式AI禁止使用政策》（Generative AI Prohibited Use Policy），明文禁止使用旗下AI模型削弱廣泛使用的密碼學技術的安全性，並已開始於最新的Gemini模型Carbon及Neon部署專門針對密碼分析（Cryptanalysis）的安全防護機制，成為繼Anthropic及OpenAI之後，另一家限制AI模型密碼分析用途的主要AI業者。",
+   "title": "Google跟進Anthropic及OpenAI，禁止利用Gemini破解主流密碼學技術"
+  },
   "996a2b0ffaad8494": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.183125+00:00",
@@ -1671,6 +1811,16 @@
    "summary": "",
    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB"
   },
+  "a9af9ae6594c0b33": {
+   "category": "industry",
+   "fetched": "2026-12-28T06:59:22.267866+00:00",
+   "id": "a9af9ae6594c0b33",
+   "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "published": "2026-12-26T16:19:19+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1180 # Comments: 467",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+  },
   "aaba4e5903a37e4f": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.316882+00:00",
@@ -1760,6 +1910,16 @@
    "source": "OpenAI Codex Releases",
    "summary": "Release 0.181.0-alpha.22",
    "title": "OpenAI Codex 0.181.0-alpha.22"
+  },
+  "b22f0f4dfc6cc722": {
+   "category": "agents",
+   "fetched": "2026-12-28T06:59:22.267866+00:00",
+   "id": "b22f0f4dfc6cc722",
+   "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "published": "2026-12-26T15:20:23+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 275 # Comments: 147",
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna"
   },
   "b2314f97e658b8a5": {
    "category": "models",
@@ -1851,6 +2011,16 @@
    "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
    "title": "Search Live adds new visual responses for your voice conversations."
   },
+  "bd7b9a70571b17b5": {
+   "category": "agents",
+   "fetched": "2026-12-28T06:59:22.740361+00:00",
+   "id": "bd7b9a70571b17b5",
+   "link": "https://www.ithome.com.tw/news/181538",
+   "published": "2026-12-28T06:59:22.740361+00:00",
+   "source": "iThome",
+   "summary": "隨著企業開始部署AI代理，如何評估AI模型的安全風險、避免AI代理遭到操控，以及限制攻擊可能造成的影響，已成為企業資安工作的一環。Linux基金會（The Linux Foundation）公布開放安全AI聯盟（Open Secure AI Alliance，OSAIA）成員的技術成果，涵蓋AI安全評測、代理安全管理及執行環境防護等領域。",
+   "title": "開放安全AI聯盟公布多項技術成果，聚焦AI安全評測與防護"
+  },
   "beb6613493e0a01c": {
    "category": "industry",
    "fetched": "2026-12-25T09:54:30.440346+00:00",
@@ -1930,6 +2100,16 @@
    "source": "Hacker News (AI)",
    "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 335 # Comments: 108",
    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB"
+  },
+  "cba9a4f4f7ff15f1": {
+   "category": "industry",
+   "fetched": "2026-12-28T06:59:22.267866+00:00",
+   "id": "cba9a4f4f7ff15f1",
+   "link": "https://news.ycombinator.com/item?id=51063812",
+   "published": "2026-12-26T17:23:59+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there? Comments URL: https://news.ycombinator.com/item?id=51063812 Points: 221 # Comments: 359",
+   "title": "Ask HN: How are you hoping to build a business in the AI era?"
   },
   "cce85bf87136b7c1": {
    "category": "models",
@@ -2050,6 +2230,16 @@
    "source": "arXiv cs.SE (LLM)",
    "summary": "arXiv:2612.41291v1 Announce Type: new Abstract: Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that…",
    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements"
+  },
+  "d796101a652659e8": {
+   "category": "industry",
+   "fetched": "2026-12-28T06:59:22.267866+00:00",
+   "id": "d796101a652659e8",
+   "link": "https://www.nippon.com/en/articles/-/58275",
+   "published": "2026-12-27T09:16:39+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 544 # Comments: 267",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI"
   },
   "d7e1ba763c15f50e": {
    "category": "models",
@@ -2371,6 +2561,16 @@
    "summary": "Article URL: https://metr.org/blog/2026-12-22-anthropic-control-assessment/ Comments URL: https://news.ycombinator.com/item?id=51019266 Points: 230 # Comments: 201",
    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems"
   },
+  "f7d21b5e376b0532": {
+   "category": "industry",
+   "fetched": "2026-12-28T06:59:22.740361+00:00",
+   "id": "f7d21b5e376b0532",
+   "link": "https://www.ithome.com.tw/news/181682",
+   "published": "2026-12-28T06:59:22.740361+00:00",
+   "source": "iThome",
+   "summary": "開源AI推論引擎Inferrax針對搭載Apple Silicon晶片的Mac打造，可依推論需求載入部分模型權重，降低大型語言模型的記憶體用量，現已在GitHub開源。根據官方實測，Inferrax執行950億參數的混合專家模型（MoE）時，記憶體用量峰值降至23.19GiB，較使用Apple MLX搭配oMLX載入完整模型的42.62GiB減少約46%。",
+   "title": "開源推論引擎Inferrax依需載入MoE權重，Mac執行950億參數模型記憶體減約46%"
+  },
   "f893644184d81873": {
    "category": "industry",
    "fetched": "2026-12-25T09:54:30.294231+00:00",
@@ -2441,7 +2641,7 @@
   "GitHub Changelog": "ok (4)",
   "Google AI Blog": "ok (19)",
   "Google DeepMind": "ok (12)",
-  "Hacker News (AI)": "error: URLError: <urlopen error timed out>",
+  "Hacker News (AI)": "ok (20)",
   "Hugging Face Blog": "ok (20)",
   "InfoQ AI/ML": "ok (15)",
   "LangChain Blog": "error: ParseError: not well-formed (invalid token): line 1, column 2714",
@@ -2455,8 +2655,8 @@
   "The Pragmatic Engineer": "ok (4)",
   "arXiv cs.CL": "ok (0)",
   "arXiv cs.SE (LLM)": "ok (0)",
-  "iThome": "ok (10)",
+  "iThome": "ok (8)",
   "vLLM Releases": "ok (3)"
  },
- "updated": "2026-12-27T17:00:51.552690+00:00"
+ "updated": "2026-12-28T06:59:22.743614+00:00"
 }
