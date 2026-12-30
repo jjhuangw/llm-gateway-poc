@@ -181,6 +181,16 @@
    "summary": "Release 0.181.0-alpha.32",
    "title": "OpenAI Codex 0.181.0-alpha.32"
   },
+  "114e5fbe3a67c2c0": {
+   "category": "industry",
+   "fetched": "2026-12-30T17:48:00.768061+00:00",
+   "id": "114e5fbe3a67c2c0",
+   "link": "https://www.ithome.com.tw/news/181815",
+   "published": "2026-12-30T17:48:00.768061+00:00",
+   "source": "iThome",
+   "summary": "通訊軟體業者Telegram於12月29日將旗下語音辨識程式庫與模型TinyASR的開源授權從GPLv3或更新版本改為Apache 2.0，開發人員可將TinyASR整合至專有軟體，無須因此公開整套應用程式的原始碼。TinyASR支援75種語言與書寫變體，使用者下載模型後，即可在手機上將語音轉為文字，無須將錄音上傳至雲端伺服器。",
+   "title": "Telegram語音辨識模型TinyASR改採Apache 2.0授權，支援手機離線轉錄"
+  },
   "116f61e384eaefda": {
    "category": "agents",
    "fetched": "2026-12-25T09:54:30.316882+00:00",
@@ -1121,6 +1131,16 @@
    "summary": "arXiv:2612.40769v1 Announce Type: cross Abstract: Multi-step LLM systems now research a market, generate product concepts, rank them and write the report with little supervision. Their builders add automated gates between steps, and a run in which every gate passes is easily read as a run whose conclusions hold. We examine that reading in a working engine for early-stage product innovation, using…",
    "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation"
   },
+  "4c53199baa71b987": {
+   "category": "industry",
+   "fetched": "2026-12-30T17:48:00.768061+00:00",
+   "id": "4c53199baa71b987",
+   "link": "https://www.ithome.com.tw/news/181805",
+   "published": "2026-12-30T17:48:00.768061+00:00",
+   "source": "iThome",
+   "summary": "本日新聞焦點 ● MyData近46萬戶戶籍資料疑外洩，數發部將強化API安全 ● 駭客竊走Google Gemini 4 Hydrogen、Carbon部分版本程式碼 ● Vim修補終端機版高風險漏洞，開啟特製文字檔就可能執行系統命令",
+   "title": "【資安日報】12月30日，MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全"
+  },
   "4cbfc223236424ac": {
    "category": "agents",
    "fetched": "2026-12-25T09:54:30.440346+00:00",
@@ -2021,6 +2041,16 @@
    "summary": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 155 # Comments: 81",
    "title": "AI is making everything sound the same"
   },
+  "8684d2f8cb577a74": {
+   "category": "industry",
+   "fetched": "2026-12-30T17:48:00.768061+00:00",
+   "id": "8684d2f8cb577a74",
+   "link": "https://www.ithome.com.tw/news/181811",
+   "published": "2026-12-30T17:48:00.768061+00:00",
+   "source": "iThome",
+   "summary": "Meta與AMD開發團隊12月29日公布開源深度學習框架PyTorch在AMD GPU上的效能最佳化成果，改良推薦模型訓練時加總梯度的演算法，減少GPU大量執行緒爭相寫入同一記憶體位置的情形。Meta在實際運作的部分模型上測試，結果顯示，每個訓練步驟所需的時間縮短5%至8%。",
+   "title": "Meta與AMD改良PyTorch梯度運算，部分模型單步訓練時間縮短近一成"
+  },
   "8896f94501bc2033": {
    "category": "models",
    "fetched": "2026-12-29T18:09:23.349993+00:00",
@@ -2611,6 +2641,16 @@
    "summary": "arXiv:2612.41478v1 Announce Type: new Abstract: Automatic speech recognition (ASR) works better for some speakers than for others, yet evaluations often pool non-native English speakers into one group or focus on a single accent. We investigate accent bias in English ASR across South and Southeast Asia. We evaluate and compare four systems, two open-source (Vosk and Meta) and two closed-source…",
    "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers"
   },
+  "b531e22cc9f2fa3a": {
+   "category": "sdlc",
+   "fetched": "2026-12-30T17:48:00.284805+00:00",
+   "id": "b531e22cc9f2fa3a",
+   "link": "https://latent.space/p/ainews-gemini-4-breach/",
+   "published": "2026-12-30T10:40:07+00:00",
+   "source": "Latent Space",
+   "summary": "December 29, 2026 — CFP closes tomorrow!",
+   "title": "[AINews] AI Engineer Europe: the Major Themes of 2027"
+  },
   "b57ecab8ae19c585": {
    "category": "models",
    "fetched": "2026-12-30T06:52:29.086653+00:00",
@@ -2790,6 +2830,16 @@
    "source": "iThome",
    "summary": "Google Research於12月18日揭示正在開發的實驗性自主代理人系統（Experimental Autonomous Agent System）Model Specializer，協助缺乏機器學習工程背景的醫療、法務、政策等領域專家以自有資料透過自動化工具來調校LLM。",
    "title": "Google公布多代理人研究系統Model Specializer協助領域專家調校LLM"
+  },
+  "c950269d3ac0a55b": {
+   "category": "industry",
+   "fetched": "2026-12-30T17:47:59.782983+00:00",
+   "id": "c950269d3ac0a55b",
+   "link": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+   "published": "2026-12-30T16:30:52+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and how to start with the free web version and the self-paced workshop.",
+   "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru"
   },
   "c9d026896e58a0af": {
    "category": "sdlc",
@@ -3271,6 +3321,16 @@
    "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 505 # Comments: 261",
    "title": "I do not consent to be governed by AI corporations"
   },
+  "eaefe5acd51a2eaa": {
+   "category": "models",
+   "fetched": "2026-12-30T17:47:59.782983+00:00",
+   "id": "eaefe5acd51a2eaa",
+   "link": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+   "published": "2026-12-30T16:32:47+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowledge Bases that non-technical teams own.",
+   "title": "Dropbox transforms product launch process with AWS Quick"
+  },
   "eb17e396c005eb5b": {
    "category": "industry",
    "fetched": "2026-12-25T09:54:30.853512+00:00",
@@ -3300,6 +3360,26 @@
    "source": "Simon Willison",
    "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano…",
    "title": "A web app for running live transcription through Cohere Transcribe 2"
+  },
+  "ec69a2bf50504db9": {
+   "category": "sdlc",
+   "fetched": "2026-12-30T17:48:00.156538+00:00",
+   "id": "ec69a2bf50504db9",
+   "link": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+   "published": "2026-12-30T16:11:37+00:00",
+   "source": "The Pragmatic Engineer",
+   "summary": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel.",
+   "title": "Creating your own luck in the tech industry with swyx"
+  },
+  "edee93f30c089247": {
+   "category": "sdlc",
+   "fetched": "2026-12-30T17:48:00.019926+00:00",
+   "id": "edee93f30c089247",
+   "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "published": "2026-12-30T16:00:00+00:00",
+   "source": "GitHub Blog · AI & ML",
+   "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026"
   },
   "ee9a46c1cdcaac1c": {
    "category": "models",
@@ -3559,9 +3639,9 @@
   "Gemini CLI Releases": "ok (5)",
   "GitHub Blog · AI & ML": "ok (10)",
   "GitHub Changelog": "ok (4)",
-  "Google AI Blog": "ok (19)",
-  "Google DeepMind": "error: ParseError: not well-formed (invalid token): line 1, column 0",
-  "Hacker News (AI)": "ok (20)",
+  "Google AI Blog": "ok (18)",
+  "Google DeepMind": "ok (10)",
+  "Hacker News (AI)": "error: TimeoutError: The read operation timed out",
   "Hugging Face Blog": "ok (20)",
   "InfoQ AI/ML": "ok (14)",
   "LangChain Blog": "error: ParseError: not well-formed (invalid token): line 1, column 2714",
@@ -3575,8 +3655,8 @@
   "The Pragmatic Engineer": "ok (4)",
   "arXiv cs.CL": "ok (10)",
   "arXiv cs.SE (LLM)": "ok (15)",
-  "iThome": "ok (9)",
+  "iThome": "ok (10)",
   "vLLM Releases": "ok (3)"
  },
- "updated": "2026-12-30T06:52:29.755596+00:00"
+ "updated": "2026-12-30T17:48:22.625004+00:00"
 }
