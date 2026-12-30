@@ -1,6 +1,16 @@
 {
  "highlights": [],
  "items": {
+  "02098b1a61cb41f2": {
+   "category": "sdlc",
+   "fetched": "2026-12-30T06:52:29.751493+00:00",
+   "id": "02098b1a61cb41f2",
+   "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "published": "2026-12-29T01:18:53+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 1093 # Comments: 766",
+   "title": "Removing a fraud prevention test from Claude"
+  },
   "026de195031cf1b0": {
    "category": "industry",
    "fetched": "2026-12-25T09:54:31.324747+00:00",
@@ -121,6 +131,16 @@
    "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
    "title": "60 of our biggest announcements in 2026"
   },
+  "0ae5f9389838e7de": {
+   "category": "research",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "0ae5f9389838e7de",
+   "link": "https://arxiv.org/abs/2612.45866",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.45866v1 Announce Type: cross Abstract: Tool-using agents can achieve equivalent outcomes through different tool-call routes, making process-level evaluation complementary to outcome scoring. Comparing their tool-call routes directly also misleads, because an agent already varies its route when the same context is repeated. We introduce MISROUTE, an evaluation protocol that pairs a two…",
+   "title": "MISROUTE: Calibrated Evaluation of User-Conditioned Tool-Use Trajectories"
+  },
   "0dde7744e969a034": {
    "category": "sdlc",
    "fetched": "2026-12-25T09:54:30.687801+00:00",
@@ -211,6 +231,16 @@
    "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference implementation. By Sergio De Simone",
    "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization"
   },
+  "149e68484d45b484": {
+   "category": "models",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "149e68484d45b484",
+   "link": "https://arxiv.org/abs/2612.46986",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.46986v1 Announce Type: new Abstract: Textual user interfaces (TUIs) have become an increasingly important interaction layer in modern developer workflows, especially as large language model (LLM)-based coding agents operate through terminal-native interfaces. Yet TUI reliability remains underexplored. Unlike conventional command-line interfaces (CLIs) and graphical user interfaces…",
+   "title": "TUIBench: A Reproducible Benchmark for Textual User Interface Issue Resolution"
+  },
   "14fd495f21ac0df8": {
    "category": "agents",
    "fetched": "2026-12-25T09:54:30.316882+00:00",
@@ -220,6 +250,16 @@
    "source": "Google AI Blog",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
    "title": "Try your Google AI Ultra plan in eligible coding agents"
+  },
+  "15946612cbd1117a": {
+   "category": "research",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "15946612cbd1117a",
+   "link": "https://arxiv.org/abs/2612.46686",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.46686v1 Announce Type: new Abstract: Coding agents run tool calls with side effects: deploying services, calling paid APIs, or sending email. When a stop, crash, or timeout interrupts a call, the resumed model initially sees only what the execution harness recorded. Because an interrupted call may finish or keep running unseen, what happened, what the harness knows, and what it reports…",
+   "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls"
   },
   "161319e6b534ba7a": {
    "category": "models",
@@ -260,6 +300,16 @@
    "source": "Google AI Blog",
    "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
    "title": "6 ways to stick to your 2027 resolutions with Search"
+  },
+  "189664d3b5a3d14a": {
+   "category": "research",
+   "fetched": "2026-12-30T06:52:29.097235+00:00",
+   "id": "189664d3b5a3d14a",
+   "link": "https://arxiv.org/abs/2612.45557",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.45557v1 Announce Type: new Abstract: Can steering with a single token change a language model's choice of strategy without prescribing a method? We select 30 feed-forward channels by their alignment with the token's output vector and apply fixed offsets only during thinking. On 100 theorems sampled twice, Qwen3-4B-Thinking-2507 produced 152 valid proofs in 200 attempts per condition.…",
+   "title": "Steering with a Single Token Can Change a Language Model's Choice of Strategy"
   },
   "19e31c1d63ba9b9d": {
    "category": "models",
@@ -441,6 +491,16 @@
    "summary": "[Bugfix][MiniMax-M3] Chunk eager vision tower forward to bound peak a…",
    "title": "vLLM v0.36.0rc2"
   },
+  "23ad9af9e30964d4": {
+   "category": "research",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "23ad9af9e30964d4",
+   "link": "https://arxiv.org/abs/2612.46038",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.46038v1 Announce Type: new Abstract: Preserving design knowledge in explicit artifacts supports a shared understanding of software systems and provides a foundation for their continued evolution. Model-Driven Engineering (MDE) gives these artifacts a direct role in implementation, but generating detailed business logic requires substantial modeling and tooling support. We present…",
+   "title": "CANVAS: Exploring LLM-Assisted Model-Driven Engineering for Transactional Business Logic"
+  },
   "241b674d37f63529": {
    "category": "models",
    "fetched": "2026-12-25T09:54:31.068075+00:00",
@@ -470,6 +530,16 @@
    "source": "Hugging Face Blog",
    "summary": "",
    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+  },
+  "267d9a2dafc27024": {
+   "category": "industry",
+   "fetched": "2026-12-30T06:52:29.751493+00:00",
+   "id": "267d9a2dafc27024",
+   "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "published": "2026-12-29T14:26:54+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 933 # Comments: 413",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude"
   },
   "26d6637d48f5b112": {
    "category": "agents",
@@ -610,6 +680,16 @@
    "source": "arXiv cs.SE (LLM)",
    "summary": "arXiv:2612.41217v1 Announce Type: cross Abstract: Running uncommitted code is not new. AI coding agents now do it themselves, on developers' machines and in continuous integration (CI), where an agent can run a script and submit only the script's edits. Before a maintainer sees the patch, the script can read the job's secrets and send data out. We call code ephemeral software if the agent writes…",
    "title": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents"
+  },
+  "2f1948d155e47d6a": {
+   "category": "sdlc",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "2f1948d155e47d6a",
+   "link": "https://arxiv.org/abs/2612.46143",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.46143v1 Announce Type: new Abstract: Testing small Uncrewed Aerial Systems (sUAS) before deployment requires covering a wide range of operational scenarios, diverse hardware, and environmental conditions. Creating such a test suite often requires extensive domain knowledge, and authoring scenarios grounded in real failure modes does not scale when done manually. Large language models…",
+   "title": "An Agent-Based Pipeline for Generating BDD Test Scenarios"
   },
   "2fccb5d5a1007054": {
    "category": "sdlc",
@@ -841,6 +921,16 @@
    "summary": "Release 0.181.0-alpha.21",
    "title": "OpenAI Codex 0.181.0-alpha.21"
   },
+  "3f3ff129b2e2029f": {
+   "category": "agents",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "3f3ff129b2e2029f",
+   "link": "https://arxiv.org/abs/2612.45715",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.45715v1 Announce Type: new Abstract: As coding agents take on entire software projects, organizations must decide when to merge their work. A mistaken decision can introduce defects into a shared codebase and turn faulty implementations into positive examples for training future agents. Prior work on AgentOps has focused on tracing agent behavior and diagnosing failures. A trace can…",
+   "title": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement"
+  },
   "40da420b4fe5caf1": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.533136+00:00",
@@ -881,6 +971,16 @@
    "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
    "title": "Playground is expanding to more countries and languages around the world."
   },
+  "42d3ffd57d6ce4dc": {
+   "category": "industry",
+   "fetched": "2026-12-30T06:52:29.751493+00:00",
+   "id": "42d3ffd57d6ce4dc",
+   "link": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "published": "2026-12-29T15:18:47+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/ Comments URL: https://news.ycombinator.com/item?id=51104907 Points: 202 # Comments: 27",
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?"
+  },
   "4373e9bd5a0ebede": {
    "category": "sdlc",
    "fetched": "2026-12-25T09:54:30.794691+00:00",
@@ -920,6 +1020,16 @@
    "source": "GitHub Blog · AI & ML",
    "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
    "title": "Creative coding from algoraves to quantum computing"
+  },
+  "456738d2c25c7b90": {
+   "category": "sdlc",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "456738d2c25c7b90",
+   "link": "https://arxiv.org/abs/2612.46079",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.46079v1 Announce Type: new Abstract: Prior work has established that clarification can improve coding outcomes under ambiguous requirements. Yet existing evaluations provide limited evidence about how agents handle individual unresolved behavioral choices, which we call stakeholder decisions: which decisions they raise for clarification, which they silently resolve, and what they…",
+   "title": "When Requirements Leave Choices Open: How Coding Agents Ask, Assume, and Implement"
   },
   "46721c5c969ce590": {
    "category": "agents",
@@ -981,6 +1091,26 @@
    "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
    "title": "How Gemini 4 is helping scientists accelerate their research"
   },
+  "4a508a1f7b4d313e": {
+   "category": "sdlc",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "4a508a1f7b4d313e",
+   "link": "https://arxiv.org/abs/2612.46261",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.46261v1 Announce Type: new Abstract: Automated web testing is increasingly delegated to tool-using agents, yet the conclusions produced by existing harnesses are routinely stronger than the evidence that supports them. An action that returns successfully, a page that changes in any way, or an endpoint that answers with a success status is commonly recorded as a pass, even when the…",
+   "title": "Bounded Observation and Evidence-Strength Matching in Automated Web Testing"
+  },
+  "4a7991ddcbe4097a": {
+   "category": "sdlc",
+   "fetched": "2026-12-30T06:52:29.624597+00:00",
+   "id": "4a7991ddcbe4097a",
+   "link": "https://www.ithome.com.tw/news/181793",
+   "published": "2026-12-30T06:52:29.624597+00:00",
+   "source": "iThome",
+   "summary": "12月29日Google公告其雲端測試環境在聖誕假期遭到駭客入侵，關於Gemini 4 Hydrogen和Carbon這兩款已廣泛開放使用的AI模型，有部分版本程式碼遭竊。",
+   "title": "駭客從測試環境竊走Google Gemini 4 Hydrogen、Carbon部分版本的程式碼"
+  },
   "4b94d9815923e3ad": {
    "category": "research",
    "fetched": "2026-12-25T09:54:30.777112+00:00",
@@ -1040,6 +1170,16 @@
    "source": "Google AI Blog",
    "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights."
+  },
+  "50933b4a9095843d": {
+   "category": "research",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "50933b4a9095843d",
+   "link": "https://arxiv.org/abs/2612.45887",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.45887v1 Announce Type: new Abstract: Source code evolves through changes that fix defects, add features, refactor code, or improve performance. Understanding change intent is essential for supporting Modern Code Review (MCR), helping reviewers interpret modifications and improve review quality. Prior studies infer change intent using simple heuristics, such as keyword matching in…",
+   "title": "Code Change Intent Prediction: A Comparative and Instance Space Analysis of Large Language Models"
   },
   "509cf7353f4e00c1": {
    "category": "sdlc",
@@ -1221,6 +1361,16 @@
    "summary": "arXiv:2612.40337v1 Announce Type: new Abstract: Specification-Driven Development (SDD) has emerged as a promising paradigm in software development. This trend is fueled by recent advances in large language models (LLMs) to generate code from user intents expressed in natural language. However, the reliance on natural language specifications introduces ambiguity and challenges in ensuring…",
    "title": "Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles"
   },
+  "56bbb72aef671192": {
+   "category": "models",
+   "fetched": "2026-12-30T06:52:29.751493+00:00",
+   "id": "56bbb72aef671192",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "published": "2026-12-28T18:06:20+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/ Comments URL: https://news.ycombinator.com/item?id=51091536 Points: 168 # Comments: 27",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials"
+  },
   "576328b8c7a10dc9": {
    "category": "research",
    "fetched": "2026-12-25T09:54:30.836872+00:00",
@@ -1371,6 +1521,16 @@
    "summary": "美國資安業者SOCRadar近日分析5臺曝露於網際網路上的駭客伺服器，發現已有51個美國政府組織及多家國防供應商成為開源AI攻擊框架ARTEX的攻擊或探測目標，ARTEX代理人甚至冒充美國空軍上校，取得美國國防部平臺的存取權限，並在多起攻擊行動中成功竊取大量敏感資料。",
    "title": "ARTEX鎖定美國政府及其供應鏈，冒充軍官及竊取敏感資料"
   },
+  "6268a41f4d84a33f": {
+   "category": "models",
+   "fetched": "2026-12-30T06:52:28.963269+00:00",
+   "id": "6268a41f4d84a33f",
+   "link": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1",
+   "published": "2026-12-30T01:05:36+00:00",
+   "source": "Ollama Releases",
+   "summary": "docs: update desktop development and app connection instructions",
+   "title": "Ollama v0.41.0-rc1"
+  },
   "635d5d28366c7580": {
    "category": "research",
    "fetched": "2026-12-25T09:54:30.836872+00:00",
@@ -1441,6 +1601,16 @@
    "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks"
   },
+  "699fb582eb188574": {
+   "category": "research",
+   "fetched": "2026-12-30T06:52:29.097235+00:00",
+   "id": "699fb582eb188574",
+   "link": "https://arxiv.org/abs/2612.45520",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.45520v1 Announce Type: new Abstract: What can a teacher still improve when the student already gets every answer right? Drawing on gifted education, we study how sparse in-context teaching changes the efficiency and solution strategies of large language models (LLMs) when accuracy is near its ceiling. On 200 procedural mathematics problems, gemini-4-hydrogen produces correct answers…",
+   "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right"
+  },
   "6bce76f2428a65a8": {
    "category": "agents",
    "fetched": "2026-12-25T09:54:30.316882+00:00",
@@ -1481,6 +1651,16 @@
    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
    "title": "Advancing frontier cyber defense with Gemini Titanium"
   },
+  "6d30b833ec75d5da": {
+   "category": "industry",
+   "fetched": "2026-12-30T06:52:29.751493+00:00",
+   "id": "6d30b833ec75d5da",
+   "link": "https://github.com/LayoutXML/Umber-Finch-check",
+   "published": "2026-12-28T20:36:56+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 1132 # Comments: 386",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer"
+  },
   "6d71c6c048986d14": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.836872+00:00",
@@ -1490,6 +1670,16 @@
    "source": "arXiv cs.CL",
    "summary": "arXiv:2612.39838v1 Announce Type: new Abstract: Robust multimodal learning is commonly assessed by task performance under input degradation, yet similar errors can conceal different modality-use patterns. We identify this robustness-utility mismatch in multimodal sentiment analysis and introduce Robustness-Utility Matching via Interventions (RUMI). RUMI derives sample-wise supervision from the…",
    "title": "Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation"
+  },
+  "6dcb883e8d2b7d81": {
+   "category": "agents",
+   "fetched": "2026-12-30T06:52:29.588982+00:00",
+   "id": "6dcb883e8d2b7d81",
+   "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "published": "2026-12-29T20:24:35+00:00",
+   "source": "Simon Willison",
+   "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos…",
+   "title": "Datasette video advent calendar retrospective"
   },
   "6ec7d4fe59984e00": {
    "category": "agents",
@@ -1520,6 +1710,26 @@
    "source": "Gemini CLI Releases",
    "summary": "What's Changed fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in #30597 fix(ci): scope linter cache by runtime and ignore .gemini-linters by @DavidAPierce in #30871 fix(core): fail closed on unclosed untrusted_context tags and preserve delimiters on truncation by @ssabat94 in #30870 fix(core,cli): add directory content signatures and filter CLI-managed…",
    "title": "Release v0.76.0-nightly.20261217.g34a994f4e"
+  },
+  "7102fd1106e94f74": {
+   "category": "agents",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "7102fd1106e94f74",
+   "link": "https://arxiv.org/abs/2612.45906",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.45906v1 Announce Type: cross Abstract: Persistent large language model (LLM) agents execute consequential tool-driven actions across tasks, runtime sessions, worker handoffs, and process failures. Authorizing these actions requires tracking prior approvals, protected data accesses, and cumulative resource use. However, the relevant history depends on each policy's logical authorization…",
+   "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents"
+  },
+  "711573dcb6334a91": {
+   "category": "industry",
+   "fetched": "2026-12-30T06:52:29.751493+00:00",
+   "id": "711573dcb6334a91",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "published": "2026-12-29T11:12:53+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s... Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 643 # Comments: 254",
+   "title": "Anthropic removes Claude feature that silently scanned your devices"
   },
   "723b4c30438b3b0e": {
    "category": "research",
@@ -1801,6 +2011,16 @@
    "summary": "arXiv:2612.41526v1 Announce Type: new Abstract: Recognizing Persian poetic meter from writing requires recovering regularities in syllable weight from a script that leaves many short vowels implicit. We present GeoMeter, a character-level classifier that learns a monotone phase coordinate and pools contextual features onto a fixed rhythmic grid. On 430,576 hemistichs labeled by Ganjoor, GeoMeter…",
    "title": "Learned Rhythmic Transport for Compact Persian Poetic Meter Recognition"
   },
+  "8618b92c0e477fcb": {
+   "category": "industry",
+   "fetched": "2026-12-30T06:52:29.751493+00:00",
+   "id": "8618b92c0e477fcb",
+   "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+   "published": "2026-12-29T05:47:47+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 155 # Comments: 81",
+   "title": "AI is making everything sound the same"
+  },
   "8896f94501bc2033": {
    "category": "models",
    "fetched": "2026-12-29T18:09:23.349993+00:00",
@@ -1951,6 +2171,16 @@
    "summary": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 ) Faster streaming of long responses through the OpenAI-compatible Responses API ( #20733 ) /v1/chat/completions no longer returns an error when an earlier tool call…",
    "title": "Ollama v0.40.26"
   },
+  "93f2632c36eb44e0": {
+   "category": "industry",
+   "fetched": "2026-12-30T06:52:29.751493+00:00",
+   "id": "93f2632c36eb44e0",
+   "link": "https://emeraldbook.org/news/dec-2526-2/",
+   "published": "2026-12-29T04:13:21+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 464 # Comments: 237",
+   "title": "Every \"rogue AI\" incident was prompted to go rogue"
+  },
   "95f7233b957b2ba4": {
    "category": "models",
    "fetched": "2026-12-29T18:09:23.942450+00:00",
@@ -1980,6 +2210,16 @@
    "source": "arXiv cs.SE (LLM)",
    "summary": "arXiv:2612.41635v1 Announce Type: new Abstract: When one AI system writes tests for code produced by another, how can we tell whether to trust those tests? A test that catches a bug during development may miss a different bug in the next program. We propose a protocol for measuring what generated tests add to the full benchmark suite and which known errors they still catch with fewer inputs. An…",
    "title": "Agent as a Bench: What Do AI-Generated Tests Contribute to Evaluation?"
+  },
+  "97d5e319b99cbcb9": {
+   "category": "agents",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "97d5e319b99cbcb9",
+   "link": "https://arxiv.org/abs/2612.45641",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.45641v1 Announce Type: cross Abstract: Teams that build LLM agents change prompts, tools, and models constantly, and often judge a change by running a benchmark once before and once after. We measure how often that judgment is wrong. On $\\tau$-bench 2.0 retail, we ran an agent, an unchanged copy of it, and 13 realistic changes 10 times each, and repeated most of the study on a second,…",
+   "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong"
   },
   "984859558f5386af": {
    "category": "models",
@@ -2030,6 +2270,16 @@
    "source": "Simon Willison",
    "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses…",
    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky"
+  },
+  "9e73bf731e1dc6ef": {
+   "category": "industry",
+   "fetched": "2026-12-30T06:52:29.624597+00:00",
+   "id": "9e73bf731e1dc6ef",
+   "link": "https://www.ithome.com.tw/news/181797",
+   "published": "2026-12-30T06:52:29.624597+00:00",
+   "source": "iThome",
+   "summary": "美國眾議院能源暨商務委員會準主席Frank Pallone周二（12/29）宣布，明年2月9日將舉行AI聽證會，OpenAI、Anthropic、Google、Meta及SpaceX等5家科技業者的執行長將出席作證。民主黨已將制定具有法律約束力的AI監管規範，列為新一屆國會的優先立法事項。",
+   "title": "美國國會推動強制性AI監管，5大科技業執行長明年2月將赴眾院作證"
   },
   "a11a966eeeb8259f": {
    "category": "models",
@@ -2171,6 +2421,16 @@
    "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1180 # Comments: 467",
    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
   },
+  "aa02855afc38c454": {
+   "category": "research",
+   "fetched": "2026-12-30T06:52:29.097235+00:00",
+   "id": "aa02855afc38c454",
+   "link": "https://arxiv.org/abs/2612.45603",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.45603v1 Announce Type: new Abstract: When people navigate together, they acquire knowledge from the environment and communicate through language to build a shared mental model of it. How they do so when neither knows where the other is remains understudied, particularly outdoors. To study this setting, we developed GATOR (Guide and Tourist Outdoor Race), a 2-player game set in a…",
+   "title": "GATOR: What Makes Conversations Successful in Collaborative Navigation?"
+  },
   "aaba4e5903a37e4f": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.316882+00:00",
@@ -2271,6 +2531,16 @@
    "summary": "Release 0.181.0-alpha.22",
    "title": "OpenAI Codex 0.181.0-alpha.22"
   },
+  "b1704c1a02b1cc20": {
+   "category": "sdlc",
+   "fetched": "2026-12-30T06:52:29.082040+00:00",
+   "id": "b1704c1a02b1cc20",
+   "link": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-29T18:06:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "At QCon AI New York 2026, Peter Bell, Founder and CTO of Gather.dev, presented how AI coding agents are reshaping the software development lifecycle, organizational knowledge, team structures, and engineering careers. By Daniel Dominguez",
+   "title": "QCon AI New York 2026: The Future of the Engineering Org"
+  },
   "b22f0f4dfc6cc722": {
    "category": "agents",
    "fetched": "2026-12-28T06:59:22.267866+00:00",
@@ -2311,6 +2581,16 @@
    "summary": "GitLab is demonstrating how organisations can introduce AI agents across the software development lifecycle while retaining control over security, quality, and delivery governance. By Craig Risi",
    "title": "GitLab Demonstrates Governed Agentic Engineering across the Software Development Lifecycle"
   },
+  "b4479d8a181662be": {
+   "category": "research",
+   "fetched": "2026-12-30T06:52:29.097235+00:00",
+   "id": "b4479d8a181662be",
+   "link": "https://arxiv.org/abs/2612.45628",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.45628v1 Announce Type: new Abstract: Language models are increasingly used as judges of whether a text carries new information, or originality. We report ten preregistered experiments on such LLM-as-a-judge novelty scores, built on a bank of true, unpublished quantitative findings whose absence from the web holds by construction. When surface specificity is matched, a forced-choice…",
+   "title": "Presentation Moves the Judge, and Obscurity Is Not Novelty: Preregistered Tests of Language-Model Novelty Judges"
+  },
   "b4ac807f8d771cff": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.853512+00:00",
@@ -2330,6 +2610,16 @@
    "source": "arXiv cs.CL",
    "summary": "arXiv:2612.41478v1 Announce Type: new Abstract: Automatic speech recognition (ASR) works better for some speakers than for others, yet evaluations often pool non-native English speakers into one group or focus on a single accent. We investigate accent bias in English ASR across South and Southeast Asia. We evaluate and compare four systems, two open-source (Vosk and Meta) and two closed-source…",
    "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers"
+  },
+  "b57ecab8ae19c585": {
+   "category": "models",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "b57ecab8ae19c585",
+   "link": "https://arxiv.org/abs/2612.45632",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.45632v1 Announce Type: cross Abstract: Cloud coding agents send directory listings, searches, and code from a private repository to an inference provider that can retain and link sessions. A repository's skeleton, its file paths and definition names, shows what a team is building. GhostRepo is a benchmark that tests how much of this skeleton a provider can reconstruct. A single session…",
+   "title": "GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions"
   },
   "b6847584f7bf2f5a": {
    "category": "agents",
@@ -2441,6 +2731,16 @@
    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
    "title": "An update on OpenAI’s approach to safety cases"
   },
+  "c19e9894d10ffb40": {
+   "category": "agents",
+   "fetched": "2026-12-30T06:52:29.109339+00:00",
+   "id": "c19e9894d10ffb40",
+   "link": "https://latent.space/p/dailygram/",
+   "published": "2026-12-29T21:57:06+00:00",
+   "source": "Latent Space",
+   "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+   "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram"
+  },
   "c4b0537d737b2e35": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.316882+00:00",
@@ -2470,6 +2770,16 @@
    "source": "GitHub Changelog",
    "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .",
    "title": "GPT-Ada is now in private preview for GitHub Copilot"
+  },
+  "c6ac5f0c05d8a446": {
+   "category": "research",
+   "fetched": "2026-12-30T06:52:29.097235+00:00",
+   "id": "c6ac5f0c05d8a446",
+   "link": "https://arxiv.org/abs/2612.45573",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.45573v1 Announce Type: new Abstract: KV-cache memory is a major bottleneck for long-context LLM inference. Most existing KV-cache compression methods assign a fixed cache budget to all requests, resulting in either overallocation, which wastes KV cache, or underallocation, which can cause degradation in the task performance score, a.k.a. the task score. We present BRACE-KV, a framework…",
+   "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression"
   },
   "c84362bf071924be": {
    "category": "agents",
@@ -2521,6 +2831,16 @@
    "summary": "Anthropic於12月21日發布Claude Opus 5.6及Sonnet 5.6，兩款模型採用新版結構化輸出機制（Structured Outputs v2），不再保證JSON輸出符合開發者指定的格式。即使模型未能產生符合規格的資料，Claude API仍會回傳代表請求成功的HTTP狀態碼200，並收取費用。 企業將大型語言模型整合至既有應用程式時，可透過結構化輸出功能，以JSON Schema指定模型回傳的資料欄位、型別及結構，例如開發者可要求模型從發票中擷取發票號碼、交易日期及金額，依照指定格式回傳，供後端系統直接處理。",
    "title": "Claude新模型不再保證JSON輸出符合指定格式，規格不符仍計費"
   },
+  "cd103dbeb6bf8d0d": {
+   "category": "industry",
+   "fetched": "2026-12-30T06:52:29.751493+00:00",
+   "id": "cd103dbeb6bf8d0d",
+   "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "published": "2026-12-29T11:37:46+00:00",
+   "source": "Hacker News (AI)",
+   "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 704 # Comments: 407",
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
+  },
   "ce0ffadaa6aeab05": {
    "category": "models",
    "fetched": "2026-12-25T17:16:54.456054+00:00",
@@ -2540,6 +2860,26 @@
    "source": "arXiv cs.CL",
    "summary": "arXiv:2612.39947v1 Announce Type: new Abstract: Despite advances in neural language modeling, obtaining a good model on a large scale multi-domain dataset still remains a difficult task. We propose training methods for building neural language models for such a task, which are not only domain robust, but reasonable in model size and fast for evaluation. We combine knowledge distillation from…",
    "title": "Domain Robust, Fast, And Compact Neural Language Models"
+  },
+  "cfb5f7a7c57309d7": {
+   "category": "industry",
+   "fetched": "2026-12-30T06:52:29.624597+00:00",
+   "id": "cfb5f7a7c57309d7",
+   "link": "https://www.ithome.com.tw/news/181671",
+   "published": "2026-12-30T06:52:29.624597+00:00",
+   "source": "iThome",
+   "summary": "加拿大AI模型業者Cohere與德國AI業者Aleph Alpha宣布正式完成合併，未來將統一以Cohere品牌在全球營運。Cohere將結合自身的企業AI平臺與安全部署能力，以及Aleph Alpha的AI研發能力和服務歐洲公部門及高度監管產業的經驗，擴大主權AI（Sovereign AI）業務。",
+   "title": "Cohere與Aleph Alpha完成合併，擴大AI業務並推動歐洲主權AI基礎設施發展"
+  },
+  "cfe5fa1a30eb10fd": {
+   "category": "agents",
+   "fetched": "2026-12-30T06:52:29.624597+00:00",
+   "id": "cfe5fa1a30eb10fd",
+   "link": "https://www.ithome.com.tw/news/181796",
+   "published": "2026-12-30T06:52:29.624597+00:00",
+   "source": "iThome",
+   "summary": "美國AI資安新創Wakefield周二（12/29）揭露，旗下AI代理人發現了Linux廣泛採用的GNU C標準函式庫（glibc）存在一個可追溯至26年前的安全漏洞，允許本機低權限使用者無須輸入密碼即可取得root最高權限，影響多個主流Linux發行版。 glibc為Linux系統的核心函式庫之一，提供記憶體管理、檔案存取、網路通訊、字元編碼轉換及多語言支援等基本功能，為Debian、Ubuntu、Red Hat Enterprise Linux（RHEL）及Fedora等主流Linux發行版所採用。",
+   "title": "AI代理人發現glibc潛藏26年的漏洞，可免密碼取得Linux最高權限"
   },
   "d0c14dbf5a76a849": {
    "category": "models",
@@ -2601,6 +2941,26 @@
    "summary": "Humans feel dynamics like trust, intention, and belonging; we think together and can collectively work better. When we use AI, we should check our assumptions and be curious. Factors like the environment that we work in and psychological safety in our teams contribute to the performance of technology teams. By Ben Linders",
    "title": "Human Advantages of Technology Teams in the Age of AI"
   },
+  "d3d39795fdf665bd": {
+   "category": "agents",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "d3d39795fdf665bd",
+   "link": "https://arxiv.org/abs/2612.46586",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.46586v1 Announce Type: new Abstract: The Model Context Protocol (MCP) connects applications built on large language models to external tools and data. Its 2026-07-28 revision shipped with v2 of the official Python and TypeScript SDKs. We mined 32,939 GitHub repositories for v2 adoption signals, v1 ceilings, and source-inferred protocol support. Existing TypeScript server entry points…",
+   "title": "Beyond SDK Upgrades: Migration Responses and Protocol Support in the MCP Ecosystem"
+  },
+  "d55891396f3bdeab": {
+   "category": "research",
+   "fetched": "2026-12-30T06:52:29.097235+00:00",
+   "id": "d55891396f3bdeab",
+   "link": "https://arxiv.org/abs/2612.45621",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.45621v1 Announce Type: new Abstract: When an AI answer engine composes an answer from several retrieved sources, the order in which those sources sit in the model's context may affect which ones it cites. For answer engine optimization (AEO) and generative engine optimization (GEO) this context slot is often confused with search rank. We measure the slot prior directly, in a controlled…",
+   "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model"
+  },
   "d59d4867de925cb7": {
    "category": "agents",
    "fetched": "2026-12-25T09:54:30.794691+00:00",
@@ -2620,6 +2980,16 @@
    "source": "arXiv cs.SE (LLM)",
    "summary": "arXiv:2612.42062v1 Announce Type: new Abstract: Requirements-based test generation derives test cases from software requirements to verify system behavior against user needs. User stories with acceptance criteria (ACs) are widely used to express functional requirements in agile development. Large Language Models (LLMs) offer potential for automating test generation from such requirements.…",
    "title": "LLMUS-TGen: LLM-Assisted Abstract Test Case Generationfrom User Stories via Use-Case and CFG Modeling"
+  },
+  "d68af3a32c8f178a": {
+   "category": "agents",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "d68af3a32c8f178a",
+   "link": "https://arxiv.org/abs/2612.45840",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.45840v1 Announce Type: new Abstract: When a tool receipt is lost, an agent can report completion prematurely or repeat an effect that already occurred. We study these failures in a controlled benchmark of 200 synthetic workflows, four fault classes, three severity levels and five policies (12,000 runs). An evidence-conditioned policy using direct state receipts achieved 2,333 true…",
+   "title": "Claim vs. State: Evidence-Conditioned Recovery and Shared-Error Consensus in Multi-Agent Systems under Partial Observation"
   },
   "d7185ea5b9e127b4": {
    "category": "agents",
@@ -2791,6 +3161,16 @@
    "summary": "Google DeepMind本週公布Security Oversight Agent（安全監督代理人）的研究，結合預設安全政策、環境檢查和AI推理的多層架構取代單一AI監控器（AI Monitor），在AI代理人採取行動前進行檢查，使開源攻擊框架的攻擊成功率降至原本的四分之一。",
    "title": "Google公布AI代理人行為的多層次監督架構，攻擊成功率降至原本的四分之一"
   },
+  "e0167cd807103aed": {
+   "category": "models",
+   "fetched": "2026-12-30T06:52:28.963269+00:00",
+   "id": "e0167cd807103aed",
+   "link": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0",
+   "published": "2026-12-29T23:45:53+00:00",
+   "source": "Ollama Releases",
+   "summary": "app: replace the duplicate macOS executable with a small Squirrel lau…",
+   "title": "Ollama v0.41.0-rc0"
+  },
   "e05c5016c96678a6": {
    "category": "agents",
    "fetched": "2026-12-25T09:54:30.209449+00:00",
@@ -2800,6 +3180,16 @@
    "source": "Anthropic Python SDK",
    "summary": "Features api: add Claude Science to the product filter of the usage and cost reports api: add connector file upload and download counts to user analytics api: add each user's tagged request count to the analytics users report api: add images in MCP tool results Send mcp-client-2026-11-21 in place of earlier MCP beta headers. In the beta types, the items of mcp_tool_result content are now text or…",
    "title": "Anthropic Python SDK v2.23.0"
+  },
+  "e08996b397683690": {
+   "category": "research",
+   "fetched": "2026-12-30T06:52:29.097235+00:00",
+   "id": "e08996b397683690",
+   "link": "https://arxiv.org/abs/2612.45639",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.45639v1 Announce Type: new Abstract: Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability. We study cross-model prompt adaptation: given a prompt program validated on a source model, produce a target-model prompt that preserves a semantic…",
+   "title": "A Framework for Prompt Optimization and Translation Across Foundation Models"
   },
   "e184b8f6dde3238d": {
    "category": "sdlc",
@@ -3001,6 +3391,26 @@
    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
    "title": "The next generation of game development"
   },
+  "f6544ff4f3adbc6a": {
+   "category": "research",
+   "fetched": "2026-12-30T06:52:29.097235+00:00",
+   "id": "f6544ff4f3adbc6a",
+   "link": "https://arxiv.org/abs/2612.45666",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.45666v1 Announce Type: new Abstract: Biblical Hebrew is known mostly through reading traditions, including the Jewish Masoretic Text (MT) and the Samaritan Pentateuch (SP). The two largely share a consonantal text but differ in unwritten pronunciation, which hides differences in their morphology. Annotated corpora largely describe the SP in Masoretic categories, an external framework…",
+   "title": "Morphological Discovery in Sister Reading Traditions: The Waw-Consecutive in Samaritan Hebrew"
+  },
+  "f727fb32d26c05f7": {
+   "category": "models",
+   "fetched": "2026-12-30T06:52:29.097235+00:00",
+   "id": "f727fb32d26c05f7",
+   "link": "https://arxiv.org/abs/2612.45650",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.45650v1 Announce Type: new Abstract: Large language models are widely used to identify a text's stance towards a topic. We examine whether assigning a model a political persona helps it read another author's stance more sensitively, or whether that role distorts its predictions. Across eight open-weight models (Gemma-3 1B-27B and Qwen3 4B-32B), we compare unsteered baselines against…",
+   "title": "Whose Stance Is It? Political Persona Prompting in LLM Stance Classification"
+  },
   "f73cadd1f18e511a": {
    "category": "agents",
    "fetched": "2026-12-25T09:54:31.324747+00:00",
@@ -3061,6 +3471,16 @@
    "summary": "資安業者Palo Alto Networks周三（12/23）宣布將併購以色列AI資安新創Terra Security，計畫將AI代理人驅動的攻擊性資安（Offensive Security）技術整合至旗下資安平臺，以迎戰日益猖獗的AI自動化網路攻擊。",
    "title": "Palo Alto Networks併購Terra Security，迎戰AI自動化網攻"
   },
+  "fa91cf4893796a75": {
+   "category": "agents",
+   "fetched": "2026-12-30T06:52:29.624597+00:00",
+   "id": "fa91cf4893796a75",
+   "link": "https://www.ithome.com.tw/news/181735",
+   "published": "2026-12-30T06:52:29.624597+00:00",
+   "source": "iThome",
+   "summary": "回顧2026年資安威脅發展，資安業者SentinelOne指出，駭客已利用AI代理（AI Agent）加快網路入侵速度，留給企業偵測威脅及採取應變措施的時間也因此縮短，駭客甚至企圖干擾AI資安分析工具的運作。2026年也接連發生重大漏洞在揭露後短時間內遭到利用、開源軟體供應鏈遭駭，以及AI模型突破測試環境隔離限制等資安事件。",
+   "title": "駭客利用AI代理加速入侵、重大漏洞迅速遭利用，SentinelOne揭示2026年資安威脅變化"
+  },
   "fac814d7de66d67f": {
    "category": "agents",
    "fetched": "2026-12-28T20:55:24.030002+00:00",
@@ -3111,6 +3531,16 @@
    "summary": "AWS released harness optimization for Strands Evals, a feature that automatically tunes agent harness settings and prompts to maximize a target objective subject to constraints. By applying the optimizer on a baseline agent, AWS showed it improved pass rate and token usage on τ²-bench telecom and other benchmarks. By Anthony Alford",
    "title": "Strands Evals Harness Optimization Improves Agent Success Rates While Reducing Token Usage"
   },
+  "fc8ad6203a1f4adf": {
+   "category": "research",
+   "fetched": "2026-12-30T06:52:29.086653+00:00",
+   "id": "fc8ad6203a1f4adf",
+   "link": "https://arxiv.org/abs/2612.45894",
+   "published": "2026-12-30T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.45894v1 Announce Type: new Abstract: Agent-generated code is often the starting point for later work. Functional correctness tests show whether the current task is done. They do not show how difficult the next task will be. Existing maintainability benchmarks usually measure one downstream activity, and most let an agent work on its own output, so the score mixes the artifact with the…",
+   "title": "Rethinking Maintainability Evaluation for Agent-Generated Code: A Multi-Role, Multi-Maintainer Framework"
+  },
   "fd9c32f41659fc5c": {
    "category": "sdlc",
    "fetched": "2026-12-28T20:55:23.584549+00:00",
@@ -3130,10 +3560,10 @@
   "GitHub Blog · AI & ML": "ok (10)",
   "GitHub Changelog": "ok (4)",
   "Google AI Blog": "ok (19)",
-  "Google DeepMind": "ok (10)",
-  "Hacker News (AI)": "error: HTTPError: HTTP Error 502: Bad Gateway",
+  "Google DeepMind": "error: ParseError: not well-formed (invalid token): line 1, column 0",
+  "Hacker News (AI)": "ok (20)",
   "Hugging Face Blog": "ok (20)",
-  "InfoQ AI/ML": "ok (13)",
+  "InfoQ AI/ML": "ok (14)",
   "LangChain Blog": "error: ParseError: not well-formed (invalid token): line 1, column 2714",
   "Latent Space": "ok (20)",
   "Martin Fowler": "ok (3)",
@@ -3145,8 +3575,8 @@
   "The Pragmatic Engineer": "ok (4)",
   "arXiv cs.CL": "ok (10)",
   "arXiv cs.SE (LLM)": "ok (15)",
-  "iThome": "ok (6)",
+  "iThome": "ok (9)",
   "vLLM Releases": "ok (3)"
  },
- "updated": "2026-12-29T18:09:24.814679+00:00"
+ "updated": "2026-12-30T06:52:29.755596+00:00"
 }
