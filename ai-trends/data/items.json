@@ -81,6 +81,16 @@
    "summary": "",
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
   },
+  "05a5e6aa12ef192c": {
+   "category": "research",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "05a5e6aa12ef192c",
+   "link": "https://arxiv.org/abs/2612.48987",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.48987v1 Announce Type: new Abstract: Agents increasingly handle end-to-end engineering tasks across model development, from data preparation and environment setup to training and evaluation. What agents can learn from execution feedback depends on what we can verify. Existing verifiable data pipelines couple an environment, task generator, and grader to one capability or benchmark,…",
+   "title": "LOOM: A General-Purpose Data System Design for Pushing Verifiable Environments to the Capability Frontier"
+  },
   "05b4320b4b5f3f7d": {
    "category": "agents",
    "fetched": "2026-12-25T17:16:54.456054+00:00",
@@ -221,6 +231,16 @@
    "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
    "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads"
   },
+  "128c514cfcb4a5b2": {
+   "category": "research",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "128c514cfcb4a5b2",
+   "link": "https://arxiv.org/abs/2612.47459",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.47459v1 Announce Type: new Abstract: Self-adaptive software architectures are designed to satisfy quality of service (QoS) requirements continuously at runtime whilst maintaining the quality of the adaptation process itself. Achieving both concerns jointly---what we term \\textit{architectural stability}---requires reasoning about QoS provision and quality of adaptation as…",
+   "title": "Stability-Aware Architecture-Based Self-Adaptation using Probabilistic Model Checking of Stochastic Games"
+  },
   "12b229bd67840bb8": {
    "category": "agents",
    "fetched": "2026-12-25T09:54:30.853512+00:00",
@@ -240,6 +260,16 @@
    "source": "InfoQ AI/ML",
    "summary": "Cloudflare open-sourced Infire, a Rust-based LLM inference engine built for Workers AI with the aim to improve GPU utilization, reduce inference costs, and increase throughput without compromising latency. Although Infire does not support the latest LLM architectures, Cloudflare is open-sourcing it as a reference implementation. By Sergio De Simone",
    "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization"
+  },
+  "13e6fedf6b094021": {
+   "category": "research",
+   "fetched": "2026-12-31T06:53:13.827076+00:00",
+   "id": "13e6fedf6b094021",
+   "link": "https://arxiv.org/abs/2612.47347",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.47347v1 Announce Type: new Abstract: Patient simulation supports scalable, controlled evaluation of medical chatbot accuracy and safety without requiring real patients to interact with experimental systems. However, clinical plausibility alone is insufficient: unrealistic information disclosure can change interview difficulty and distort assessments of chatbot performance. We…",
+   "title": "Less Is More: Grounding Patient Simulators in Real Conversations"
   },
   "149e68484d45b484": {
    "category": "models",
@@ -451,6 +481,16 @@
    "summary": "資安公司Lupovis於12月21日揭露，近期觀察到兩組攻擊團體鎖定開源AI閘道LiteLLM，企圖竊取企業儲存的AI模型供應商API金鑰。兩組攻擊者採取不同入侵途徑，一組從企業內部的Next.js應用程式切入，橫向移動至AI閘道及機密管理系統；另一組則從網際網路掃描暴露的LiteLLM服務，利用SQL注入漏洞擷取資料庫中的憑證。",
    "title": "AI閘道LiteLLM遭到鎖定，攻擊者利用React2Shell等漏洞企圖竊取AI模型的API金鑰"
   },
+  "1f7dfdba4b32d455": {
+   "category": "research",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "1f7dfdba4b32d455",
+   "link": "https://arxiv.org/abs/2612.47494",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.47494v1 Announce Type: new Abstract: We present Adaloom, an autonomous software factory that connects request intake, specification, implementation, testing, review and release around two human approval gates. Agents perform the work between the gates; people approve acceptance criteria and authorize changes. Successful end-to-end factory runs demonstrate the integration of these…",
+   "title": "Adaloom: A Self-Improving Autonomous Software Factory with Shared Context and Isolated Execution"
+  },
   "2004935c3fac39a8": {
    "category": "sdlc",
    "fetched": "2026-12-28T06:59:22.267866+00:00",
@@ -531,6 +571,16 @@
    "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 394 # Comments: 305",
    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
   },
+  "24f592463e8d365a": {
+   "category": "agents",
+   "fetched": "2026-12-31T06:53:13.786913+00:00",
+   "id": "24f592463e8d365a",
+   "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "published": "2026-12-30T22:45:31+00:00",
+   "source": "Latent Space",
+   "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure"
+  },
   "2521eacaea280db2": {
    "category": "research",
    "fetched": "2026-12-25T09:54:30.062225+00:00",
@@ -610,6 +660,16 @@
    "source": "AWS Machine Learning",
    "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill.",
    "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey"
+  },
+  "289b23f7d6049d3a": {
+   "category": "models",
+   "fetched": "2026-12-31T06:53:13.773995+00:00",
+   "id": "289b23f7d6049d3a",
+   "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb",
+   "published": "2026-12-31T00:15:33+00:00",
+   "source": "Gemini CLI Releases",
+   "summary": "What's Changed fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in #30890 fix(core): harden local subagent execution and improve failure feedback by @diegogodinezr in #30851 fix(sandbox): apply folder trust to project sandbox files and adjust launch defaults by @luisfelipe-alt in #30917 fix(build): clear bundle/ before esbuild by @msuozzo in #30978…",
+   "title": "Release v0.76.0-nightly.20261230.g4b0312ccb"
   },
   "28d6296fcf06ccad": {
    "category": "agents",
@@ -741,6 +801,16 @@
    "summary": "arXiv:2612.41493v1 Announce Type: new Abstract: Gender association audits usually score cues in isolation, although the association expressed by a language model may depend on how cues are combined. We ask whether isolated cue effects suffice to predict the realized association in a joint context. We introduce Midpoint-to-Contrast (M2C), which separates cue-conditioned association from additive…",
    "title": "Compositional Gender Associations in Language Models"
   },
+  "30d1721fcf1919f9": {
+   "category": "agents",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "30d1721fcf1919f9",
+   "link": "https://arxiv.org/abs/2612.48057",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.48057v1 Announce Type: new Abstract: Organisations run several language models and agent harnesses against the same business systems and replace them often. Each agent receives the knowledge that governs decisions in its own form, so the same case may be decided differently depending on the agent. We propose a shared decision ontology that is written once. It describes a decision by a…",
+   "title": "Does the Decision Change When the Agent Does? A Shared Decision Ontology for LLM Agents"
+  },
   "312ca1110c5b420a": {
    "category": "industry",
    "fetched": "2026-12-25T09:54:31.068075+00:00",
@@ -831,6 +901,16 @@
    "summary": "要訓練一款臺灣保險業共用的大語言模型，各家保險公司的算力資源，是模型選型的關鍵考量。 國泰人壽首席數據分析師黃喬敬透露，根據同業初步調查結果，臺灣保險大語言模型（InsurLLM）專案將以20B等級模型為發展主力。 雖然80B等級模型也是選項，但有不少保險業者反映，自家算力不見得能負荷這麼大型的模型。黃喬敬希望，專案能產出一大一小兩種規模的模型，小模型約為20B至30B，大模型的參數規模則視屆時可取得的基礎模型而定。",
    "title": "要幫保險業者走完AI開發的前30步，國泰人壽揭露保險大語言模型建置策略"
   },
+  "3a38bd4e9bfb0afb": {
+   "category": "research",
+   "fetched": "2026-12-31T06:53:13.827076+00:00",
+   "id": "3a38bd4e9bfb0afb",
+   "link": "https://arxiv.org/abs/2612.47381",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.47381v1 Announce Type: new Abstract: Removing the causal mask from a pre-trained language model can sharply increase next-token loss even though the last position already sees the entire prefix. We find that much of this increase can be reversed by letting one arbitrarily chosen interior token attend only to itself in every layer, or even by editing a single feedforward neuron at that…",
+   "title": "Causal Mask in One Neuron"
+  },
   "3a6ac2084d35b910": {
    "category": "research",
    "fetched": "2026-12-25T09:54:30.777112+00:00",
@@ -870,6 +950,16 @@
    "source": "OpenAI News",
    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
    "title": "Introducing GPT-Live-1.2 with full-duplex video"
+  },
+  "3afcb504705e3168": {
+   "category": "sdlc",
+   "fetched": "2026-12-31T06:53:14.515936+00:00",
+   "id": "3afcb504705e3168",
+   "link": "https://www.ithome.com.tw/news/181836",
+   "published": "2026-12-31T06:53:14.515936+00:00",
+   "source": "iThome",
+   "summary": "路透社引述消息人士報導，Anthropic近日偵測並阻止了企圖竊取Claude模型資料的行動，未發現任何資料外洩。",
+   "title": "傳Anthropic阻止了駭客竊取Claude程式碼、敏感資料的行動"
   },
   "3afe6d22ea6db745": {
    "category": "industry",
@@ -940,6 +1030,16 @@
    "source": "arXiv cs.SE (LLM)",
    "summary": "arXiv:2612.45715v1 Announce Type: new Abstract: As coding agents take on entire software projects, organizations must decide when to merge their work. A mistaken decision can introduce defects into a shared codebase and turn faulty implementations into positive examples for training future agents. Prior work on AgentOps has focused on tracing agent behavior and diagnosing failures. A trace can…",
    "title": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement"
+  },
+  "3f5034555c004c6b": {
+   "category": "research",
+   "fetched": "2026-12-31T06:53:13.827076+00:00",
+   "id": "3f5034555c004c6b",
+   "link": "https://arxiv.org/abs/2612.47363",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.47363v1 Announce Type: new Abstract: Practitioners across domains - healthcare, legal, finance, customer analytics - need topic models matched to their vocabulary and granularity, yet unsupervised methods produce generic labels while labeling every document with an LLM is expensive and non-deterministic. We present ATLAS, a system that combines unsupervised clustering with iterative…",
+   "title": "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights"
   },
   "40da420b4fe5caf1": {
    "category": "models",
@@ -1261,6 +1361,16 @@
    "summary": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes) Comments URL: https://news.ycombinator.com/item?id=51080871 Points: 290 # Comments: 84",
    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude"
   },
+  "5297fa4a8b7e9f1b": {
+   "category": "agents",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "5297fa4a8b7e9f1b",
+   "link": "https://arxiv.org/abs/2612.47799",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.47799v1 Announce Type: new Abstract: When an agent's batch tool call times out after partial execution and the original endpoint becomes unavailable, the agent must replan across alternative tools whose deduplication scope, granularity, and side effects may differ. We study the exact observation and contract requirements for safe cross-tool recovery so that every authorized effect…",
+   "title": "What Must an Agent Know Before Switching Tools? Certified Recovery after Partial Batch Execution"
+  },
   "532c9cd437113018": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.853512+00:00",
@@ -1420,6 +1530,16 @@
    "source": "Hacker News (AI)",
    "summary": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 920 # Comments: 257",
    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop"
+  },
+  "58bff79232dc6ae6": {
+   "category": "agents",
+   "fetched": "2026-12-31T06:53:13.313828+00:00",
+   "id": "58bff79232dc6ae6",
+   "link": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+   "published": "2026-12-30T19:26:23+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built the MCP server.",
+   "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore"
   },
   "58c57a1404050388": {
    "category": "agents",
@@ -1640,6 +1760,16 @@
    "source": "Google AI Blog",
    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+  },
+  "6c0ce212b90e8026": {
+   "category": "sdlc",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "6c0ce212b90e8026",
+   "link": "https://arxiv.org/abs/2612.47195",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.47195v1 Announce Type: new Abstract: This paper presents a case study of eleven sessions in which a single developer used large language models (LLMs), particularly GPT-3.5 and GPT-4, to assist with structured software development tasks. The study examines model performance in generating, testing, and documenting code through interactive, test-oriented workflows. Drawing on domain…",
+   "title": "The Icosahedron Experiment: LLM Pair Programming"
   },
   "6c6bf9729b708b2e": {
    "category": "models",
@@ -2071,6 +2201,16 @@
    "summary": "arXiv:2612.41561v1 Announce Type: new Abstract: We present TurkicLex, an open lexical knowledge graph for the Turkic languages. It combines 97 publicly available resources, such as Wiktionary, wordnets, bilingual dictionaries and cognate lists. Words are joined across sources and scripts, and a small set of rules adds concept links and translations between Turkic languages. The graph has 1.90…",
    "title": "TurkicLex: A Lexical Knowledge Graph for the Turkic Languages"
   },
+  "89de8a45602e0f28": {
+   "category": "industry",
+   "fetched": "2026-12-31T06:53:14.515936+00:00",
+   "id": "89de8a45602e0f28",
+   "link": "https://www.ithome.com.tw/news/181838",
+   "published": "2026-12-31T06:53:14.515936+00:00",
+   "source": "iThome",
+   "summary": "針對MyData重大資安事件，行政院長卓榮泰今天（12/31）在行政院會要求全面檢討MyData的功能及安全性，並依照《個人資料保護法》規定通知當事人。數發部長林宜敬宣布，接下來將與內政部合作，主動寄發紙本通知信給所有疑似個資遭外洩的當事人，但對於外界關心的損害賠償問題，林宜敬並未當場承諾賠償，而是強調公務機關負損害賠償責任的前提是違反個資法。此外，林宜敬也揭露，數發部今年11月曾自行利用一套美系先進AI資安模型檢測MyData，仍未發現漏洞，直到事發後改用另一套AI資安模型才發現。",
+   "title": "MyData個資外洩將主動寄發紙本通知信，卓榮泰要求全面檢討資安防護"
+  },
   "89ef39eb0c8b2861": {
    "category": "models",
    "fetched": "2026-12-25T09:54:31.324747+00:00",
@@ -2111,6 +2251,26 @@
    "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
    "title": "Update on the May 2026 GitHub security incident"
   },
+  "8d7a5b02e219b704": {
+   "category": "research",
+   "fetched": "2026-12-31T06:53:13.827076+00:00",
+   "id": "8d7a5b02e219b704",
+   "link": "https://arxiv.org/abs/2612.47326",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.47326v1 Announce Type: new Abstract: Large language models have become the prevalent tool for building knowledge graphs from scientific literature. It turns unstructured text into entity-relation graphs which enhance literature-based discovery, biomedical question answering, and drug repurposing. However, the resulting graphs remain far from complete and accurate, and common remedies…",
+   "title": "LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction"
+  },
+  "8ebcd83b1099ce05": {
+   "category": "research",
+   "fetched": "2026-12-31T06:53:13.827076+00:00",
+   "id": "8ebcd83b1099ce05",
+   "link": "https://arxiv.org/abs/2612.47407",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.47407v1 Announce Type: new Abstract: Recent work on quantization (e.g., TurboQuant) and dimensionality reduction (e.g., Matryoshka Representation Learning) demonstrates that text embeddings contain substantial representational redundancy. To enforce extreme sparsity (retaining only a small number of active dimensions), prior methods either (1) concentrate information in predetermined…",
+   "title": "Neither Prefixes nor Expansions: Learning and Mixing Sparse Representations of Text Embeddings"
+  },
   "8fff96b7d4825e00": {
    "category": "industry",
    "fetched": "2026-12-25T09:54:30.853512+00:00",
@@ -2120,6 +2280,16 @@
    "source": "Latent Space",
    "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
    "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes"
+  },
+  "9034cc73a4aa5615": {
+   "category": "agents",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "9034cc73a4aa5615",
+   "link": "https://arxiv.org/abs/2612.47558",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.47558v1 Announce Type: new Abstract: Web agents rely on web-form semantics to determine what personal information to disclose. However, whether data minimization remains robust under conflicts between user-facing and machine-readable or accessibility semantics remains underexplored. We evaluate 1,500 candidate semantic conflicts from Common Crawl with matched controls across six agent…",
+   "title": "Semantic Conflicts in Web Forms: Robustness Testing for Data-Minimizing Web Agents"
   },
   "910309ae1a8a9a93": {
    "category": "sdlc",
@@ -2310,6 +2480,16 @@
    "source": "iThome",
    "summary": "美國眾議院能源暨商務委員會準主席Frank Pallone周二（12/29）宣布，明年2月9日將舉行AI聽證會，OpenAI、Anthropic、Google、Meta及SpaceX等5家科技業者的執行長將出席作證。民主黨已將制定具有法律約束力的AI監管規範，列為新一屆國會的優先立法事項。",
    "title": "美國國會推動強制性AI監管，5大科技業執行長明年2月將赴眾院作證"
+  },
+  "9fd3194f32a8da34": {
+   "category": "agents",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "9fd3194f32a8da34",
+   "link": "https://arxiv.org/abs/2612.47646",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.47646v1 Announce Type: new Abstract: A migration agent may report success when PostgreSQL executes the converted code. However, Oracle might yield a different result for the same input data. This article examines how six studies on Oracle-to-PostgreSQL migration used existing evidence to refine code, select experience-derived rules, and evaluate prompt revisions. Three large language…",
+   "title": "Claims Are Not Evidence: How the Grade of Evidence Shapes Repair, Learning and Monitoring in LLM Agent Systems"
   },
   "a11a966eeeb8259f": {
    "category": "models",
@@ -2671,6 +2851,16 @@
    "summary": "臺北市政府今天（12/24）公布新版《臺北市政府使用人工智慧作業指引》，因應AI代理人（AI Agent）逐漸具備自主規畫任務、調用工具及操作資訊系統的能力，新增代理式AI使用規範，涵蓋專屬帳號、最小權限、人工確認、操作紀錄及緊急停止等機制。",
    "title": "北市府修正AI作業指引，納管AI代理人並推動AI-Ready Data"
   },
+  "b82fee2b9658e3ff": {
+   "category": "research",
+   "fetched": "2026-12-31T06:53:13.827076+00:00",
+   "id": "b82fee2b9658e3ff",
+   "link": "https://arxiv.org/abs/2612.47343",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.47343v1 Announce Type: new Abstract: Speech language models process factual queries across both typed and spoken inputs, yet how weight-based knowledge updates transfer and interfere across modalities remains insufficiently understood. Rather than treating cross-modal updating as a monolithic accuracy or locality problem, we decompose post-update behavior along two axes: whether…",
+   "title": "Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech"
+  },
   "b97ea11bee126021": {
    "category": "sdlc",
    "fetched": "2026-12-29T18:09:23.349993+00:00",
@@ -2751,6 +2941,16 @@
    "summary": "An analytics agent can combine data from finance, sales, and operations and still misjudge whether your business is on track to meet its goals. It needs the...",
    "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology"
   },
+  "becaf48b650a516a": {
+   "category": "research",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "becaf48b650a516a",
+   "link": "https://arxiv.org/abs/2612.47890",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.47890v1 Announce Type: new Abstract: Large language models (LLMs) can produce plausible but incorrect answers and code. Many existing methods focus on detection, require external evidence or model adaptation, or assess consistency across perturbed inputs. We propose MutRepair, a self-contained framework that repairs hallucinations by applying metamorphic mutations to model outputs.…",
+   "title": "Mutation-Guided Hallucination Repair in Large Language Models"
+  },
   "bedfa8202d0759e2": {
    "category": "sdlc",
    "fetched": "2026-12-25T09:54:30.744434+00:00",
@@ -2780,6 +2980,36 @@
    "source": "Latent Space",
    "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
    "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram"
+  },
+  "c2311bf50b80e6ae": {
+   "category": "industry",
+   "fetched": "2026-12-31T06:53:14.515936+00:00",
+   "id": "c2311bf50b80e6ae",
+   "link": "https://www.ithome.com.tw/news/181825",
+   "published": "2026-12-31T06:53:14.515936+00:00",
+   "source": "iThome",
+   "summary": "《紐約時報》（The New York Times）周三（12/30）報導，SpaceX一年多來暗中利用Anthropic旗下Claude模型的輸出來訓練Grok，並多次規避Anthropic的封鎖措施，直到今年11月Anthropic高層向SpaceX提出抗議，SpaceX才終止涉及數百名員工的相關訓練專案。",
+   "title": "SpaceX被爆暗中蒸餾Claude模型逾一年，以提升Grok能力"
+  },
+  "c2d51032f0d9a9d3": {
+   "category": "agents",
+   "fetched": "2026-12-31T06:53:13.827076+00:00",
+   "id": "c2d51032f0d9a9d3",
+   "link": "https://arxiv.org/abs/2612.47513",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.47513v1 Announce Type: new Abstract: Sleep is essential to human health. Recent sleep foundation models use overnight polysomnography (PSG) to predict a range of diseases and have shown strong predictive performance. Even with strong performance across a cohort, individual risk scores can be difficult to interpret and trust without clinical context and supporting evidence. To provide…",
+   "title": "xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models"
+  },
+  "c45e795b8936faed": {
+   "category": "research",
+   "fetched": "2026-12-31T06:53:13.827076+00:00",
+   "id": "c45e795b8936faed",
+   "link": "https://arxiv.org/abs/2612.47240",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.47240v1 Announce Type: new Abstract: We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding…",
+   "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself"
   },
   "c4b0537d737b2e35": {
    "category": "models",
@@ -2820,6 +3050,16 @@
    "source": "arXiv cs.CL",
    "summary": "arXiv:2612.45573v1 Announce Type: new Abstract: KV-cache memory is a major bottleneck for long-context LLM inference. Most existing KV-cache compression methods assign a fixed cache budget to all requests, resulting in either overallocation, which wastes KV cache, or underallocation, which can cause degradation in the task performance score, a.k.a. the task score. We present BRACE-KV, a framework…",
    "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression"
+  },
+  "c76add56a149d6ee": {
+   "category": "research",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "c76add56a149d6ee",
+   "link": "https://arxiv.org/abs/2612.49132",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.49132v1 Announce Type: new Abstract: Formal verification gives LLM-generated code something rare: machine-checked evidence that the code satisfies a fixed specification. A family of benchmarks now reports how often models earn that evidence. When they report cost, it is usually a total bill, not the price of an accepted function. We measure that price on a 30-task,…",
+   "title": "The Price of Proof: A Pilot Study of API Cost and Verifier Acceptance in LLM Generation of Formally Verified Code"
   },
   "c84362bf071924be": {
    "category": "agents",
@@ -2890,6 +3130,16 @@
    "source": "Hacker News (AI)",
    "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 704 # Comments: 407",
    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
+  },
+  "cd9f2fb5fb843b3f": {
+   "category": "research",
+   "fetched": "2026-12-31T06:53:13.827076+00:00",
+   "id": "cd9f2fb5fb843b3f",
+   "link": "https://arxiv.org/abs/2612.47496",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.47496v1 Announce Type: new Abstract: Multi-label classification asks one question with many options: which of K labels apply to a text? Without training data, a language model is usually asked about each option separately, in K forward passes, or it writes out the labels it picks, which gives no scores. We show that one ordinary forward pass suffices: after a prompt that lists the…",
+   "title": "Answer Every Label at Once: One-Pass Multi-Label Classification with a Pre-Filled Answer Sheet"
   },
   "ce0ffadaa6aeab05": {
    "category": "models",
@@ -3021,6 +3271,16 @@
    "summary": "Databricks engineers described a software factory in which a lead agent coordinates role-based coding agents through a shared ticket board. They reported about 30% average cost savings from smart routing and named codebase readiness as the main bottleneck. By Mark Silvester",
    "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org"
   },
+  "d5c5010601fe95dd": {
+   "category": "agents",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "d5c5010601fe95dd",
+   "link": "https://arxiv.org/abs/2612.47497",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.47497v1 Announce Type: new Abstract: As coding agents write and verify code, programmers shift from coding implementations line by line to programming the outer flow that coordinates agents, sessions, and environments. Markdown harnesses provide only soft control within one session, while ad-hoc scripts weld workflows to specific models and CLIs. We present Humanize 2 (hmz), a…",
+   "title": "Humanize 2: Flows as Programs for Large-Scale Agentic Work"
+  },
   "d6285f508bfdf311": {
    "category": "sdlc",
    "fetched": "2026-12-29T18:09:23.349993+00:00",
@@ -3050,6 +3310,16 @@
    "source": "Hugging Face Blog",
    "summary": "",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+  },
+  "d7759425874d92b5": {
+   "category": "industry",
+   "fetched": "2026-12-31T06:53:13.313828+00:00",
+   "id": "d7759425874d92b5",
+   "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+   "published": "2026-12-30T23:30:18+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+   "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters"
   },
   "d77e0a42b1be645d": {
    "category": "sdlc",
@@ -3241,6 +3511,16 @@
    "summary": "arXiv:2612.45639v1 Announce Type: new Abstract: Foundation-model upgrades frequently break deployed prompt-based systems: target models differ in chat-template conventions, multimodal interfaces, context limits, and structured-output reliability. We study cross-model prompt adaptation: given a prompt program validated on a source model, produce a target-model prompt that preserves a semantic…",
    "title": "A Framework for Prompt Optimization and Translation Across Foundation Models"
   },
+  "e0dbd7b606894da0": {
+   "category": "models",
+   "fetched": "2026-12-31T06:53:13.786913+00:00",
+   "id": "e0dbd7b606894da0",
+   "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "published": "2026-12-31T06:33:49+00:00",
+   "source": "Latent Space",
+   "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+   "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open"
+  },
   "e184b8f6dde3238d": {
    "category": "sdlc",
    "fetched": "2026-12-25T09:54:30.777112+00:00",
@@ -3250,6 +3530,16 @@
    "source": "arXiv cs.SE (LLM)",
    "summary": "arXiv:2612.41014v1 Announce Type: cross Abstract: A watermark is a signal embedded in a record to help verify its origin or integrity. A file read inserted to mark a coding agent's log also changes what the agent sees. Which successful repairs would have failed after the read? We show that two ways of pairing runs can preserve both policies and the joint law of test outcomes, yet assign losses to…",
    "title": "Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents"
+  },
+  "e3ab70b8c9b8bfaf": {
+   "category": "models",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "e3ab70b8c9b8bfaf",
+   "link": "https://arxiv.org/abs/2612.47351",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.47351v1 Announce Type: cross Abstract: Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks. We introduce QuRepair, a structured quantum-aware repair framework in which static linter diagnostics, API evidence, and quantum-semantic…",
+   "title": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software"
   },
   "e5a779891157d71a": {
    "category": "agents",
@@ -3320,6 +3610,16 @@
    "source": "Hacker News (AI)",
    "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 505 # Comments: 261",
    "title": "I do not consent to be governed by AI corporations"
+  },
+  "eac4428e1aecc5c5": {
+   "category": "models",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "eac4428e1aecc5c5",
+   "link": "https://arxiv.org/abs/2612.49058",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.49058v1 Announce Type: new Abstract: Template-generated reasoning benchmarks can state in each question the calculation it expects. We present an executable-reasoning pipeline for such benchmarks that calls no language model at prediction time. It identifies each question's template from its number-masked text, induces an exact-arithmetic program from the released solved instances,…",
+   "title": "Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification"
   },
   "eaefe5acd51a2eaa": {
    "category": "models",
@@ -3461,6 +3761,16 @@
    "summary": "arXiv:2612.42552v1 Announce Type: new Abstract: AI-enabled decision-making systems are increasingly deployed in software, yet their learned decision logic remains difficult to inspect, test, and repair. Existing explainability and testing techniques can expose influential features, individual predictions, or unexpected behaviors, but typically do not provide an executable representation of model…",
    "title": "Making Opaque AI Systems Auditable through Synthesized Surrogate Programs"
   },
+  "f5ff186961779212": {
+   "category": "agents",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "f5ff186961779212",
+   "link": "https://arxiv.org/abs/2612.47484",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.47484v1 Announce Type: new Abstract: The same coding agent, run five times on the same task, often succeeds in some runs and fails in others. On public leaderboard data with five runs per agent and task (two SWE-rebench sets with 48 configurations and the Terminal-Bench 2.0 leaderboard with 67), we audit which simple harness policies recover that variance with the agent's model held…",
+   "title": "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?"
+  },
   "f63c4d8b71c53fa6": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.183125+00:00",
@@ -3551,6 +3861,16 @@
    "summary": "資安業者Palo Alto Networks周三（12/23）宣布將併購以色列AI資安新創Terra Security，計畫將AI代理人驅動的攻擊性資安（Offensive Security）技術整合至旗下資安平臺，以迎戰日益猖獗的AI自動化網路攻擊。",
    "title": "Palo Alto Networks併購Terra Security，迎戰AI自動化網攻"
   },
+  "f990355feba1399f": {
+   "category": "research",
+   "fetched": "2026-12-31T06:53:13.765822+00:00",
+   "id": "f990355feba1399f",
+   "link": "https://arxiv.org/abs/2612.48808",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.SE (LLM)",
+   "summary": "arXiv:2612.48808v1 Announce Type: new Abstract: Quantum programs can execute successfully yet consume unnecessary resources or deliver insufficient sampling precision. As large language models (LLMs) increasingly assist quantum software development, can they translate human priorities into appropriate execution settings? We introduce NL2QConfig, a framework connecting natural-language…",
+   "title": "NL2QConfig: Translating Non-Functional Requirements into Quantum Settings"
+  },
   "fa91cf4893796a75": {
    "category": "agents",
    "fetched": "2026-12-30T06:52:29.624597+00:00",
@@ -3630,6 +3950,16 @@
    "source": "GitHub Blog · AI & ML",
    "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack"
+  },
+  "fe367ffbde51594c": {
+   "category": "agents",
+   "fetched": "2026-12-31T06:53:13.827076+00:00",
+   "id": "fe367ffbde51594c",
+   "link": "https://arxiv.org/abs/2612.47438",
+   "published": "2026-12-31T05:00:00+00:00",
+   "source": "arXiv cs.CL",
+   "summary": "arXiv:2612.47438v1 Announce Type: new Abstract: Before consequential steps, many LLM agents ask for user approval by showing the pending action alongside a short summary. Does this summary tell the user when to stop? An audit of 19 deployed products shows that approval fields ask what an action does or why it is needed, never for problems encountered. We introduce SignoffBench, 240 paired…",
+   "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?"
   }
  },
  "status": {
@@ -3639,10 +3969,10 @@
   "Gemini CLI Releases": "ok (5)",
   "GitHub Blog · AI & ML": "ok (10)",
   "GitHub Changelog": "ok (4)",
-  "Google AI Blog": "ok (18)",
-  "Google DeepMind": "ok (10)",
-  "Hacker News (AI)": "error: TimeoutError: The read operation timed out",
-  "Hugging Face Blog": "ok (20)",
+  "Google AI Blog": "ok (17)",
+  "Google DeepMind": "error: ParseError: not well-formed (invalid token): line 1, column 0",
+  "Hacker News (AI)": "error: HTTPError: HTTP Error 502: Bad Gateway",
+  "Hugging Face Blog": "ok (16)",
   "InfoQ AI/ML": "ok (14)",
   "LangChain Blog": "error: ParseError: not well-formed (invalid token): line 1, column 2714",
   "Latent Space": "ok (20)",
@@ -3655,8 +3985,8 @@
   "The Pragmatic Engineer": "ok (4)",
   "arXiv cs.CL": "ok (10)",
   "arXiv cs.SE (LLM)": "ok (15)",
-  "iThome": "ok (10)",
+  "iThome": "ok (7)",
   "vLLM Releases": "ok (3)"
  },
- "updated": "2026-12-30T17:48:22.625004+00:00"
+ "updated": "2026-12-31T06:53:14.540217+00:00"
 }
