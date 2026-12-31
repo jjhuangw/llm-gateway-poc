@@ -151,6 +151,16 @@
    "summary": "arXiv:2612.45866v1 Announce Type: cross Abstract: Tool-using agents can achieve equivalent outcomes through different tool-call routes, making process-level evaluation complementary to outcome scoring. Comparing their tool-call routes directly also misleads, because an agent already varies its route when the same context is repeated. We introduce MISROUTE, an evaluation protocol that pairs a two…",
    "title": "MISROUTE: Calibrated Evaluation of User-Conditioned Tool-Use Trajectories"
   },
+  "0d5c269f95357ce6": {
+   "category": "industry",
+   "fetched": "2026-12-31T17:58:12.217526+00:00",
+   "id": "0d5c269f95357ce6",
+   "link": "https://www.ithome.com.tw/news/181843",
+   "published": "2026-12-31T17:58:12.217526+00:00",
+   "source": "iThome",
+   "summary": "Google於12月29日及30日接連釋出AI程式開發命令列工具Antigravity CLI 1.6.5及1.6.6版，改善網路壅塞時的遠端操作效率，並修正網路連線中斷後，開發者可能無法繼續接收遠端代理人執行進度的問題。",
+   "title": "Google改善Antigravity CLI遠端控制效率，網路壅塞時優先傳送使用者指令"
+  },
   "0dde7744e969a034": {
    "category": "sdlc",
    "fetched": "2026-12-25T09:54:30.687801+00:00",
@@ -180,6 +190,16 @@
    "source": "Google DeepMind",
    "summary": "",
    "title": "Dedicated cryptanalysis safeguards for Gemini"
+  },
+  "10a2617287cefd0d": {
+   "category": "agents",
+   "fetched": "2026-12-31T17:58:12.217526+00:00",
+   "id": "10a2617287cefd0d",
+   "link": "https://www.ithome.com.tw/news/181849",
+   "published": "2026-12-31T17:58:12.217526+00:00",
+   "source": "iThome",
+   "summary": "日本數位廳上周公布政府共用AI平臺「源內」（GENAI）的最新使用統計，自今年10月20日向各中央政府機關導入AI代理人使用環境以來，AI代理人的使用次數快速成長，12月7日當周首度超越一般對話式AI聊天功能，12月14日當周平均每個工作日的執行次數更達到4.7萬次，高於一般AI聊天的4萬次。 日本數位廳認為，政府使用AI正從向AI尋求建議，逐漸轉向由AI代為執行部分行政業務。此外，因應AI代理人的自主運作特性，日本數位廳也提出政府生成式AI採購及應用指引的修訂方向草案，將從6個面向強化AI代理人的資安及治理措施。",
+   "title": "日本政府AI代理人使用次數首度超越一般AI聊天，研議從6大面向強化治理"
   },
   "112a8ad2be1c39f9": {
    "category": "sdlc",
@@ -1041,6 +1061,16 @@
    "summary": "arXiv:2612.47363v1 Announce Type: new Abstract: Practitioners across domains - healthcare, legal, finance, customer analytics - need topic models matched to their vocabulary and granularity, yet unsupervised methods produce generic labels while labeling every document with an LLM is expensive and non-deterministic. We present ATLAS, a system that combines unsupervised clustering with iterative…",
    "title": "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights"
   },
+  "409a095bc867a4de": {
+   "category": "industry",
+   "fetched": "2026-12-31T17:58:11.665173+00:00",
+   "id": "409a095bc867a4de",
+   "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+   "published": "2026-12-31T17:56:15+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+   "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform"
+  },
   "40da420b4fe5caf1": {
    "category": "models",
    "fetched": "2026-12-25T09:54:30.533136+00:00",
@@ -1260,6 +1290,16 @@
    "source": "Latent Space",
    "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
    "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator"
+  },
+  "4e230cbb3fa6fa8a": {
+   "category": "industry",
+   "fetched": "2026-12-31T17:58:11.665173+00:00",
+   "id": "4e230cbb3fa6fa8a",
+   "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+   "published": "2026-12-31T15:38:00+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations for dependable operations: managed runtime, observability, evaluation, and guardrails, with humans in control of higher-risk changes.",
+   "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore"
   },
   "4f2ac1f041582053": {
    "category": "industry",
@@ -1601,6 +1641,16 @@
    "summary": "Every step an AI agent takes comes with small judgment calls. Which tool should this step use? Is this action safe to run? Is this retrieved passage actually...",
    "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents"
   },
+  "5d38687d9cc28471": {
+   "category": "industry",
+   "fetched": "2026-12-31T17:58:11.665173+00:00",
+   "id": "5d38687d9cc28471",
+   "link": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+   "published": "2026-12-31T15:38:20+00:00",
+   "source": "AWS Machine Learning",
+   "summary": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to day, how the team's work has shifted toward agentic engineering, and how they're preparing for greater operational autonomy.",
+   "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore"
+  },
   "5d946535ff754ccf": {
    "category": "industry",
    "fetched": "2026-12-25T09:54:31.324747+00:00",
@@ -1841,6 +1891,16 @@
    "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
    "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod"
   },
+  "6f0557458b1e6aa3": {
+   "category": "sdlc",
+   "fetched": "2026-12-31T17:58:12.170163+00:00",
+   "id": "6f0557458b1e6aa3",
+   "link": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-30T11:00:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "Giannis Polyzos and Anton Borisov explore Apache Fluss, an open-source streaming storage engine designed for the Streamhouse architecture. They explain how modeling streams as queryable tables backed by Apache Arrow, RocksDB, and zero-copy lakehouse tiering simplifies stateful Flink processing, cuts network costs via server-side pruning, and unifies real-time analytics and AI workloads. By…",
+   "title": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution"
+  },
   "6f8ddff015158af7": {
    "category": "sdlc",
    "fetched": "2026-12-27T06:03:19.829868+00:00",
@@ -1881,6 +1941,16 @@
    "summary": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s... Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 643 # Comments: 254",
    "title": "Anthropic removes Claude feature that silently scanned your devices"
   },
+  "71939a1837fddce7": {
+   "category": "industry",
+   "fetched": "2026-12-31T17:58:12.217526+00:00",
+   "id": "71939a1837fddce7",
+   "link": "https://www.ithome.com.tw/news/181845",
+   "published": "2026-12-31T17:58:12.217526+00:00",
+   "source": "iThome",
+   "summary": "因應AI網路攻擊威脅日益增加，南韓總統府國家安保室周二（12/29）公布資安防禦措施的最新進展，目前已完成金融、電信及公部門約3,000個核心資訊系統的資安檢查，並利用AI檢測及強化電力、水資源、交通等關鍵基礎設施的資安防禦能力。南韓政府也將加速國產資安專用AI模型的開發，追加GPU等運算資源，在原訂2027年7月完成模型開發前，提前於明年1月將階段性版本投入實際應用，以建立可利用AI即時因應網路攻擊的防禦機制。",
+   "title": "南韓已完成約3千個核心系統資安檢查，明年1月將提前部署自主資安AI模型"
+  },
   "723b4c30438b3b0e": {
    "category": "research",
    "fetched": "2026-12-25T09:54:30.836872+00:00",
@@ -1890,6 +1960,16 @@
    "source": "arXiv cs.CL",
    "summary": "arXiv:2612.39960v1 Announce Type: new Abstract: Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs. Work on quantization, memory management and edge inference has made local models viable, but this work is typically done in isolation with different hardware and test sets, so there…",
    "title": "Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts"
+  },
+  "732a09b683e1adaf": {
+   "category": "agents",
+   "fetched": "2026-12-31T17:58:12.170163+00:00",
+   "id": "732a09b683e1adaf",
+   "link": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-31T15:00:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent runs. It adds append-only event streaming, normalized tool calls, and linked subagent histories. OpenTelemetry mapping is unfinished, and only three agents convert natively. Harbor plans to default to v2.0 from April 1, 2027. By Hien Luu",
+   "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses"
   },
   "7379159793efdd5e": {
    "category": "models",
@@ -2520,6 +2600,16 @@
    "source": "Hugging Face Blog",
    "summary": "",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+  },
+  "a1f9e3503a9722ea": {
+   "category": "agents",
+   "fetched": "2026-12-31T17:58:12.170163+00:00",
+   "id": "a1f9e3503a9722ea",
+   "link": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+   "published": "2026-12-31T12:00:00+00:00",
+   "source": "InfoQ AI/ML",
+   "summary": "TestMu AI has introduced TestMu Embody, a hosted agent sandbox that gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, macOS and Linux desktops. By Craig Risi",
+   "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops"
   },
   "a22e0ab1ce7b647f": {
    "category": "sdlc",
@@ -3969,11 +4059,11 @@
   "Gemini CLI Releases": "ok (5)",
   "GitHub Blog · AI & ML": "ok (10)",
   "GitHub Changelog": "ok (4)",
-  "Google AI Blog": "ok (17)",
-  "Google DeepMind": "error: ParseError: not well-formed (invalid token): line 1, column 0",
-  "Hacker News (AI)": "error: HTTPError: HTTP Error 502: Bad Gateway",
-  "Hugging Face Blog": "ok (16)",
-  "InfoQ AI/ML": "ok (14)",
+  "Google AI Blog": "ok (13)",
+  "Google DeepMind": "ok (8)",
+  "Hacker News (AI)": "error: URLError: <urlopen error timed out>",
+  "Hugging Face Blog": "ok (15)",
+  "InfoQ AI/ML": "ok (15)",
   "LangChain Blog": "error: ParseError: not well-formed (invalid token): line 1, column 2714",
   "Latent Space": "ok (20)",
   "Martin Fowler": "ok (3)",
@@ -3982,11 +4072,11 @@
   "OpenAI Codex Releases": "ok (5)",
   "OpenAI News": "ok (20)",
   "Simon Willison": "ok (3)",
-  "The Pragmatic Engineer": "ok (4)",
+  "The Pragmatic Engineer": "ok (3)",
   "arXiv cs.CL": "ok (10)",
   "arXiv cs.SE (LLM)": "ok (15)",
-  "iThome": "ok (7)",
+  "iThome": "ok (5)",
   "vLLM Releases": "ok (3)"
  },
- "updated": "2026-12-31T06:53:14.540217+00:00"
+ "updated": "2026-12-31T17:58:31.959618+00:00"
 }
