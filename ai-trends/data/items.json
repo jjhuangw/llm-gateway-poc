@@ -2761,6 +2761,16 @@
    "summary": "法國AI業者Mistral AI於12月24日通知受影響的使用者，旗下AI程式開發工具Vibe Code與工作助理Vibe Work使用的部分雲端沙箱遭到未授權存取，使用者的原始碼、上傳檔案及工作紀錄可能外洩。該公司建議受影響的使用者撤銷並更換可能曾存放於沙箱中的存取憑證，並檢查帳號有無異常活動。",
    "title": "Mistral Vibe沙箱遭未授權存取，使用者原始碼與存取憑證恐外洩"
   },
+  "9658990ff143cd21": {
+   "category": "models",
+   "fetched": "2027-01-01T18:20:27.359675+00:00",
+   "id": "9658990ff143cd21",
+   "link": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
+   "published": "2027-01-01T10:59:28+00:00",
+   "source": "Ollama Releases",
+   "summary": "Apps moved from a browser download kept their quarantine flag, so macOS ran them from a temporary mount. On upgrade, the old version's mount could outlive it and stop the new one from launching. Clear the flag before installing, as the old Electron app did.",
+   "title": "Ollama v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)"
+  },
   "9705c15bfffbd113": {
    "category": "sdlc",
    "fetched": "2026-12-25T09:54:30.853512+00:00",
@@ -4540,8 +4550,8 @@
   "GitHub Blog · AI & ML": "ok (10)",
   "GitHub Changelog": "ok (4)",
   "Google AI Blog": "ok (13)",
-  "Google DeepMind": "ok (8)",
-  "Hacker News (AI)": "ok (20)",
+  "Google DeepMind": "ok (7)",
+  "Hacker News (AI)": "error: TimeoutError: The read operation timed out",
   "Hugging Face Blog": "ok (14)",
   "InfoQ AI/ML": "ok (15)",
   "LangChain Blog": "error: ParseError: not well-formed (invalid token): line 1, column 2714",
@@ -4558,5 +4568,5 @@
   "iThome": "ok (8)",
   "vLLM Releases": "ok (3)"
  },
- "updated": "2027-01-01T07:17:22.294870+00:00"
+ "updated": "2027-01-01T18:20:54.550167+00:00"
 }
