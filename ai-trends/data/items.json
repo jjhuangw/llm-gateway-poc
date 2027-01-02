@@ -2591,6 +2591,16 @@
    "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all…",
    "title": "Grok 5 and River-1-Base"
   },
+  "8be959fb916d7adb": {
+   "category": "models",
+   "fetched": "2027-01-02T06:49:06.628657+00:00",
+   "id": "8be959fb916d7adb",
+   "link": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270102.g4b0312ccb",
+   "published": "2027-01-02T01:34:34+00:00",
+   "source": "Gemini CLI Releases",
+   "summary": "Full Changelog : v0.76.0-nightly.20270101.g4b0312ccb...v0.76.0-nightly.20270102.g4b0312ccb",
+   "title": "Release v0.76.0-nightly.20270102.g4b0312ccb"
+  },
   "8bf24b770e4d8c79": {
    "category": "research",
    "fetched": "2026-12-29T18:09:23.349993+00:00",
@@ -3550,6 +3560,16 @@
    "source": "OpenAI Codex Releases",
    "summary": "Release 0.181.0-alpha.28",
    "title": "OpenAI Codex 0.181.0-alpha.28"
+  },
+  "ca07ed9e350d65ff": {
+   "category": "agents",
+   "fetched": "2027-01-02T06:49:06.562722+00:00",
+   "id": "ca07ed9e350d65ff",
+   "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "published": "2027-01-01T23:58:18+00:00",
+   "source": "Simon Willison",
+   "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're…",
+   "title": "2026 in LLMs: The year of tools in a loop"
   },
   "caf11fb46704aa2d": {
    "category": "industry",
@@ -4550,8 +4570,8 @@
   "GitHub Blog · AI & ML": "ok (10)",
   "GitHub Changelog": "ok (4)",
   "Google AI Blog": "ok (13)",
-  "Google DeepMind": "ok (7)",
-  "Hacker News (AI)": "error: TimeoutError: The read operation timed out",
+  "Google DeepMind": "error: ParseError: not well-formed (invalid token): line 1, column 0",
+  "Hacker News (AI)": "error: URLError: <urlopen error timed out>",
   "Hugging Face Blog": "ok (14)",
   "InfoQ AI/ML": "ok (15)",
   "LangChain Blog": "error: ParseError: not well-formed (invalid token): line 1, column 2714",
@@ -4561,12 +4581,12 @@
   "Ollama Releases": "ok (3)",
   "OpenAI Codex Releases": "ok (5)",
   "OpenAI News": "ok (20)",
-  "Simon Willison": "ok (4)",
+  "Simon Willison": "ok (5)",
   "The Pragmatic Engineer": "ok (3)",
-  "arXiv cs.CL": "ok (10)",
-  "arXiv cs.SE (LLM)": "ok (15)",
-  "iThome": "ok (8)",
+  "arXiv cs.CL": "ok (0)",
+  "arXiv cs.SE (LLM)": "ok (0)",
+  "iThome": "ok (7)",
   "vLLM Releases": "ok (3)"
  },
- "updated": "2027-01-01T18:20:54.550167+00:00"
+ "updated": "2027-01-02T06:49:26.715041+00:00"
 }
